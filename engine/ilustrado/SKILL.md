@@ -1,0 +1,30 @@
+---
+name: valkyra-ilustrado
+description: Estilo "ilustrado" para el TikTok @calma.valkyra (desde el 29-11-2026, decisión del usuario, a partir de un vídeo de referencia). Ilustración plana y cálida, personajes redondos, salón de rayas o ciudad de noche, brillo dorado del colgante y subtítulos en serif cursiva palabra a palabra. Todo se dibuja con código (engine/ilustrado/template.html).
+---
+
+# Valkyra · estilo ILUSTRADO (TikTok @calma.valkyra)
+
+Referencia: ilustración plana (sin contorno), colores apagados y cálidos (morado, terracota, salvia, azul noche), franjas negras arriba y abajo (de cine), cámara que se acerca despacio, y subtítulos en **Instrument Serif cursiva** abajo: la palabra dicha en blanco, las que vienen atenuadas y `*palabra*` en dorado. El colgante es una barra dorada que brilla. Música de piano suave sintetizada (engine/ilustrado/audio.py) bajo la voz de Eva Dorado.
+
+## script.json
+`"style": "ilustrado"`. Cada escena: `say`, `caption` (opcional, con `*dorado*`), `bg`, `cam`, `els`.
+- `bg.type`: `room` (salón: `dusk` atardecer en la ventana, `sofa`, `sofaX`, `plant`, `winX`), `city` (balcón con ciudad: `dusk`, `moonX`), `kitchen`, `end` (negro, para el cierre con el colgante).
+- `cam`: `z0`→`z1` (zoom), `cx`/`cy` (o `cx0`/`cx1`, `cy0`/`cy1`) = punto del dibujo que queda en el centro. Escenas seguidas con el mismo `bg` se ven como un plano continuo; si cambia el `bg` hay fundido a negro.
+- `els` (coordenadas del lienzo 1080x1920; la persona se ancla por la base del cuerpo):
+  - `person` · `who: "ella"|"el"`, `x, y, s`, `top` (color del jersey), `face: smile|calm|sad|worry|o|flat`, `pose: rest|hold|lips` (hold = colgante en la mano; lips = colgante a los labios), `collar`, `glow` (0–1) o `glowAt` (palabra), `faceAt: [palabra, cara]`, `poseAt: [palabra, pose]`, `look: -1|1`.
+  - `blanket` (manta en el regazo), `mug` (taza humeante), `thought` (bocadillo de pensamiento con un cigarro, `at`), `breath` (ondas de aire al exhalar, `at`), `heart`, `pendant` (colgante grande con brillo, para el cierre), `text` (serif cursiva grande: `text, x, y, size, a, color: "gold"`), `pill` (botón: `text`, `fill: "line"` = solo borde).
+  - `at` = palabra de la voz en la que aparece.
+- `cover`: `{"title": ["línea", "con *dorado*"], "t": segundo}` (el título se pinta encima del fotograma `t`; los `text` de escena se ocultan en la portada).
+
+## Reglas
+- Se entiende a la primera que hablamos de dejar de fumar (voz y subtítulo de la escena 1).
+- Historia corta en 6–8 escenas, 20–30 s: un momento reconocible → las ganas (bocadillo con cigarro) → el gesto (colgante a los labios, respirar despacio) → cierre cálido → final negro con el colgante, "Valkyra" en dorado y la CTA (síguenos + guárdalo/compártelo/comenta).
+- Sin precios, sin "promoción", sin promesas ni claims médicos.
+- Cambia cada día el momento, los fondos, el color del jersey y los objetos. Si hace falta un fondo u objeto nuevo, dibújalo en template.html (plano, sin contorno, con degradados suaves) y añádelo aquí.
+
+## Flujo
+1. `python3 engine/tts.py <ep>` (ELEVENLABS_API_KEY solo como variable de entorno).
+2. `node engine/render.js <ep> --preview t1,t2,…` (uno al final de cada escena) y míralos.
+3. `node engine/render.js <ep>` → final.mp4 · `node engine/render.js <ep> --cover` → cover.jpg.
+Ejemplo: `episodes/2026-11-29-domingo-tarde-ilustrado/script.json`.

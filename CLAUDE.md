@@ -1,12 +1,27 @@
 # Fábrica diaria de vídeos Valkyra
 
-**Desde el 25-11-2026 (guía v2):** cada ejecución crea **1 vídeo corto** (1080x1920, 20–40 s) con el formato que toca hoy según `estrategia.md` (A pausa guiada, B manifiesto o prueba) y lo deja programado en Metricool a las **18:00** en las 3 cuentas:
-- Instagram **@neurokalm** (Reel) · TikTok **@valkyra.oficial** · TikTok **@neurokalm.oficial**.
-- **Prueba de 2 semanas (25-11 al 08-12-2026): el mismo vídeo en Instagram y en los dos TikTok.** Después se decide con datos si se mantiene o se vuelve a guiones por red. (YouTube Shorts: NO se publica, decisión del usuario del 19-11-2026.)
+> **DESDE EL 29-11-2026 (decisión del usuario): solo se publica en TikTok @calma.valkyra, cada día a las 17:30 (Madrid), con el estilo ILUSTRADO (`"style": "ilustrado"`, `engine/ilustrado/SKILL.md`).**
+> - En Metricool, @calma.valkyra está dentro de la marca **"La Gran Pregunta." (blogId 7796197)**: usa SOLO `providers: [{"network": "tiktok"}]`. Nunca publiques en el Instagram, YouTube ni Facebook de esa marca.
+> - **Instagram @neurokalm, TikTok @valkyra.oficial y TikTok @neurokalm.oficial: PARADOS.** No se publica nada en ellos hasta que el usuario diga qué estilo lleva cada uno.
+> - Lo de abajo (pasos, guía v2, estilos cómic/cine/collage, 3 cuentas a las 18:00) queda como referencia de contenido; donde choque con este bloque, manda este bloque.
 
-> **Estilo visual desde el 27-11-2026: cómic (`"style": "comic"`, `engine/comic/SKILL.md`) en todos los vídeos, por decisión del usuario.** Si el texto de la tarea programada dice "estilo visual distinto al del episodio anterior (cine / collage)", eso ya no vale: manda esta línea. La variedad se consigue dentro del cómic (poses, fondos, objetos, composición).
+## Pasos de cada ejecución (TikTok @calma.valkyra, 17:30)
+0. Lee `estrategia.md` (normas fijas y checklist), `datos.md`, `aprendizajes.md` y `engine/ilustrado/SKILL.md`.
+1. Lee lo ya publicado: `grep -h '"topic"\|"hook"' episodes/*/script.json | tail -30`. No repitas momento ni gancho de los últimos 30 días. Si ya existe un episodio de hoy con `"style": "ilustrado"`, no crees otro: comprueba que está programado.
+2. Escribe `episodes/AAAA-MM-DD-<momento-corto>-ilustrado/script.json` (`"account": "calma"`, `"target": "tiktok-calma.valkyra"`, `"style": "ilustrado"`). Voz Eva Dorado.
+3. Voz (`engine/tts.py`), fotogramas de prueba, render y portada como dice `engine/ilustrado/SKILL.md`.
+4. Repasa el checklist y la ortografía de voz, subtítulos y caption.
+5. `git add -A && git commit && git push origin main`; comprueba con curl que dan 200 `https://raw.githubusercontent.com/neurokalminfo-arch/valkyra-videos/main/episodes/<id>/final.mp4` y `.../cover.jpg`.
+6. Programa en Metricool: `createScheduledPost`, blogId **7796197**, providers `[tiktok]`, hoy a las **17:30** Europe/Madrid (si ya son más de las 17:20, 15 minutos después de ahora), `draft: false`, `autoPublish: true`, `videoThumbnailUrl` = cover.jpg, `tiktokData: {title: tiktok_title, privacyOption: PUBLIC_TO_EVERYONE, isAigc: true}`, texto = caption + hashtags. Si rechaza la portada, repite sin `videoThumbnailUrl`. Comprueba con `getScheduledPosts` (blogId 7796197) que queda con `draft: false`.
+   - NO programes nada en otras cuentas ni marcas (Fetbull, Airnaze, Instagram/YouTube de La Gran Pregunta, @neurokalm, @valkyra.oficial, @neurokalm.oficial).
 
-## Pasos de cada ejecución (slot `pm` = 18:00, hora de Madrid)
+---
+
+# (Anterior al 29-11-2026, solo como referencia)
+
+**Desde el 25-11-2026 (guía v2):** cada ejecución crea **1 vídeo corto** (1080x1920, 20–40 s) con el formato que toca hoy según `estrategia.md` (A pausa guiada, B manifiesto o prueba) y lo deja programado en Metricool a las **18:00** en las 3 cuentas (PARADO desde el 29-11-2026).
+
+## Pasos antiguos (3 cuentas, 18:00; PARADO) (slot `pm` = 18:00, hora de Madrid)
 0. Lee `estrategia.md` (sobre todo la sección de arriba: formatos A/B/prueba, calendario, normas fijas y checklist), `datos.md` (los únicos números permitidos) y `aprendizajes.md`. Mira qué formato toca hoy.
 1. Lee lo ya publicado: `grep -h '"topic"\|"format"\|"style"\|"hook"' episodes/*/script.json | tail -40`. No repitas momento ni gancho de los últimos 30 días. **Estilo visual: siempre `"style": "comic"` (decisión del usuario del 27-11-2026: los vídeos de calma, con este estilo).** Varía dentro del cómic: poses, fondos de viñeta, objetos y composición distintos a los del último episodio. Si el dato de los 15 minutos salió en alguno de los 4 últimos episodios (`grep -l "15 minutos" episodes/*/script.json`), hoy no se usa.
 2. Escribe `episodes/AAAA-MM-DD-<momento-corto>-pm/script.json` con `"format"`, `"style"` y, si es prueba, `"hypothesis"` (formato abajo). Voz Eva Dorado (cuenta `calma`) salvo que la prueba diga otra cosa.

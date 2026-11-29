@@ -1,0 +1,330 @@
+{
+ "account": "calma",
+ "target": "tiktok-calma.valkyra",
+ "slot": "pm",
+ "format": "A",
+ "style": "ilustrado",
+ "topic": "Domingo por la tarde en el sofá y las ganas de fumar: no es el tabaco, es el bajón de antes del lunes; prueba a salir un momento a que te dé el aire, lleva el colgante a los labios y respira despacio; las ganas suben pero también bajan; Valkyra al final",
+ "pillar": "emocion",
+ "hook": "frase-identificacion",
+ "cta": "guardar",
+ "scenes": [
+  {
+   "say": "Domingo por la tarde. Sofá, manta… y ganas de fumar.",
+   "caption": "Domingo por la tarde. Sofá, manta… y ganas de *fumar.*",
+   "bg": {
+    "type": "room",
+    "dusk": true,
+    "sofa": true,
+    "plant": true,
+    "sofaX": 640
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "cx": 600,
+    "cy": 1100
+   },
+   "els": [
+    {
+     "t": "text",
+     "text": "Domingo",
+     "x": 540,
+     "y": 330,
+     "size": 110,
+     "a": 0.8
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 600,
+     "y": 1640,
+     "s": 1.0,
+     "face": "flat",
+     "faceAt": [
+      "ganas",
+      "worry"
+     ],
+     "top": "#C65A57"
+    },
+    {
+     "t": "blanket",
+     "x": 600,
+     "y": 1600,
+     "color": "#7E9A7A"
+    },
+    {
+     "t": "thought",
+     "x": 860,
+     "y": 820,
+     "s": 0.95,
+     "at": "fumar"
+    }
+   ]
+  },
+  {
+   "say": "No es el tabaco. Es el bajón de antes del lunes.",
+   "caption": "No es el tabaco. Es el *bajón* de antes del lunes.",
+   "bg": {
+    "type": "room",
+    "dusk": true,
+    "sofa": true,
+    "plant": true,
+    "sofaX": 640
+   },
+   "cam": {
+    "z0": 1.35,
+    "z1": 1.45,
+    "cx": 620,
+    "cy": 1180
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 600,
+     "y": 1640,
+     "s": 1.0,
+     "face": "sad",
+     "look": -1,
+     "top": "#C65A57"
+    },
+    {
+     "t": "blanket",
+     "x": 600,
+     "y": 1600,
+     "color": "#7E9A7A"
+    },
+    {
+     "t": "text",
+     "text": "lunes",
+     "x": 820,
+     "y": 760,
+     "size": 70,
+     "a": 0.55,
+     "at": "lunes"
+    }
+   ]
+  },
+  {
+   "say": "Prueba esto: sal un momento a que te dé el aire.",
+   "caption": "Prueba esto: sal un momento a que te dé el *aire.*",
+   "bg": {
+    "type": "city",
+    "dusk": true,
+    "moonX": 300
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.08,
+    "cx": 540,
+    "cy": 1050
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 600,
+     "y": 1720,
+     "s": 0.85,
+     "face": "flat",
+     "faceAt": [
+      "aire",
+      "calm"
+     ],
+     "collar": true,
+     "top": "#C65A57"
+    }
+   ]
+  },
+  {
+   "say": "Lleva el colgante a los labios y respira despacio.",
+   "caption": "Lleva el colgante a los labios y *respira despacio.*",
+   "bg": {
+    "type": "city",
+    "dusk": true,
+    "moonX": 300
+   },
+   "cam": {
+    "z0": 1.75,
+    "z1": 1.9,
+    "cx": 600,
+    "cy": 1180
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 600,
+     "y": 1720,
+     "s": 0.85,
+     "face": "calm",
+     "pose": "hold",
+     "poseAt": [
+      "labios",
+      "lips"
+     ],
+     "collar": true,
+     "glowAt": "colgante",
+     "top": "#C65A57"
+    },
+    {
+     "t": "breath",
+     "x": 655,
+     "y": 1290,
+     "at": "respira"
+    }
+   ]
+  },
+  {
+   "say": "Despacio. Las ganas suben, pero también bajan.",
+   "caption": "Despacio. Las ganas suben, pero también *bajan.*",
+   "bg": {
+    "type": "city",
+    "dusk": true,
+    "moonX": 300
+   },
+   "cam": {
+    "z0": 1.9,
+    "z1": 1.3,
+    "cx0": 600,
+    "cx1": 590,
+    "cy0": 1180,
+    "cy1": 1250
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 600,
+     "y": 1720,
+     "s": 0.85,
+     "face": "calm",
+     "pose": "lips",
+     "poseAt": [
+      "bajan",
+      "hold"
+     ],
+     "collar": true,
+     "glow": 1,
+     "top": "#C65A57"
+    },
+    {
+     "t": "breath",
+     "x": 655,
+     "y": 1290
+    }
+   ]
+  },
+  {
+   "say": "El domingo no tiene que ganarte.",
+   "caption": "El domingo no tiene que *ganarte.*",
+   "bg": {
+    "type": "room",
+    "dusk": true,
+    "sofa": true,
+    "plant": true,
+    "sofaX": 640
+   },
+   "cam": {
+    "z0": 1.05,
+    "z1": 1.1,
+    "cx": 600,
+    "cy": 1100
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 600,
+     "y": 1640,
+     "s": 1.0,
+     "face": "smile",
+     "collar": true,
+     "glow": 0.6,
+     "top": "#C65A57"
+    },
+    {
+     "t": "blanket",
+     "x": 600,
+     "y": 1600,
+     "color": "#7E9A7A"
+    },
+    {
+     "t": "mug",
+     "x": 880,
+     "y": 1530,
+     "s": 1.0
+    },
+    {
+     "t": "heart",
+     "x": 600,
+     "y": 820,
+     "s": 1.1,
+     "at": "ganarte"
+    }
+   ]
+  },
+  {
+   "say": "Valkyra. Síguenos y guárdalo para el domingo.",
+   "caption": "Valkyra. Síguenos y *guárdalo* para el domingo.",
+   "bg": {
+    "type": "end"
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.03,
+    "cx": 540,
+    "cy": 1000
+   },
+   "els": [
+    {
+     "t": "pendant",
+     "x": 540,
+     "y": 560,
+     "s": 1.0
+    },
+    {
+     "t": "text",
+     "text": "Valkyra",
+     "x": 540,
+     "y": 1020,
+     "size": 130,
+     "color": "gold"
+    },
+    {
+     "t": "pill",
+     "text": "SÍGUENOS",
+     "x": 540,
+     "y": 1170,
+     "fill": "line",
+     "at": "Síguenos"
+    },
+    {
+     "t": "pill",
+     "text": "GUÁRDALO",
+     "x": 540,
+     "y": 1280,
+     "at": "guárdalo"
+    }
+   ]
+  }
+ ],
+ "caption": "Domingo por la tarde, sofá, manta… y ganas de fumar 🛋️🚬 A veces no es el tabaco: es el bajón de antes del lunes. Prueba esto: sal un momento a que te dé el aire, lleva el colgante a los labios y respira despacio. Las ganas suben, pero también bajan. El domingo no tiene que ganarte 💛 Guárdalo para el próximo domingo o mándaselo a quien lo esté dejando. ¿A ti también se te hace cuesta arriba el domingo por la tarde?",
+ "hashtags": [
+  "#dejardefumar",
+  "#sintabaco",
+  "#ganasdefumar",
+  "#domingo",
+  "#calma",
+  "#valkyra"
+ ],
+ "cover": {
+  "title": [
+   "Domingo y",
+   "ganas de *fumar*"
+  ],
+  "t": 3.8
+ },
+ "tiktok_title": "Domingo por la tarde y ganas de fumar: prueba esto"
+}
