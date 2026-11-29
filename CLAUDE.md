@@ -3,7 +3,7 @@
 > **DESDE EL 29-11-2026 (decisión del usuario): TikTok @calma.valkyra cada día a las 17:30 (Madrid) con el estilo ILUSTRADO (`"style": "ilustrado"`, `engine/ilustrado/SKILL.md`; los pasos de abajo).**
 > - En Metricool, @calma.valkyra está dentro de la marca **"La Gran Pregunta." (blogId 7796197)**: usa SOLO `providers: [{"network": "tiktok"}]`. Nunca publiques en el Instagram, YouTube ni Facebook de esa marca.
 > - **TikTok @neurokalm.oficial + Instagram @neurokalm (Reel): estilo LIBRETA (`"style": "libreta"`, `engine/libreta/SKILL.md`), 1 vídeo al día a una hora distinta cada día entre las 16:00 y las 20:00 (Madrid).** Metricool blogId **7796202** ("neurokalm cuenta principal"): un post con providers `[tiktok]` y otro con `[instagram]` (`instagramData: {type: REEL, showReelOnFeed: true, isAiGenerated: true}`), los dos a la misma hora. Carpeta `episodes/AAAA-MM-DD-<momento>-libreta`. Tema distinto al del vídeo ilustrado del mismo día.
-> - **TikTok @valkyra.oficial: PARADO** hasta que el usuario diga qué estilo lleva.
+> - **TikTok @valkyra.oficial: estilo CINE MUDO (`"style": "mudo"`, `engine/mudo/SKILL.md`), voz de hombre (Carlos, `"account": "oficial"`), 1 vídeo al día a una hora distinta cada día entre las 9:00 y las 13:00 (Madrid).** Metricool blogId **7738323** ("Valkyra 2-3era cuenta"), SOLO providers `[tiktok]` (nunca el Instagram ni el YouTube de esa marca). Carpeta `episodes/AAAA-MM-DD-<momento>-mudo`. Temas de mañana.
 > - Lo de abajo (pasos, guía v2, estilos cómic/cine/collage, 3 cuentas a las 18:00) queda como referencia de contenido; donde choque con este bloque, manda este bloque.
 
 ## Pasos de cada ejecución (TikTok @calma.valkyra, 17:30)
@@ -14,7 +14,7 @@
 4. Repasa el checklist y la ortografía de voz, subtítulos y caption.
 5. `git add -A && git commit && git push origin main`; comprueba con curl que dan 200 `https://raw.githubusercontent.com/neurokalminfo-arch/valkyra-videos/main/episodes/<id>/final.mp4` y `.../cover.jpg`.
 6. Programa en Metricool: `createScheduledPost`, blogId **7796197**, providers `[tiktok]`, hoy a las **17:30** Europe/Madrid (si ya son más de las 17:20, 15 minutos después de ahora), `draft: false`, `autoPublish: true`, `videoThumbnailUrl` = cover.jpg, `tiktokData: {title: tiktok_title, privacyOption: PUBLIC_TO_EVERYONE, isAigc: true}`, texto = caption + hashtags. Si rechaza la portada, repite sin `videoThumbnailUrl`. Comprueba con `getScheduledPosts` (blogId 7796197) que queda con `draft: false`.
-   - En la tarea de @calma.valkyra NO programes nada en otras cuentas ni marcas (Fetbull, Airnaze, Instagram/YouTube de La Gran Pregunta, @neurokalm, @valkyra.oficial, @neurokalm.oficial). La tarea de libreta hace lo mismo con sus pasos (iguales, cambiando estilo, cuentas y hora) y solo publica en @neurokalm.oficial + Instagram @neurokalm.
+   - En la tarea de @calma.valkyra NO programes nada en otras cuentas ni marcas (Fetbull, Airnaze, Instagram/YouTube de La Gran Pregunta, @neurokalm, @valkyra.oficial, @neurokalm.oficial). Las tareas de libreta y de cine mudo siguen los mismos pasos (cambiando estilo, cuentas y hora) y cada una solo publica en sus cuentas.
 
 ---
 

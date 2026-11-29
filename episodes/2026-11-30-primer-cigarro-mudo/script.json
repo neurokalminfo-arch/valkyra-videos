@@ -1,0 +1,339 @@
+{
+ "account": "oficial",
+ "target": "tiktok-valkyra.oficial",
+ "style": "mudo",
+ "topic": "El primer cigarro del día no lo pide el cuerpo, lo pide la costumbre (café, balcón y piti); truco: cambia el orden por la mañana (primero agua y ducha) y toma el café lejos de donde fumabas; si vuelven las ganas, algo dorado en la mano: Valkyra",
+ "pillar": "truco",
+ "hook": "contraintuitivo",
+ "cta": "guardar",
+ "scenes": [
+  {
+   "say": "El primer cigarro del día no lo pide tu cuerpo.",
+   "caption": "El primer *cigarro* del día no lo pide tu cuerpo.",
+   "instant": true,
+   "bg": {
+    "spotX": 430
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "cy": 1200
+   },
+   "els": [
+    {
+     "t": "clock",
+     "x": 760,
+     "y": 1560,
+     "s": 0.8,
+     "ringAt": 0,
+     "ringFor": 1.6
+    },
+    {
+     "t": "mime",
+     "x": 420,
+     "y": 1600,
+     "s": 1.25,
+     "who": "el",
+     "moustache": true,
+     "face": "o",
+     "faceAt": [
+      "cuerpo",
+      "serious"
+     ],
+     "pose": "up",
+     "poseAt": [
+      "cuerpo",
+      "rest"
+     ]
+    },
+    {
+     "t": "cig",
+     "x": 860,
+     "y": 1180,
+     "s": 0.85,
+     "face": "sly",
+     "at": "cigarro"
+    }
+   ]
+  },
+  {
+   "say": "Lo pide la costumbre: café, balcón y piti.",
+   "caption": "Lo pide la *costumbre:* café, balcón y piti.",
+   "bg": {
+    "spotX": 540,
+    "dark": 0.2
+   },
+   "els": [
+    {
+     "t": "card",
+     "text": "¿Tu cuerpo?",
+     "x": 540,
+     "y": 620,
+     "w": 600,
+     "strike": "costumbre"
+    },
+    {
+     "t": "card",
+     "text": "La costumbre",
+     "x": 540,
+     "y": 800,
+     "w": 600,
+     "color": "gold",
+     "at": "costumbre"
+    },
+    {
+     "t": "cup",
+     "x": 300,
+     "y": 1560,
+     "s": 0.9,
+     "at": "café"
+    },
+    {
+     "t": "cig",
+     "x": 760,
+     "y": 1560,
+     "s": 0.9,
+     "face": "sly",
+     "at": "piti"
+    }
+   ]
+  },
+  {
+   "say": "Mañana cambia el orden: primero agua y ducha.",
+   "caption": "Mañana cambia el orden: primero *agua* y *ducha.*",
+   "bg": {
+    "spotX": 540
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "els": [
+    {
+     "t": "card",
+     "text": "1. Agua",
+     "x": 540,
+     "y": 620,
+     "w": 480,
+     "font": "serif",
+     "at": "agua"
+    },
+    {
+     "t": "card",
+     "text": "2. Ducha",
+     "x": 540,
+     "y": 800,
+     "w": 480,
+     "font": "serif",
+     "at": "ducha"
+    },
+    {
+     "t": "mime",
+     "x": 380,
+     "y": 1620,
+     "s": 1.15,
+     "who": "el",
+     "moustache": true,
+     "face": "neutral",
+     "faceAt": [
+      "agua",
+      "smile"
+     ],
+     "pose": "point"
+    },
+    {
+     "t": "glass",
+     "x": 760,
+     "y": 1560,
+     "s": 1.1,
+     "at": "agua"
+    }
+   ]
+  },
+  {
+   "say": "Y el café, lejos de donde fumabas.",
+   "caption": "Y el café, *lejos* de donde fumabas.",
+   "bg": {
+    "spotX": 700
+   },
+   "els": [
+    {
+     "t": "cig",
+     "x": 260,
+     "y": 1560,
+     "s": 0.9,
+     "face": "grumpy",
+     "faceAt": [
+      "lejos",
+      "sad"
+     ]
+    },
+    {
+     "t": "cup",
+     "x": 380,
+     "y": 1560,
+     "s": 0.9,
+     "moveTo": [
+      760,
+      1560
+     ],
+     "moveAt": "lejos"
+    },
+    {
+     "t": "card",
+     "text": "lejos",
+     "x": 760,
+     "y": 900,
+     "w": 360,
+     "h": 130,
+     "at": "lejos"
+    }
+   ]
+  },
+  {
+   "say": "Si vuelven las ganas, ten algo dorado a mano.",
+   "caption": "Si vuelven las ganas, ten algo *dorado* a mano.",
+   "bg": {
+    "spotX": 540,
+    "warm": 1
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.08,
+    "cy": 1250
+   },
+   "els": [
+    {
+     "t": "mime",
+     "x": 240,
+     "y": 1640,
+     "s": 1.05,
+     "who": "el",
+     "moustache": true,
+     "face": "serious",
+     "faceAt": [
+      "dorado",
+      "o"
+     ],
+     "pose": "rest",
+     "poseAt": [
+      "dorado",
+      "up"
+     ]
+    },
+    {
+     "t": "box",
+     "x": 540,
+     "y": 1600,
+     "s": 0.85,
+     "openAt": "dorado"
+    },
+    {
+     "t": "cig",
+     "x": 880,
+     "y": 1600,
+     "s": 0.8,
+     "face": "grumpy",
+     "faceAt": [
+      "dorado",
+      "scared"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Valkyra: algo en la mano en vez del piti.",
+   "caption": "*Valkyra:* algo en la mano en vez del piti.",
+   "bg": {
+    "spotX": 540,
+    "warm": 1
+   },
+   "cam": {
+    "z0": 1.35,
+    "z1": 1.45,
+    "cy": 1180
+   },
+   "els": [
+    {
+     "t": "mime",
+     "x": 540,
+     "y": 1640,
+     "s": 1.25,
+     "who": "el",
+     "moustache": true,
+     "face": "calm",
+     "pose": "hold",
+     "poseAt": [
+      "mano",
+      "lips"
+     ],
+     "glow": 1
+    },
+    {
+     "t": "cig",
+     "x": 860,
+     "y": 1600,
+     "s": 0.8,
+     "face": "sad",
+     "exit": "piti"
+    }
+   ]
+  },
+  {
+   "say": "Síguenos y guárdalo para mañana.",
+   "caption": "Síguenos y *guárdalo* para mañana.",
+   "bg": {
+    "spotX": 540,
+    "warm": 1,
+    "dark": 0.35
+   },
+   "els": [
+    {
+     "t": "pendant",
+     "x": 540,
+     "y": 640,
+     "s": 1.0
+    },
+    {
+     "t": "big",
+     "text": "Valkyra",
+     "x": 540,
+     "y": 1110,
+     "size": 150
+    },
+    {
+     "t": "cta",
+     "x": 540,
+     "y": 1310,
+     "items": [
+      {
+       "text": "Síguenos",
+       "at": "Síguenos"
+      },
+      {
+       "text": "Guárdalo",
+       "at": "guárdalo"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "caption": "El primer cigarro del día no lo pide tu cuerpo: lo pide la costumbre ☕🚬 Café, balcón y piti, siempre en el mismo orden. Mañana cámbialo: primero agua y ducha, y el café lejos de donde fumabas. Si vuelven las ganas, ten algo en la mano: Valkyra, en el perfil. Guárdalo para mañana y mándaselo a quien lo esté dejando. ¿Cuál es tu primer piti del día? 👇",
+ "hashtags": [
+  "#dejardefumar",
+  "#sintabaco",
+  "#ganasdefumar",
+  "#primercigarro",
+  "#mañanas",
+  "#valkyra"
+ ],
+ "cover": {
+  "title": [
+   "El primer *cigarro*",
+   "no lo pide tu cuerpo"
+  ],
+  "t": 1.2
+ },
+ "tiktok_title": "El primer cigarro del día no lo pide tu cuerpo"
+}

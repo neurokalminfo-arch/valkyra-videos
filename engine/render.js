@@ -7,7 +7,7 @@ const prev = process.argv[3] === '--preview' ? process.argv[4].split(',').map(Nu
 const coverMode = process.argv[3] === '--cover';
 let script = JSON.parse(fs.readFileSync(path.join(ep, 'script.json')));
 let timing = JSON.parse(fs.readFileSync(path.join(ep, 'timing.json')));
-if (coverMode && !['collage', 'comic', 'ilustrado', 'libreta'].includes(script.style)) { // portada: una sola escena con el texto de 'cover' (o la primera escena)
+if (coverMode && !['collage', 'comic', 'ilustrado', 'libreta', 'mudo'].includes(script.style)) { // portada: una sola escena con el texto de 'cover' (o la primera escena)
   const c = script.cover || script.scenes[0];
   const zone = c.zone !== undefined ? c.zone : { type: 'pendant' };
   script = { ...script, cover: true, scenes: [{ kicker: c.kicker, title: c.title, zone, bg: c.bg !== undefined ? c.bg : (script.account === 'oficial' ? { type: 'night' } : undefined) }] };
@@ -19,7 +19,7 @@ const FPS = 30, LEAD = 0.3, dur = timing.duration + LEAD;
   const b = await chromium.launch();
   const p = await b.newPage({ viewport: { width: 1080, height: 1920 } });
   await p.addInitScript(d => { window.DATA = d; }, { script, timing });
-  const ilu = ['ilustrado', 'libreta'].includes(script.style); // plantilla propia + banda sonora propia (engine/<estilo>/audio.py)
+  const ilu = ['ilustrado', 'libreta', 'mudo'].includes(script.style); // plantilla propia + banda sonora propia (engine/<estilo>/audio.py)
   const collage = ['collage', 'comic'].includes(script.style); // los dos usan eventos + banda sonora de collage/audio.py
   await p.goto('file://' + path.join(__dirname, ilu ? script.style + '/template.html' : script.style === 'comic' ? 'comic/template.html' : collage ? 'collage/template.html' : 'template.html'));
   await p.evaluate(() => document.fonts.ready);

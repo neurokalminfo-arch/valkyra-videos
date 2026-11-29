@@ -1,0 +1,29 @@
+---
+name: valkyra-mudo
+description: Estilo "cine mudo" para el TikTok @valkyra.oficial (desde el 29-11-2026, decisión del usuario, a partir de un vídeo de referencia). Película antigua en blanco y negro: telón de rayas, foco de luz, grano y parpadeo, mimos de cara blanca, un cigarro con bigote, intertítulo arriba que se escribe con la voz y un solo color, el dorado del colgante. Voz de hombre (Carlos). Todo se dibuja con código (engine/mudo/template.html).
+---
+
+# Valkyra · estilo CINE MUDO (TikTok @valkyra.oficial)
+
+Referencia: escenario con telón gris de rayas y un foco que cae desde arriba, suelo oscuro, viñeta fuerte, grano, parpadeo, rayas y polvo de película, marco negro redondeado. Arriba, un intertítulo (caja negra con doble marco y esquinas art déco) en serif: lo dicho en blanco, lo que viene atenuado, `*palabra*` en dorado. Personajes: mimos con túnica negra, cara blanca y labios rojos (`who: "el"` con bombín y `moustache`, o `"ella"` con melena), y el cigarro gruñón con bigote. El único color fuerte es el dorado del colgante (y la brasa del cigarro). Piano de salón y ruido de proyector (engine/mudo/audio.py). Voz Carlos (`"account": "oficial"`). 18–25 s.
+
+## script.json
+`"style": "mudo"`, `"account": "oficial"`. Cada escena: `say`, `caption` (opcional), `instant: true` en la escena 0 (intertítulo completo desde el fotograma 0), `same: true` (sin corte), `bg: {spotX, warm (0–1, luz más cálida), dark (0–1)}`, `cam: {z0, z1, cx, cy}`, `els`.
+Zona de juego: y 450–1650 (el intertítulo ocupa y 110–300). El suelo empieza en y=1560: ancla ahí los pies.
+`els` (`at` = palabra en la que aparece; `faceAt`/`poseAt: [palabra, valor]`; `exit: palabra` = sale por la derecha; `moveTo: [x, y]` + `moveAt`):
+- `mime` · `x, y, s, who: el|ella, moustache, face: neutral|smile|o|sad|calm|serious, pose: rest|wave|up|point|hold|lips, collar, glow / glowAt`.
+- `cig` · `face: grumpy|angry|sad|scared|sly|happy`, `moustache: false` para quitarlo.
+- `box` (caja negra que se abre en `openAt` y sube el colgante con brillo), `pendant` (colgante grande), `cup`, `glass`, `clock` (`ringAt`, `ringFor`).
+- `card` (cartel con marco: `text, w, h, size, font: serif|italic, color: gold, strike: palabra` = tachado rojo, `ghost` + `solidAt`), `big` (texto grande dorado, p. ej. "Valkyra"), `cta` (`items: [{text, at}]`).
+- `cover`: `{"title": ["línea", "con *dorado*"], "t": segundo}`.
+
+## Reglas
+- Escena 0 = gancho: nombra el cigarro/tabaco/fumar/piti.
+- Estructura: gancho que sorprende → el momento → un truco concreto en carteles → la caja que se abre con algo dorado → "Valkyra" al final → CTA (síguenos + guardar/compartir/comentar).
+- Franja de 9 a 13 h: momentos de mañana (despertar, primer café, camino al trabajo, pausa de media mañana, antes de comer).
+- Tono de chico, informal y directo (segunda persona, "piti" vale). Sin precios ni "promoción", sin promesas ni claims médicos; cifras solo de datos.md.
+- Cambia cada día el momento, los objetos y las poses. Objeto nuevo → dibújalo en template.html (plano, en grises; solo el dorado tiene color) y documéntalo aquí.
+
+## Flujo
+1. `python3 engine/tts.py <ep>` · 2. `node engine/render.js <ep> --preview t1,t2,…` y míralos · 3. `node engine/render.js <ep>` y `--cover`.
+Ejemplo: `episodes/2026-11-30-primer-cigarro-mudo/script.json`.
