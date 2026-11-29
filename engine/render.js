@@ -36,7 +36,7 @@ const FPS = 30, LEAD = 0.3, dur = timing.duration + LEAD;
   }
   const tmp = path.join(ep, 'video_tmp.mp4'), silent = path.join(ep, 'silent_tmp.mp4');
   const ff = spawn('ffmpeg', ['-y', '-v', 'error', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-',
-    '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-pix_fmt', 'yuv420p', silent], { stdio: ['pipe', 'inherit', 'inherit'] });
+    '-c:v', 'libx264', '-preset', 'veryfast', '-crf', script.style === 'mudo' ? '26' : '18', '-pix_fmt', 'yuv420p', silent], { stdio: ['pipe', 'inherit', 'inherit'] });
   const N = Math.ceil(dur * FPS);
   for (let f = 0; f < N; f++) {
     await p.evaluate(t => render(t), f / FPS - LEAD);
