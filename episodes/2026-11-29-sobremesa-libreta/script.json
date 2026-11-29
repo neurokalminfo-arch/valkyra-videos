@@ -1,0 +1,326 @@
+{
+ "account": "calma",
+ "target": "tiktok-neurokalm.oficial+instagram-neurokalm",
+ "style": "libreta",
+ "topic": "El cigarro más difícil no es el de la noche, es el de después de comer: plato vacío, sobremesa y las manos quietas; truco de hoy: levántate de la mesa nada más terminar y dale a la mano un gesto nuevo; Valkyra al final como ese gesto",
+ "pillar": "truco",
+ "hook": "contraintuitivo",
+ "cta": "guardar",
+ "scenes": [
+  {
+   "say": "Tu cigarro más difícil no es el de la noche.",
+   "head": "Tu cigarro más difícil no es el de la ~noche.~",
+   "instant": true,
+   "els": [
+    {
+     "t": "moon",
+     "x": 560,
+     "y": 760,
+     "s": 1.3
+    },
+    {
+     "t": "cig",
+     "x": 420,
+     "y": 1250,
+     "s": 1.25,
+     "lit": true,
+     "arms": "wave",
+     "face": "sly",
+     "faceAt": [
+      "noche",
+      "o"
+     ]
+    },
+    {
+     "t": "note",
+     "text": "la noche",
+     "x": 760,
+     "y": 1080,
+     "rot": -6,
+     "at": "noche"
+    },
+    {
+     "t": "cross",
+     "x": 560,
+     "y": 900,
+     "s": 1.6,
+     "at": "noche"
+    },
+    {
+     "t": "table",
+     "x": 540,
+     "y": 1420,
+     "w": 760
+    }
+   ]
+  },
+  {
+   "say": "Es el de después de comer.",
+   "head": "Es el de *después de comer.*",
+   "els": [
+    {
+     "t": "table",
+     "x": 540,
+     "y": 1300,
+     "w": 820
+    },
+    {
+     "t": "plate",
+     "x": 520,
+     "y": 1220,
+     "s": 1.25,
+     "face": "smile"
+    },
+    {
+     "t": "cig",
+     "x": 860,
+     "y": 1180,
+     "s": 0.55,
+     "lying": true,
+     "face": "sly"
+    },
+    {
+     "t": "note",
+     "text": "sobremesa",
+     "x": 520,
+     "y": 940,
+     "rot": -4,
+     "at": "comer"
+    },
+    {
+     "t": "ring",
+     "x": 520,
+     "y": 940,
+     "w": 360,
+     "h": 130,
+     "at": "comer",
+     "dur": 0.4
+    }
+   ]
+  },
+  {
+   "say": "Plato vacío, sobremesa… y las manos quietas.",
+   "head": "Plato vacío, sobremesa… y las manos *quietas.*",
+   "same": false,
+   "els": [
+    {
+     "t": "table",
+     "x": 540,
+     "y": 1300,
+     "w": 820
+    },
+    {
+     "t": "plate",
+     "x": 400,
+     "y": 1220,
+     "s": 0.95,
+     "face": "calm"
+    },
+    {
+     "t": "hand",
+     "x": 800,
+     "y": 1080,
+     "s": 0.9,
+     "rot": 12,
+     "face": "worry",
+     "at": "manos"
+    },
+    {
+     "t": "marks",
+     "text": "??",
+     "x": 690,
+     "y": 770,
+     "at": "quietas"
+    },
+    {
+     "t": "cig",
+     "x": 300,
+     "y": 1500,
+     "s": 0.45,
+     "lying": true,
+     "face": "sly"
+    }
+   ]
+  },
+  {
+   "say": "Hoy prueba esto: levántate nada más terminar.",
+   "head": "*Hoy* prueba esto: levántate nada más terminar.",
+   "els": [
+    {
+     "t": "big",
+     "text": "HOY",
+     "x": 330,
+     "y": 640,
+     "size": 170,
+     "at": "Hoy"
+    },
+    {
+     "t": "sticky",
+     "text": "prueba\nesto:",
+     "x": 690,
+     "y": 640,
+     "w": 260,
+     "h": 200,
+     "size": 58,
+     "at": "prueba"
+    },
+    {
+     "t": "table",
+     "x": 330,
+     "y": 1250,
+     "w": 420
+    },
+    {
+     "t": "plate",
+     "x": 330,
+     "y": 1185,
+     "s": 0.6
+    },
+    {
+     "t": "shoes",
+     "x": 790,
+     "y": 1380,
+     "s": 1.4,
+     "face": "smile",
+     "at": "levántate"
+    },
+    {
+     "t": "arrow",
+     "from": [
+      380,
+      1080
+     ],
+     "to": [
+      760,
+      1240
+     ],
+     "bend": -160,
+     "dash": true,
+     "at": "levántate"
+    },
+    {
+     "t": "note",
+     "text": "¡arriba!",
+     "x": 600,
+     "y": 980,
+     "rot": -8,
+     "at": "terminar"
+    }
+   ]
+  },
+  {
+   "say": "Y dale a esa mano un gesto nuevo.",
+   "head": "Y dale a esa mano un *gesto nuevo.*",
+   "els": [
+    {
+     "t": "hand",
+     "x": 540,
+     "y": 1200,
+     "s": 1.5,
+     "face": "worry",
+     "faceAt": [
+      "gesto",
+      "smile"
+     ],
+     "holdAt": [
+      "gesto",
+      "hold"
+     ]
+    },
+    {
+     "t": "note",
+     "text": "gesto nuevo",
+     "x": 560,
+     "y": 1560,
+     "rot": -3,
+     "at": "nuevo"
+    },
+    {
+     "t": "hearts",
+     "x": 760,
+     "y": 760,
+     "at": "nuevo",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "say": "Ese gesto puede ser Valkyra.",
+   "head": "Ese gesto puede ser *Valkyra.*",
+   "els": [
+    {
+     "t": "hand",
+     "x": 560,
+     "y": 1250,
+     "s": 1.5,
+     "face": "calm",
+     "hold": "lips",
+     "glow": true
+    },
+    {
+     "t": "big",
+     "text": "Valkyra",
+     "x": 540,
+     "y": 1600,
+     "size": 140,
+     "color": "gold",
+     "at": "Valkyra"
+    }
+   ]
+  },
+  {
+   "say": "Síguenos y guárdalo para después de comer.",
+   "head": "Síguenos y *guárdalo* para después de comer.",
+   "els": [
+    {
+     "t": "plate",
+     "x": 330,
+     "y": 1250,
+     "s": 0.6,
+     "face": "smile"
+    },
+    {
+     "t": "pendant",
+     "x": 800,
+     "y": 1230,
+     "s": 0.8,
+     "rot": 15,
+     "face": "smile",
+     "glow": true
+    },
+    {
+     "t": "cta",
+     "x": 540,
+     "y": 760,
+     "items": [
+      {
+       "text": "+ Síguenos",
+       "at": "Síguenos"
+      },
+      {
+       "text": "Guárdalo",
+       "at": "guárdalo"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "caption": "Tu cigarro más difícil no es el de la noche: es el de después de comer 🍽️🚬 Plato vacío, sobremesa… y las manos quietas. Hoy prueba esto: levántate de la mesa nada más terminar y dale a esa mano un gesto nuevo. Ese gesto puede ser Valkyra (lo tienes en el perfil). Guárdalo para la próxima sobremesa o mándaselo a quien lo esté dejando 💛 ¿Cuál es tu cigarro más difícil del día? Te leo 👇",
+ "hashtags": [
+  "#dejardefumar",
+  "#sintabaco",
+  "#ganasdefumar",
+  "#sobremesa",
+  "#habitos",
+  "#valkyra"
+ ],
+ "cover": {
+  "title": [
+   "Tu cigarro",
+   "más *difícil*"
+  ],
+  "t": 1.2
+ },
+ "tiktok_title": "Tu cigarro más difícil no es el de la noche"
+}

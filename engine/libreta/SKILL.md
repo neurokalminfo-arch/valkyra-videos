@@ -1,0 +1,27 @@
+---
+name: valkyra-libreta
+description: Estilo "libreta" para TikTok @neurokalm.oficial e Instagram @neurokalm (desde el 29-11-2026, decisión del usuario, a partir de un vídeo de referencia). Página de libreta de espiral, dibujos a lápiz con trama, objetos con cara, anotaciones a boli azul que se escriben solas y titular en negrita arriba con subrayador dorado. Todo se dibuja con código (engine/libreta/template.html).
+---
+
+# Valkyra · estilo LIBRETA (@neurokalm.oficial + Instagram @neurokalm)
+
+Referencia: papel crema con renglones, margen rojo y espiral a la izquierda; dibujos de línea negra que "hierven" un poco (trazo doble), trama de rayas para las sombras, objetos cotidianos con ojos y boca (cigarro, taza, plato, mano, colgante, luna, zapatillas…), anotaciones a boli azul en letra a mano (Caveat) que se escriben con un boli que se mueve, círculos azules, cruces rojas, flechas discontinuas, pósits amarillos y subrayador dorado. Arriba, el titular en Inter negrita aparece palabra a palabra con la voz. Cambio de escena = página que entra desde la derecha. Música: marimba ligera (engine/libreta/audio.py). Voz Eva Dorado. 15–25 s, ritmo rápido.
+
+## script.json
+`"style": "libreta"`. Cada escena: `say`, `head` (titular; por defecto `say`; `*palabra*` = subrayador dorado, `~palabra~` = tachado rojo), `instant: true` en la escena 0 (titular completo desde el fotograma 0), `same: true` (sin pasar página), `cam: {z0, z1, cx, cy}`, `els`.
+Zona de dibujo: y 450–1600 (el titular ocupa y 180–360; abajo tapan los botones de la app).
+`els` (`at` = palabra en la que aparece; los objetos entran con un pequeño rebote):
+- Objetos con cara (`face: smile|calm|sad|worry|o|sly|flat`, `faceAt: [palabra, cara]`, `s`, `rot`, `exit: palabra` = sale volando): `cig` (`lit`, `arms: true|"wave"`, `hat`, `lying`), `mug`, `plate`, `hand` (`hold: "hold"|"lips"`, `holdAt`, `glow`), `pendant` (`lips`, `glow`), `moon`, `door`, `shoes`.
+- `table` (`x, y, w`).
+- Anotaciones: `note` (texto a boli, `color: blue|red|gold`, `size`, `rot`), `ring` (círculo azul: `x, y, w, h`), `cross` (X roja: `s`), `arrow` (`from, to, bend, dash, color`), `sticky` (pósit: `text` con `\n`, `w, h, size, rot`), `big` (palabra grande a mano con subrayador: `text, size, color`), `marks` (`text: "??"`), `hearts` (`n`), `cta` (pósits finales: `items: [{text, at}]`).
+- `cover`: `{"title": ["línea", "con *subrayado*"], "t": segundo}`.
+
+## Reglas
+- Escena 0 = gancho: nombra el cigarro/tabaco/fumar y se lee entero desde el fotograma 0 (`instant: true`).
+- Estructura: gancho que sorprende → el momento (objetos con cara) → "Hoy prueba esto:" + un truco concreto → la mano y el gesto nuevo → "Ese gesto puede ser Valkyra" → CTA (síguenos + guardar/compartir/comentar).
+- Sin precios ni "promoción", sin promesas ni claims médicos; cifras solo de datos.md.
+- Cambia cada día el momento y los objetos. Si hace falta un objeto nuevo, dibújalo en template.html con `inkStroke` + `hatch` + `face` y añádelo a `DRAW` y aquí.
+
+## Flujo
+1. `python3 engine/tts.py <ep>` · 2. `node engine/render.js <ep> --preview t1,t2,…` (uno al final de cada escena) y míralos · 3. `node engine/render.js <ep>` y `--cover`.
+Ejemplo: `episodes/2026-11-29-sobremesa-libreta/script.json`.
