@@ -1,34 +1,33 @@
 # Aprendizajes (lo actualiza el análisis semanal; léelo antes de escribir cada guion)
 
-Última actualización: 2026-11-22 · base: 12 reels de la fábrica en IG con ≥2 días (10–19 nov), 10 TikTok @valkyra.oficial, 1 TikTok calma, 16 publicaciones del equipo. Tabla: `analytics/2026-11-22.csv`. Medianas, no medias.
-Huecos: 20-11 pm (las 2 cuentas), 19-11 TikTok calma y 19-11 TikTok oficial NO se publicaron (borrador en Metricool). TikTok calma: al pasar la cuenta a @neurokalm.oficial (20-11) Metricool perdió los datos de los vídeos anteriores → solo hay 1 dato de TikTok calma. Los del 21-11 tienen 1 día y los del 22-11 ninguno.
+Última actualización: 2026-11-29 · base: vídeos de la fábrica del 16 al 27-11 con ≥2 días (IG 10, TikTok @valkyra.oficial 9, TikTok @neurokalm.oficial 6) + publicaciones del equipo. Tabla: `analytics/2026-11-29.csv`. Medianas, no medias. Todo IG es orgánico (Metricool no muestra gasto); en TikTok Metricool no dice si algo se promocionó.
+Huecos: 26-11 (acompañar) quedó en BORRADOR en IG y TikTok oficial y no salió en ninguna cuenta; 27-11 (manos) quedó en BORRADOR en IG; 28-11 (cena) no se programó en 7738323 y en @neurokalm.oficial salió el 29-11 a las 09:03. Del formato A/B de la guía v2 solo hay 2 vídeos medibles.
 
 ## Reglas que ya sabemos (con su prueba)
-1. **`emocion` + gancho `contraintuitivo` es lo más fiable de la fábrica.** IG: emocion mediana 1.502 (4 vídeos) frente a truco 761 (3) y producto 698 (2). Contraintuitivo 1.602 (3: recaída 2.177, pausa 1.602, "no se lo cuentes a todos" 1.402) frente a pregunta 867 (3) y frase-identificación 815 (3).
-2. **El valor para guardar viene del formato "plan paso a paso con tiempos", no de pedirlo.** La muestra collage "Las ganas duran 15 min: minuto 1, 5, 10, 15" (kit, gancho dato, 39 s): IG 4.450 visualizaciones, 65 guardados (14,6/1.000), 40 compartidos (9/1.000), 12,3 s vistos. El resto de la fábrica: 2,5–9 guardados/1.000.
-3. **El gancho sigue flojo en IG**: salto 3 s mediana 53,8 % (46–58 %). El mejor reel del equipo esta semana: 28,1 %.
-4. **CORRECCIÓN: @valkyra.oficial NO tiene techo de cuenta; el techo es de nuestro formato.** Fábrica: 10 de 10 entre 696 y 824 (mediana 751), haga lo que haga. Equipo en la misma cuenta: 5.811 (20-11, relato de 40 s) y 2.379 (15-11, 10 s). TikTok no empuja nuestros vídeos más allá del primer grupo de prueba.
-5. **Lo que rompe techo esta semana es un relato en 1ª persona, no una lista.** Equipo 20-11 "Todo el mundo te dice que lo dejes; nadie te explica qué hacer en ese momento" → IG 10.002 (salto 3 s 28 %, 15,8 s vistos, 26 compartidos, 11 comentarios), TikTok oficial 5.811, TikTok neurokalm 1.852. Tensión ("todos dicen X, nadie dice Y"), momentos concretos (café, salir del curro, día de mierda), el producto al final como "otra opción", sin pasos numerados.
-6. **Pedir comentarios sigue sin dar comentarios**: fábrica 0–1 por vídeo (12-11 am: 4). El relato del equipo sacó 11 sin pedirlo con palabra clave.
-7. `producto` de la fábrica rinde por debajo (IG 867 y 528). El del equipo (relato + producto al final) es el más visto de la semana: el problema es cómo lo contamos, no el producto.
+1. **TikTok tiene un techo de ~700 para todo lo que hace la fábrica, en las dos cuentas.** @valkyra.oficial: 9 de 9 entre 655 y 835 (mediana 706), sea cine, cómic, kit, emoción, POV, A o B. @neurokalm.oficial: mediana 710 (379–1.568). Cambiar gancho, pilar o estilo no lo mueve.
+2. **El relato del equipo rompe el techo en las 3 cuentas; nuestra copia del guion, no.** Equipo 20-11 ("Todo el mundo te dice que dejes ese hábito…", 40 s): IG 10.943 (salto 3 s 28 %, 16,3 s vistos, 28 compartidos, 12 comentarios), TikTok oficial 22.303, TikTok neurokalm (versión "Pensaba que lo difícil era decir se acabó", 42 s) 3.482. La fábrica probó relato en 1ª persona en oficial (23-11: 655; 24-11: 660) y el manifiesto con el mismo gancho (27-11 manos: 799 y 733): nada. Lo que cambia no es solo el texto (sospecha: imagen real/persona y voz propia frente a animación con voz IA; sin comprobar).
+3. **Instagram sí responde a la fábrica y va a más.** Mediana IG 16–21-11: 1.188 (6 vídeos); 22–25-11: 2.507 (4 vídeos, todos >1.800).
+4. **Gancho `dato` y `contraintuitivo` > `frase-identificacion` en IG** (se repite 2 semanas): dato 3.909 (2: muestra 15 min 4.791, "ya es tarde" 3.027), contraintuitivo 2.304 (3), frase-identificación 1.121 (3), pregunta 845 (1).
+5. **El plan concreto para un momento fijo es lo que se guarda.** Guardados/1.000 en IG: muestra "minuto 1, 5, 10, 15" 14,6; "el lunes se prepara el domingo" (3 pasos con hora, 22-11) 11,3 (y 1.568 en TikTok neurokalm, su mejor vídeo de fábrica). Mediana fábrica: 5,4.
+6. **Pedir "compártelo" no da compartidos.** CTA compartir: 1,9 compartidos/1.000 (4 vídeos); CTA guardar: 1,7 (5). Comentarios de la fábrica: 0–2 por vídeo en todas las redes, pida lo que pida.
+7. **El gancho sigue siendo el cuello de botella en IG**: salto 3 s fábrica 52,9 % (48–61 %); equipo 20-11 28 %, equipo 27-11 39 %.
 
-## Indicios (menos de 3 vídeos por grupo, no son reglas)
-- Motor de cine (16–19): IG mediana 1.033 frente a 867 en 10–14; salto 3 s 53,8 % frente a 55,4 %. Mejora pequeña.
-- Duración: los 2 mejores (collage 39 s, equipo 40 s) son más largos que la fábrica (25–32 s) y retienen más segundos. No parece que 35–40 s castigue.
-- Estilo collage: 1 solo vídeo, pero el mejor de la fábrica en todas las métricas de valor.
-- TikTok calma (@neurokalm.oficial): 21-11 = 448 con 1 día. Sin base.
-- am vs pm: desde el 13-11 solo hay pm. Sin datos nuevos.
+## Indicios (menos de 3 vídeos por grupo o con variables mezcladas)
+- **Ganador orgánico**: equipo 20-11 "Todo el mundo te dice… nadie te explica qué hacer en ese momento" (IG 10.943). Variaciones hechas: 1 de 5 (27-11 manos, fábrica, no rompió techo). El equipo publica variaciones de "algo físico en la mano" (26–28-11): IG 134–1.306, TikTok 227–1.760; ninguna repite.
+- **Equipo 15-11 "pasamos los días aguantando las ganas…" (10 s)**: TikTok oficial 35.298 (la semana pasada 2.379). Confirmar si se promocionó antes de tratarlo como ganador.
+- Collage en IG: 3.027 / 2.709 / 4.791 (mediana 3.027) frente a cine 1.255 (7). Pero los collage son de los días buenos (23–24) y el estilo ya no se usa: no sacar regla.
+- Pilar en IG: kit 2.258 (4) > emocion 1.373 (4). La semana pasada fue al revés: sin regla.
+- Formato A (25-11 tres de la madrugada): IG 1.807, 6,6 guardados/1.000; TikTok 692 y 379 (el peor de neurokalm). B (27-11): solo TikTok, 799 y 733. 1 vídeo cada uno.
+- Duración: todo lo de la fábrica está entre 24 y 34 s; no se puede comparar.
 
 ## Pruebas en curso
-- Estilo collage frente a cine: repetir collage al menos 2 veces esta semana (kit y emocion) y comparar guardados/1.000 y salto 3 s.
-- Formato relato (ver regla 5) en @valkyra.oficial: ¿rompe el techo de ~750 hecho por la fábrica?
-- Series: kit-anti-ganas #1–#3, POV #1–#3 (serie cerrada el 24-11 por decisión del usuario), plan-para #1–#3. #3 de kit y #2 de plan no se publicaron. Sin efecto medible aún.
+- Desde el 29-11: 3 estilos nuevos (ilustrado → TikTok @calma.valkyra, libreta → @neurokalm.oficial + IG, cine mudo → @valkyra.oficial). Primera lectura el 07-12: ¿alguno saca a TikTok del techo de ~700?
+- Relato del equipo vs fábrica: ¿qué tiene el del equipo que no tiene el nuestro? (imagen real, voz, duración 40 s, ritmo). Ver regla 2.
 
 ## Ajustes para esta semana
-- calma: 2 `kit` con tiempos/pasos muy concretos ("minuto 1, 5, 10", "las 3 primeras horas del día") en estilo collage, CTA guardar. Ideas: el cigarro del café minuto a minuto, la primera noche sin tabaco, qué hacer en los 15 min si estás en el trabajo.
-- calma: `emocion` con gancho contraintuitivo ("Recaer no es empezar de cero", "El miedo a engordar no es por la comida"). Usa el hueco de `mito` del miércoles para emocion.
-- oficial: dejar las listas de 3 pasos. Probar relato en 1ª persona con tensión al principio ("Todos me decían déjalo. Nadie me dijo qué hacer a las 6 de la tarde"), 30–40 s, un solo consejo dentro del relato.
-- `producto`: contarlo como relato (equipo 20-11), no como "llevo Valkyra al cuello".
-- Gancho: más `contraintuitivo` y "todos dicen X / nadie dice Y"; menos `pregunta` y `frase-identificacion`.
-- CTA: guardar en kit; compartir en emocion; comentar solo si el tema invita a contar algo propio.
-- ANTES DE CERRAR CADA EJECUCIÓN: comprobar con getScheduledPosts que todos los posts están `draft: false` (19 y 20-11 se quedaron en borrador).
+- Programación: ANTES DE CERRAR CADA EJECUCIÓN, getScheduledPosts y comprobar `draft: false` en cada post (3 vídeos de esta semana se quedaron en borrador o sin programar).
+- Ganchos: `dato` (con fuente de datos.md) o `contraintuitivo`; evitar `frase-identificacion` ("Son las 3…", "La cena va genial…") como primera frase.
+- Contenido: un plan con hora y pasos para UN momento concreto ("mañana a las 8", "minuto 1, 5, 10"), que dé ganas de guardarlo. Ideas: el café de las 11 minuto a minuto, el lunes por la mañana, la primera noche sin tabaco, la cena de Navidad con fumadores.
+- Libreta en IG: los mejores de IG fueron listas de tiempos y datos; la libreta encaja con eso.
+- Valkyra: solo al final y en 1 frase; los vídeos del equipo que giran sobre el collar ("Hay momentos y momentos… Valkyra ha sido creado", "Tres días sin fumar… Valkyra es una joya de acero") se quedan en 1.213 y 134 en IG (indicio, 2 vídeos).
+- CTA: no gastar escenas en pedir comentarios con palabra clave; mejor una pregunta corta sobre su momento.
