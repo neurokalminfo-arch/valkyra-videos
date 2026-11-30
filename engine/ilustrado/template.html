@@ -67,7 +67,32 @@ function bgKitchen(ctx, t, o) { // cocina: azulejos crema, encimera, ventana peq
   for (let y = 0; y < 1400; y += 90) { ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(W, y); ctx.stroke(); } for (let x = 0; x < W; x += 90) { ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, 1400); ctx.stroke(); }
   ctx.fillStyle = '#9A6B4F'; ctx.fillRect(0, 1400, W, 40); ctx.fillStyle = '#B98B6A'; ctx.fillRect(0, 1440, W, H - 1440);
   const warm = ctx.createRadialGradient(W * .5, 900, 100, W * .5, 900, 1000); warm.addColorStop(0, 'rgba(255,220,170,0)'); warm.addColorStop(1, 'rgba(60,30,30,.35)'); ctx.fillStyle = warm; ctx.fillRect(0, 0, W, H); }
-const BG = { room: bgRoom, city: bgCity, end: bgEnd, kitchen: bgKitchen };
+function bgOffice(ctx, t, o) { // oficina por la tarde: pared verde azulada, ventanal con sol bajo, reloj, estantería, suelo de madera
+  ctx.fillStyle = '#2E4A50'; ctx.fillRect(0, 0, W, H); ctx.fillStyle = '#34545A'; ctx.fillRect(0, 1180, W, 365);
+  ctx.fillStyle = '#25393E'; ctx.fillRect(0, 1170, W, 14);
+  const wx = o.winX ?? 470, wy = 400, ww = 480, wh = 640;
+  ctx.fillStyle = '#E7D7BE'; ctx.fillRect(wx - 18, wy - 18, ww + 36, wh + 36);
+  const sky = ctx.createLinearGradient(0, wy, 0, wy + wh); sky.addColorStop(0, '#7C9CB8'); sky.addColorStop(.55, '#F0C68A'); sky.addColorStop(1, '#E8906A'); ctx.fillStyle = sky; ctx.fillRect(wx, wy, ww, wh);
+  const sx = wx + ww * .62, sy = wy + wh * .62; glow(ctx, sx, sy, 200, .55, '255,215,150'); ctx.fillStyle = '#FFE6B0'; ctx.beginPath(); ctx.arc(sx, sy, 52, 0, 6.28); ctx.fill();
+  ctx.fillStyle = '#B9706A'; const r = rng(7); let bx = wx; while (bx < wx + ww) { const bw = 50 + r() * 60, bh = 70 + r() * 130; ctx.fillRect(bx, wy + wh - bh, bw, bh); bx += bw + 4; }
+  ctx.fillStyle = 'rgba(255,255,255,.55)'; for (let k = 0; k < 2; k++) { const cxx = wx + ((t * 12 + k * 260) % (ww + 200)) - 100, cyy = wy + 110 + k * 90; ctx.beginPath(); ctx.ellipse(cxx, cyy, 70, 18, 0, 0, 6.28); ctx.ellipse(cxx + 40, cyy - 12, 40, 16, 0, 0, 6.28); ctx.fill(); }
+  ctx.fillStyle = '#E7D7BE'; ctx.fillRect(wx + ww / 2 - 8, wy, 16, wh); ctx.fillRect(wx, wy + wh * .45 - 8, ww, 16);
+  ctx.save(); ctx.globalAlpha = .1; ctx.fillStyle = '#FFD9A0'; ctx.beginPath(); ctx.moveTo(wx, wy + wh); ctx.lineTo(wx + ww, wy + wh); ctx.lineTo(wx + ww - 120, 1545 + 250); ctx.lineTo(wx - 300, 1545 + 250); ctx.closePath(); ctx.fill(); ctx.restore();
+  if (o.clock !== false) { const cx = o.clockX ?? 220, cy = 560; ctx.fillStyle = '#E7D7BE'; ctx.beginPath(); ctx.arc(cx, cy, 92, 0, 6.28); ctx.fill(); ctx.fillStyle = '#FBF4E6'; ctx.beginPath(); ctx.arc(cx, cy, 78, 0, 6.28); ctx.fill();
+    ctx.fillStyle = '#2E4A50'; for (let k = 0; k < 12; k++) { const a = k * Math.PI / 6; ctx.beginPath(); ctx.arc(cx + Math.sin(a) * 62, cy - Math.cos(a) * 62, k % 3 ? 4 : 7, 0, 6.28); ctx.fill(); }
+    const hh = o.hour ?? 5, mm = (o.min ?? 0) + t * .5; ctx.strokeStyle = '#1A1418'; ctx.lineCap = 'round'; ctx.lineWidth = 9; const ha = (hh % 12 + mm / 60) * Math.PI / 6; ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(cx + Math.sin(ha) * 38, cy - Math.cos(ha) * 38); ctx.stroke();
+    ctx.lineWidth = 6; const ma = mm / 60 * 2 * Math.PI; ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(cx + Math.sin(ma) * 58, cy - Math.cos(ma) * 58); ctx.stroke(); ctx.fillStyle = '#C65A57'; ctx.beginPath(); ctx.arc(cx, cy, 8, 0, 6.28); ctx.fill(); }
+  const shx = 70, shy = 880; ctx.fillStyle = '#6B4A3A'; ctx.fillRect(shx, shy, 300, 16); ctx.fillRect(shx, shy + 190, 300, 16);
+  const books = ['#C65A57', '#E9B949', '#7E9A7A', '#4C6A9A', '#D9A07A']; for (let k = 0; k < 7; k++) { ctx.fillStyle = books[k % 5]; const bh = 120 + (k * 23) % 50; ctx.fillRect(shx + 14 + k * 36, shy - bh, 30, bh); }
+  ctx.fillStyle = '#5E8A62'; ctx.beginPath(); ctx.arc(shx + 90, shy + 150, 40, 0, 6.28); ctx.arc(shx + 130, shy + 140, 34, 0, 6.28); ctx.fill(); ctx.fillStyle = '#C98F6A'; rr(ctx, shx + 70, shy + 150, 80, 42, 8); ctx.fill();
+  ctx.fillStyle = '#3A2A24'; ctx.fillRect(0, 1545, W, H - 1545); ctx.fillStyle = 'rgba(255,255,255,.04)'; for (let y = 1600; y < H; y += 70) ctx.fillRect(0, y, W, 4);
+}
+function desk(ctx, e, t) { // mesa de trabajo en primer plano (tapa al personaje de cintura para abajo) con portátil y papeles
+  ctx.save(); ctx.translate(e.x, e.y); const w = e.w || 900; ctx.fillStyle = '#7A4E36'; ctx.fillRect(-w / 2 + 30, 30, w - 60, 400); ctx.fillStyle = '#9C6A4A'; rr(ctx, -w / 2, -10, w, 46, 12); ctx.fill();
+  ctx.fillStyle = 'rgba(0,0,0,.15)'; ctx.fillRect(-w / 2 + 30, 36, w - 60, 18);
+  const lx = e.lx ?? 250; ctx.fillStyle = '#B8BCC4'; rr(ctx, lx - 130, -200, 260, 190, 14); ctx.fill(); ctx.fillStyle = '#A2A7B0'; rr(ctx, lx - 150, -16, 300, 16, 6); ctx.fill(); ctx.fillStyle = 'rgba(255,255,255,.35)'; ctx.beginPath(); ctx.arc(lx, -105, 16, 0, 6.28); ctx.fill();
+  ctx.fillStyle = '#F7F1E6'; ctx.save(); ctx.translate(-260, -14); ctx.rotate(-.06); ctx.fillRect(-90, -10, 180, 12); ctx.fillRect(-84, -22, 170, 12); ctx.restore(); ctx.restore(); }
+const BG = { room: bgRoom, city: bgCity, end: bgEnd, kitchen: bgKitchen, office: bgOffice };
 
 // ---------- personaje ----------
 // p: {x, y (base), s, who:'ella'|'el', top, face:'smile'|'calm'|'sad'|'worry'|'o'|'flat', pose:'rest'|'hold'|'lips', collar, look}
@@ -158,6 +183,7 @@ function drawScene(ctx, i, t) { const sc = SC[i], bg = sc.bg || { type: 'room' }
     else if (e.t === 'heart') heart(ctx, e, t, ta);
     else if (e.t === 'pendant') bigPendant(ctx, e, t, ta);
     else if (e.t === 'mug') mug(ctx, e, t, ta);
+    else if (e.t === 'desk') desk(ctx, e, t);
   });
   ctx.restore();
   els.forEach(e => { const ta = e.at !== undefined ? wordT(i, e.at) : (i === 0 ? -99 : T.scenes[i].start); if (e.t === 'text') { if (!document.body.classList.contains('cover')) textEl(ctx, e, t, ta); } else if (e.t === 'pill') pill(ctx, e, t, ta); });
