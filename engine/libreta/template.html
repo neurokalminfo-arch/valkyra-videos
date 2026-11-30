@@ -122,7 +122,14 @@ function ctaEl(ctx, e, i, t) { e.items.forEach((it, k) => { const ta = wordT(i, 
   ctx.fillStyle = 'rgba(0,0,0,.12)'; ctx.fillRect(-250 + 8, -65 + 10, 500, 130); ctx.fillStyle = k ? C.sticky : C.white; ctx.fillRect(-250, -65, 500, 130); inkStroke(ctx, () => { ctx.beginPath(); ctx.rect(-250, -65, 500, 130); }, 3.5);
   ctx.font = '76px Hand6'; ctx.fillStyle = C.ink; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(it.text, 0, 4); ctx.restore(); }); }
 
-const DRAW = { cig, mug, plate, hand, pendant, moon, door, shoes };
+function phone(ctx, e, t) { ctx.save(); ctx.translate(e.x, e.y); const shake = e.buzz ? Math.sin(t * 40) * 3 : 0; ctx.rotate(((e.rot || 0) + shake) * Math.PI / 180); ctx.scale(e.s || 1, e.s || 1);
+  const body = () => { ctx.beginPath(); ctx.roundRect(-110, -200, 220, 400, 34); }; fillPath(ctx, body, '#3A3A40'); inkStroke(ctx, body);
+  const scr = () => { ctx.beginPath(); ctx.roundRect(-92, -170, 184, 330, 18); }; fillPath(ctx, scr, '#DDE8F6'); hatch(ctx, () => { ctx.beginPath(); ctx.rect(30, -170, 62, 330); }, 30, -170, 92, 160, 14, 'rgba(44,76,156,.25)'); inkStroke(ctx, scr, 3);
+  ctx.fillStyle = C.ink; ctx.beginPath(); ctx.roundRect(-30, -188, 60, 10, 5); ctx.fill();
+  if (e.buzz) { ctx.fillStyle = '#4FA36B'; ctx.beginPath(); ctx.arc(0, 110, 26, 0, 6.28); ctx.fill(); ctx.strokeStyle = '#fff'; ctx.lineWidth = 5; ctx.beginPath(); ctx.arc(0, 110, 11, .3, 2.6); ctx.stroke();
+    ctx.strokeStyle = C.blue; ctx.lineWidth = 5; ctx.lineCap = 'round'; const a = .5 + .5 * Math.sin(t * 8); for (const sg of [-1, 1]) for (let k = 0; k < 2; k++) { ctx.globalAlpha = k ? a : 1; ctx.beginPath(); ctx.arc(0, -20, 150 + k * 40, sg > 0 ? -.45 : Math.PI - .45, sg > 0 ? .45 : Math.PI + .45); ctx.stroke(); } ctx.globalAlpha = 1; }
+  face(ctx, 0, -40, 1.2, e.face || 'smile', t); ctx.restore(); }
+const DRAW = { cig, mug, plate, hand, pendant, moon, door, shoes, phone };
 function drawEls(ctx, i, t) { const sc = SC[i]; (sc.els || []).forEach(e => {
   if (DRAW[e.t]) { const ta = e.at !== undefined ? wordT(i, e.at) : -99; const p = clamp((t - ta) / .3); if (p <= 0) return; const pe = { ...e }; if (e.faceAt && t >= wordT(i, e.faceAt[0])) pe.face = e.faceAt[1]; if (e.holdAt && t >= wordT(i, e.holdAt[0])) pe.hold = e.holdAt[1];
     if (e.exit !== undefined) { const q = clamp((t - wordT(i, e.exit)) / .5); pe.x = e.x + eIO(q) * 900; pe.rot = (e.rot || 0) + q * 60; }

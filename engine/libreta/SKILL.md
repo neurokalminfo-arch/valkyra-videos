@@ -11,7 +11,7 @@ Referencia: papel crema con renglones, margen rojo y espiral a la izquierda; dib
 `"style": "libreta"`. Cada escena: `say`, `head` (titular; por defecto `say`; `*palabra*` = subrayador dorado, `~palabra~` = tachado rojo), `instant: true` en la escena 0 (titular completo desde el fotograma 0), `same: true` (sin pasar página), `cam: {z0, z1, cx, cy}`, `els`.
 Zona de dibujo: y 450–1600 (el titular ocupa y 180–360; abajo tapan los botones de la app).
 `els` (`at` = palabra en la que aparece; los objetos entran con un pequeño rebote):
-- Objetos con cara (`face: smile|calm|sad|worry|o|sly|flat`, `faceAt: [palabra, cara]`, `s`, `rot`, `exit: palabra` = sale volando): `cig` (`lit`, `arms: true|"wave"`, `hat`, `lying`), `mug`, `plate`, `hand` (`hold: "hold"|"lips"`, `holdAt`, `glow`), `pendant` (`lips`, `glow`), `moon`, `door`, `shoes`.
+- Objetos con cara (`face: smile|calm|sad|worry|o|sly|flat`, `faceAt: [palabra, cara]`, `s`, `rot`, `exit: palabra` = sale volando): `cig` (`lit`, `arms: true|"wave"`, `hat`, `lying`), `mug`, `plate`, `hand` (`hold: "hold"|"lips"`, `holdAt`, `glow`), `pendant` (`lips`, `glow`), `moon`, `door`, `shoes`, `phone` (móvil con cara en la pantalla; `buzz: true` = vibra, ondas azules y botón verde de llamada; añadido el 30-11-2026).
 - `table` (`x, y, w`).
 - Anotaciones: `note` (texto a boli, `color: blue|red|gold`, `size`, `rot`), `ring` (círculo azul: `x, y, w, h`), `cross` (X roja: `s`), `arrow` (`from, to, bend, dash, color`), `sticky` (pósit: `text` con `\n`, `w, h, size, rot`), `big` (palabra grande a mano con subrayador: `text, size, color`), `marks` (`text: "??"`), `hearts` (`n`), `cta` (pósits finales: `items: [{text, at}]`).
 - `cover`: `{"title": ["línea", "con *subrayado*"], "t": segundo}`.

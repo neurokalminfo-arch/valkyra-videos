@@ -1,0 +1,90 @@
+{
+ "account": "calma",
+ "target": "tiktok-neurokalm.oficial+instagram-neurokalm",
+ "style": "libreta",
+ "topic": "El cigarro de la llamada de teléfono: suena el móvil y la mano ya busca el cigarro (llamada y piti se han hecho pareja); truco de hoy: contesta lejos de donde fumas y dale a la mano libre otro gesto mientras hablas; Valkyra al final como ese gesto",
+ "pillar": "truco",
+ "hook": "frase-identificacion",
+ "cta": "comentar",
+ "scenes": [
+  {
+   "say": "Suena el móvil y tu mano ya busca el cigarro.",
+   "head": "Suena el móvil y tu mano ya busca el *cigarro.*",
+   "instant": true,
+   "els": [
+    {"t": "phone", "x": 330, "y": 900, "s": 1.05, "rot": -8, "buzz": true, "face": "o"},
+    {"t": "hand", "x": 760, "y": 1330, "s": 0.85, "rot": -18, "face": "worry"},
+    {"t": "cig", "x": 760, "y": 820, "s": 0.85, "lit": true, "arms": "wave", "face": "sly"},
+    {"t": "arrow", "from": [700, 1130], "to": [760, 1010], "bend": -60, "dash": true, "at": "busca"},
+    {"t": "note", "text": "¡ring ring!", "x": 330, "y": 1450, "rot": -6, "at": "móvil"}
+   ]
+  },
+  {
+   "say": "La llamada y el piti se han hecho pareja.",
+   "head": "La llamada y el piti se han hecho *pareja.*",
+   "els": [
+    {"t": "phone", "x": 380, "y": 1150, "s": 0.95, "rot": -10, "face": "smile"},
+    {"t": "cig", "x": 720, "y": 1150, "s": 1.0, "rot": 10, "face": "sly", "faceAt": ["pareja", "smile"]},
+    {"t": "hearts", "x": 560, "y": 780, "at": "pareja", "n": 3},
+    {"t": "ring", "x": 550, "y": 1150, "w": 760, "h": 560, "at": "pareja", "dur": 0.5},
+    {"t": "note", "text": "inseparables", "x": 550, "y": 1530, "rot": -3, "at": "hecho"}
+   ]
+  },
+  {
+   "say": "Hablas, sales al balcón… y la mano libre pide algo.",
+   "head": "Hablas, sales al balcón… y la mano libre *pide algo.*",
+   "els": [
+    {"t": "door", "x": 330, "y": 1400},
+    {"t": "note", "text": "balcón", "x": 330, "y": 1000, "rot": -5, "at": "balcón"},
+    {"t": "hand", "x": 760, "y": 1200, "s": 0.95, "rot": 10, "face": "worry", "at": "mano"},
+    {"t": "marks", "text": "??", "x": 720, "y": 860, "at": "pide"}
+   ]
+  },
+  {
+   "say": "Hoy prueba esto: contesta lejos de donde fumas.",
+   "head": "*Hoy* prueba esto: contesta lejos de donde fumas.",
+   "els": [
+    {"t": "big", "text": "HOY", "x": 330, "y": 640, "size": 170, "at": "Hoy"},
+    {"t": "sticky", "text": "prueba\nesto:", "x": 720, "y": 640, "w": 260, "h": 200, "size": 58, "at": "prueba"},
+    {"t": "phone", "x": 300, "y": 1200, "s": 0.85, "rot": -6, "face": "smile", "at": "contesta"},
+    {"t": "cig", "x": 820, "y": 1250, "s": 0.75, "face": "sad", "at": "lejos"},
+    {"t": "cross", "x": 820, "y": 1250, "s": 1.0, "at": "fumas"},
+    {"t": "arrow", "from": [440, 1450], "to": [700, 1450], "bend": 60, "dash": true, "at": "lejos"},
+    {"t": "note", "text": "lejos", "x": 570, "y": 1560, "rot": -4, "at": "lejos"}
+   ]
+  },
+  {
+   "say": "Y dale a la mano libre otro gesto mientras hablas.",
+   "head": "Y dale a la mano libre *otro gesto* mientras hablas.",
+   "els": [
+    {"t": "phone", "x": 280, "y": 900, "s": 0.6, "rot": -12, "face": "smile"},
+    {"t": "hand", "x": 620, "y": 1250, "s": 1.4, "face": "worry", "faceAt": ["gesto", "smile"], "holdAt": ["gesto", "hold"]},
+    {"t": "note", "text": "gesto nuevo", "x": 600, "y": 1580, "rot": -3, "at": "mientras"}
+   ]
+  },
+  {
+   "say": "Ese gesto puede ser Valkyra.",
+   "head": "Ese gesto puede ser *Valkyra.*",
+   "els": [
+    {"t": "hand", "x": 560, "y": 1200, "s": 1.5, "face": "calm", "hold": "hold", "glow": true},
+    {"t": "big", "text": "Valkyra", "x": 540, "y": 1580, "size": 140, "color": "gold", "at": "Valkyra"}
+   ]
+  },
+  {
+   "say": "Síguenos y comenta MÓVIL si te pasa.",
+   "head": "Síguenos y comenta *MÓVIL* si te pasa.",
+   "els": [
+    {"t": "phone", "x": 320, "y": 1300, "s": 0.6, "rot": -10, "face": "smile"},
+    {"t": "pendant", "x": 800, "y": 1260, "s": 0.8, "rot": 15, "face": "smile", "glow": true},
+    {"t": "cta", "x": 540, "y": 680, "items": [
+      {"text": "+ Síguenos", "at": "Síguenos"},
+      {"text": "Comenta MÓVIL", "at": "comenta"}
+    ]}
+   ]
+  }
+ ],
+ "caption": "Suena el móvil y tu mano ya busca el cigarro 📱🚬 La llamada y el piti se han hecho pareja: no es solo el tabaco, es el gesto. Hoy prueba esto: contesta lejos de donde sueles fumar y dale a la mano libre otro gesto mientras hablas. Ese gesto puede ser Valkyra (lo tienes en el perfil). Guárdalo para la próxima llamada o mándaselo a quien lo esté dejando 💛 ¿Te pasa con el teléfono? Comenta MÓVIL 👇",
+ "hashtags": ["#dejardefumar", "#sintabaco", "#ganasdefumar", "#habitos", "#trucos", "#valkyra"],
+ "cover": {"title": ["El cigarro", "de la *llamada*"], "t": 1.2},
+ "tiktok_title": "Suena el móvil y tu mano busca el cigarro"
+}
