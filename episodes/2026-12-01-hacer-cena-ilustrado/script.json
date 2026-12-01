@@ -1,0 +1,354 @@
+{
+ "account": "calma",
+ "target": "tiktok-calma.valkyra",
+ "slot": "pm",
+ "format": "A",
+ "style": "ilustrado",
+ "topic": "El cigarro mientras haces la cena (noche entre semana, la olla al fuego): a las 48 horas sin fumar mejoran el gusto y el olfato (NHS); las ganas no son de tabaco, son de la espera con las manos quietas; truco de hoy: mientras hierve, remueve, prueba y huele la cena, y si aprietan, colgante a los labios y respira despacio; lo que dejas de fumar lo vuelves a saborear; Valkyra al final",
+ "pillar": "truco",
+ "hook": "dato",
+ "cta": "guardar",
+ "scenes": [
+  {
+   "say": "A las 48 horas sin fumar, mejoran el gusto y el olfato.",
+   "caption": "A las 48 horas sin *fumar,* mejoran el gusto y el olfato.",
+   "bg": {
+    "type": "kitchen",
+    "night": true,
+    "winX": 600,
+    "lampX": 300
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "cx": 540,
+    "cy": 1080
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 480,
+     "y": 1700,
+     "s": 1.0,
+     "face": "calm",
+     "faceAt": [
+      "olfato",
+      "smile"
+     ],
+     "top": "#7E9A7A",
+     "hairC": "#2E2320"
+    },
+    {
+     "t": "stove",
+     "x": 540,
+     "y": 1470,
+     "w": 980,
+     "px": 300,
+     "bx": -330
+    },
+    {
+     "t": "text",
+     "text": "según el NHS",
+     "x": 790,
+     "y": 360,
+     "size": 72,
+     "a": 0.95
+    }
+   ]
+  },
+  {
+   "say": "Pero mientras hierve la cena, te pide un cigarro.",
+   "caption": "Pero mientras hierve la cena, te pide un *cigarro.*",
+   "bg": {
+    "type": "kitchen",
+    "night": true,
+    "winX": 600,
+    "lampX": 300
+   },
+   "cam": {
+    "z0": 1.3,
+    "z1": 1.4,
+    "cx": 520,
+    "cy": 1180
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 480,
+     "y": 1700,
+     "s": 1.0,
+     "face": "flat",
+     "faceAt": [
+      "cigarro",
+      "worry"
+     ],
+     "look": 1,
+     "top": "#7E9A7A",
+     "hairC": "#2E2320"
+    },
+    {
+     "t": "stove",
+     "x": 540,
+     "y": 1470,
+     "w": 980,
+     "px": 300,
+     "bx": -330
+    },
+    {
+     "t": "thought",
+     "x": 780,
+     "y": 860,
+     "s": 0.85,
+     "at": "cigarro"
+    }
+   ]
+  },
+  {
+   "say": "No es el tabaco: es esperar con las manos quietas.",
+   "caption": "No es el tabaco: es esperar con las *manos quietas.*",
+   "bg": {
+    "type": "kitchen",
+    "night": true,
+    "winX": 600,
+    "lampX": 300
+   },
+   "cam": {
+    "z0": 1.55,
+    "z1": 1.65,
+    "cx": 480,
+    "cy": 1250
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 480,
+     "y": 1700,
+     "s": 1.0,
+     "face": "sad",
+     "faceAt": [
+      "quietas",
+      "flat"
+     ],
+     "top": "#7E9A7A",
+     "hairC": "#2E2320"
+    },
+    {
+     "t": "stove",
+     "x": 540,
+     "y": 1470,
+     "w": 980,
+     "px": 300,
+     "bx": -330
+    }
+   ]
+  },
+  {
+   "say": "Hoy, mientras hierve, remueve, prueba y huele la cena.",
+   "caption": "Hoy, mientras hierve, *remueve, prueba* y *huele* la cena.",
+   "bg": {
+    "type": "kitchen",
+    "night": true,
+    "winX": 600,
+    "lampX": 300
+   },
+   "cam": {
+    "z0": 1.15,
+    "z1": 1.25,
+    "cx": 420,
+    "cy": 1250
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 480,
+     "y": 1700,
+     "s": 1.0,
+     "face": "calm",
+     "faceAt": [
+      "huele",
+      "smile"
+     ],
+     "collar": true,
+     "top": "#7E9A7A",
+     "hairC": "#2E2320"
+    },
+    {
+     "t": "stove",
+     "x": 540,
+     "y": 1470,
+     "w": 980,
+     "px": 300,
+     "bx": -330
+    },
+    {
+     "t": "text",
+     "text": "remueve · prueba · huele",
+     "x": 540,
+     "y": 680,
+     "size": 70,
+     "a": 1,
+     "at": "remueve"
+    }
+   ]
+  },
+  {
+   "say": "Y si aprietan, colgante a los labios y respira despacio.",
+   "caption": "Y si aprietan, *colgante* a los labios y respira despacio.",
+   "bg": {
+    "type": "kitchen",
+    "night": true,
+    "winX": 600,
+    "lampX": 300
+   },
+   "cam": {
+    "z0": 1.75,
+    "z1": 1.9,
+    "cx": 480,
+    "cy": 1190
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 480,
+     "y": 1700,
+     "s": 1.0,
+     "face": "calm",
+     "pose": "hold",
+     "poseAt": [
+      "labios",
+      "lips"
+     ],
+     "collar": true,
+     "glowAt": "colgante",
+     "top": "#7E9A7A",
+     "hairC": "#2E2320"
+    },
+    {
+     "t": "stove",
+     "x": 540,
+     "y": 1470,
+     "w": 980,
+     "px": 300,
+     "bx": -330
+    },
+    {
+     "t": "breath",
+     "x": 545,
+     "y": 1220,
+     "at": "respira"
+    }
+   ]
+  },
+  {
+   "say": "Lo que dejas de fumar, lo vuelves a saborear.",
+   "caption": "Lo que dejas de fumar, lo vuelves a *saborear.*",
+   "bg": {
+    "type": "kitchen",
+    "night": true,
+    "winX": 600,
+    "lampX": 300
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "cx": 540,
+    "cy": 1100
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 480,
+     "y": 1700,
+     "s": 1.0,
+     "face": "smile",
+     "collar": true,
+     "glow": 0.6,
+     "top": "#7E9A7A",
+     "hairC": "#2E2320"
+    },
+    {
+     "t": "stove",
+     "x": 540,
+     "y": 1470,
+     "w": 980,
+     "px": 300,
+     "bx": -330
+    },
+    {
+     "t": "heart",
+     "x": 800,
+     "y": 820,
+     "s": 1.1,
+     "at": "saborear"
+    }
+   ]
+  },
+  {
+   "say": "Valkyra. Síguenos y guárdalo para la cena de esta noche.",
+   "caption": "Valkyra. Síguenos y *guárdalo* para la cena de esta noche.",
+   "bg": {
+    "type": "end"
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.03,
+    "cx": 540,
+    "cy": 1000
+   },
+   "els": [
+    {
+     "t": "pendant",
+     "x": 540,
+     "y": 560,
+     "s": 1.0
+    },
+    {
+     "t": "text",
+     "text": "Valkyra",
+     "x": 540,
+     "y": 1020,
+     "size": 130,
+     "color": "gold"
+    },
+    {
+     "t": "pill",
+     "text": "SÍGUENOS",
+     "x": 540,
+     "y": 1170,
+     "fill": "line",
+     "at": "Síguenos"
+    },
+    {
+     "t": "pill",
+     "text": "GUÁRDALO",
+     "x": 540,
+     "y": 1280,
+     "at": "guárdalo"
+    }
+   ]
+  }
+ ],
+ "caption": "Haces la cena, la olla al fuego… y justo ahí te pide un cigarro 🍲🚬 No son ganas de tabaco: es la espera con las manos quietas. Truco para esta noche: mientras hierve, remueve, prueba y huele la cena. Y si aprietan, colgante a los labios y respira despacio. Según el NHS, a las 48 horas sin fumar mejoran el gusto y el olfato: lo que dejas de fumar, lo vuelves a saborear 💛 Guárdalo para la cena de hoy. ¿Qué plato te apetece volver a saborear?",
+ "hashtags": [
+  "#dejardefumar",
+  "#sintabaco",
+  "#ganasdefumar",
+  "#cena",
+  "#cocinar",
+  "#valkyra"
+ ],
+ "cover": {
+  "title": [
+   "El cigarro",
+   "de hacer la *cena*"
+  ],
+  "t": 3.2
+ },
+ "tiktok_title": "El cigarro de hacer la cena"
+}
