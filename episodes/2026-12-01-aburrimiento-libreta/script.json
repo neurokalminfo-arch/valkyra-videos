@@ -1,0 +1,305 @@
+{
+ "account": "calma",
+ "target": "tiktok-neurokalm.oficial+instagram-neurokalm",
+ "style": "libreta",
+ "topic": "El cigarro del aburrimiento: tarde sin nada, el reloj no avanza y el cigarro parece un plan (no te pide nicotina, te pide que pase algo); truco de hoy: apunta en un pósit tres planes de dos minutos (agua, ventana, una canción) y haz uno cuando llegue el aburrimiento; Valkyra al final como el gesto nuevo para la mano",
+ "pillar": "truco",
+ "hook": "frase-identificacion",
+ "cta": "comentar",
+ "scenes": [
+  {
+   "say": "Cuando te aburres, el cigarro parece un plan.",
+   "head": "Cuando te aburres, el cigarro parece *un plan.*",
+   "instant": true,
+   "els": [
+    {
+     "t": "clock",
+     "x": 330,
+     "y": 980,
+     "s": 0.95,
+     "rot": -6,
+     "face": "flat"
+    },
+    {
+     "t": "cig",
+     "x": 780,
+     "y": 1050,
+     "s": 1.0,
+     "rot": 8,
+     "lit": true,
+     "arms": "wave",
+     "face": "sly"
+    },
+    {
+     "t": "note",
+     "text": "¡un plan!",
+     "x": 760,
+     "y": 1500,
+     "rot": -6,
+     "at": "plan"
+    },
+    {
+     "t": "arrow",
+     "from": [
+      430,
+      1300
+     ],
+     "to": [
+      660,
+      1240
+     ],
+     "bend": 80,
+     "dash": true,
+     "at": "cigarro"
+    }
+   ]
+  },
+  {
+   "say": "Pero no te pide nicotina: te pide que pase algo.",
+   "head": "Pero no te pide nicotina: te pide *que pase algo.*",
+   "els": [
+    {
+     "t": "cig",
+     "x": 420,
+     "y": 1150,
+     "s": 1.1,
+     "rot": -6,
+     "face": "sly",
+     "faceAt": [
+      "algo",
+      "o"
+     ]
+    },
+    {
+     "t": "note",
+     "text": "nicotina",
+     "x": 780,
+     "y": 820,
+     "rot": -4,
+     "at": "nicotina"
+    },
+    {
+     "t": "cross",
+     "x": 780,
+     "y": 820,
+     "s": 0.9,
+     "at": "pide"
+    },
+    {
+     "t": "big",
+     "text": "¡algo!",
+     "x": 780,
+     "y": 1300,
+     "size": 130,
+     "at": "algo"
+    }
+   ]
+  },
+  {
+   "say": "Tarde sin nada, el reloj no avanza… y la mano busca.",
+   "head": "Tarde sin nada, el reloj no avanza… y la mano *busca.*",
+   "els": [
+    {
+     "t": "clock",
+     "x": 380,
+     "y": 950,
+     "s": 1.15,
+     "face": "sad"
+    },
+    {
+     "t": "note",
+     "text": "tic… tac…",
+     "x": 380,
+     "y": 1340,
+     "rot": -5,
+     "at": "reloj"
+    },
+    {
+     "t": "hand",
+     "x": 790,
+     "y": 1300,
+     "s": 0.9,
+     "rot": 12,
+     "face": "worry",
+     "at": "mano"
+    },
+    {
+     "t": "marks",
+     "text": "??",
+     "x": 750,
+     "y": 930,
+     "at": "busca"
+    }
+   ]
+  },
+  {
+   "say": "Hoy prueba esto: apunta tres planes de dos minutos.",
+   "head": "*Hoy* prueba esto: apunta tres planes de dos minutos.",
+   "els": [
+    {
+     "t": "big",
+     "text": "HOY",
+     "x": 300,
+     "y": 640,
+     "size": 170,
+     "at": "Hoy"
+    },
+    {
+     "t": "sticky",
+     "text": "prueba\nesto:",
+     "x": 740,
+     "y": 640,
+     "w": 260,
+     "h": 200,
+     "size": 58,
+     "at": "prueba"
+    },
+    {
+     "t": "sticky",
+     "text": "1. un vaso de agua\n2. a la ventana\n3. una canción",
+     "x": 540,
+     "y": 1180,
+     "w": 640,
+     "h": 380,
+     "size": 66,
+     "rot": 3,
+     "at": "apunta"
+    },
+    {
+     "t": "ring",
+     "x": 540,
+     "y": 1470,
+     "w": 420,
+     "h": 110,
+     "at": "minutos",
+     "dur": 0.4
+    },
+    {
+     "t": "note",
+     "text": "2 minutos",
+     "x": 540,
+     "y": 1470,
+     "rot": -3,
+     "at": "dos"
+    }
+   ]
+  },
+  {
+   "say": "Cuando llegue, haz uno y dale a la mano otro gesto.",
+   "head": "Cuando llegue, haz uno y dale a la mano *otro gesto.*",
+   "els": [
+    {
+     "t": "clock",
+     "x": 260,
+     "y": 800,
+     "s": 0.55,
+     "rot": -10,
+     "face": "smile",
+     "fast": true
+    },
+    {
+     "t": "hand",
+     "x": 600,
+     "y": 1250,
+     "s": 1.4,
+     "face": "worry",
+     "faceAt": [
+      "gesto",
+      "smile"
+     ],
+     "holdAt": [
+      "gesto",
+      "hold"
+     ]
+    },
+    {
+     "t": "note",
+     "text": "gesto nuevo",
+     "x": 600,
+     "y": 1580,
+     "rot": -3,
+     "at": "otro"
+    }
+   ]
+  },
+  {
+   "say": "Ese gesto puede ser Valkyra.",
+   "head": "Ese gesto puede ser *Valkyra.*",
+   "els": [
+    {
+     "t": "hand",
+     "x": 560,
+     "y": 1220,
+     "s": 1.5,
+     "face": "calm",
+     "hold": "lips",
+     "glow": true
+    },
+    {
+     "t": "big",
+     "text": "Valkyra",
+     "x": 540,
+     "y": 1590,
+     "size": 140,
+     "color": "gold",
+     "at": "Valkyra"
+    }
+   ]
+  },
+  {
+   "say": "Síguenos y comenta tu plan de dos minutos.",
+   "head": "Síguenos y comenta *tu plan* de dos minutos.",
+   "els": [
+    {
+     "t": "clock",
+     "x": 300,
+     "y": 1300,
+     "s": 0.55,
+     "rot": -8,
+     "face": "smile"
+    },
+    {
+     "t": "pendant",
+     "x": 800,
+     "y": 1260,
+     "s": 0.8,
+     "rot": 15,
+     "face": "smile",
+     "glow": true
+    },
+    {
+     "t": "cta",
+     "x": 540,
+     "y": 700,
+     "items": [
+      {
+       "text": "+ Síguenos",
+       "at": "Síguenos"
+      },
+      {
+       "text": "Comenta tu plan",
+       "at": "comenta"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "caption": "Cuando te aburres, el cigarro parece un plan ⏰🚬 Pero no te pide nicotina: te pide que pase algo. Hoy prueba esto: apunta en un pósit tres planes de dos minutos (un vaso de agua, asomarte a la ventana, una canción) y, cuando llegue el aburrimiento, haz uno y dale a la mano otro gesto. Ese gesto puede ser Valkyra (lo tienes en el perfil). Guárdalo para la próxima tarde sin nada o mándaselo a quien lo esté dejando 💛 ¿Cuál sería tu plan de dos minutos? Te leo 👇",
+ "hashtags": [
+  "#dejardefumar",
+  "#sintabaco",
+  "#ganasdefumar",
+  "#aburrimiento",
+  "#habitos",
+  "#valkyra"
+ ],
+ "cover": {
+  "title": [
+   "El cigarro del",
+   "*aburrimiento*"
+  ],
+  "t": 1.2
+ },
+ "tiktok_title": "Cuando te aburres, el cigarro parece un plan"
+}

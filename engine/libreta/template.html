@@ -129,7 +129,16 @@ function phone(ctx, e, t) { ctx.save(); ctx.translate(e.x, e.y); const shake = e
   if (e.buzz) { ctx.fillStyle = '#4FA36B'; ctx.beginPath(); ctx.arc(0, 110, 26, 0, 6.28); ctx.fill(); ctx.strokeStyle = '#fff'; ctx.lineWidth = 5; ctx.beginPath(); ctx.arc(0, 110, 11, .3, 2.6); ctx.stroke();
     ctx.strokeStyle = C.blue; ctx.lineWidth = 5; ctx.lineCap = 'round'; const a = .5 + .5 * Math.sin(t * 8); for (const sg of [-1, 1]) for (let k = 0; k < 2; k++) { ctx.globalAlpha = k ? a : 1; ctx.beginPath(); ctx.arc(0, -20, 150 + k * 40, sg > 0 ? -.45 : Math.PI - .45, sg > 0 ? .45 : Math.PI + .45); ctx.stroke(); } ctx.globalAlpha = 1; }
   face(ctx, 0, -40, 1.2, e.face || 'smile', t); ctx.restore(); }
-const DRAW = { cig, mug, plate, hand, pendant, moon, door, shoes, phone };
+function clock(ctx, e, t) { ctx.save(); ctx.translate(e.x, e.y); ctx.rotate((e.rot || 0) * Math.PI / 180); ctx.scale(e.s || 1, e.s || 1); const ring = e.ring ? Math.sin(t * 45) * .05 : 0; ctx.rotate(ring);
+  for (const sg of [-1, 1]) { const leg = () => { ctx.beginPath(); ctx.moveTo(sg * 90, 120); ctx.lineTo(sg * 125, 185); }; inkStroke(ctx, leg, 9);
+    ctx.save(); ctx.translate(sg * 105, -150); ctx.rotate(sg * .5); ctx.translate(-sg * 105, 150); const b = () => { ctx.beginPath(); ctx.ellipse(sg * 105, -150, 55, 38, 0, Math.PI, 0); ctx.closePath(); }; fillPath(ctx, b, '#D9B04A'); hatch(ctx, b, sg * 105 - 55, -190, sg * 105 + 55, -150, 12); inkStroke(ctx, b); ctx.restore(); }
+  const knob = () => { ctx.beginPath(); ctx.rect(-14, -200, 28, 26); }; fillPath(ctx, knob, C.white); inkStroke(ctx, knob, 4);
+  const body = () => { ctx.beginPath(); ctx.arc(0, 0, 165, 0, 6.28); }; fillPath(ctx, body, '#E9796B'); hatch(ctx, () => { ctx.beginPath(); ctx.arc(0, 0, 165, -.6, 1.6); ctx.arc(0, 0, 140, 1.6, -.6, true); ctx.closePath(); }, -170, -170, 170, 170, 14); inkStroke(ctx, body);
+  const dial = () => { ctx.beginPath(); ctx.arc(0, 0, 135, 0, 6.28); }; fillPath(ctx, dial, C.white); inkStroke(ctx, dial, 3.5);
+  ctx.strokeStyle = C.ink; ctx.lineWidth = 5; ctx.lineCap = 'round'; for (let k = 0; k < 12; k++) { const a = k * Math.PI / 6, r0 = k % 3 ? 120 : 108; ctx.beginPath(); ctx.moveTo(Math.cos(a) * r0, Math.sin(a) * r0); ctx.lineTo(Math.cos(a) * 128, Math.sin(a) * 128); ctx.stroke(); }
+  const sp = e.fast ? 2.5 : .15, am = -Math.PI / 2 + t * sp, ah = -Math.PI / 2 + 2.1 + t * sp / 12; ctx.lineWidth = 7; ctx.beginPath(); ctx.moveTo(0, -55); ctx.lineTo(Math.cos(ah) * 50, -55 + Math.sin(ah) * 50); ctx.stroke(); ctx.lineWidth = 5; ctx.beginPath(); ctx.moveTo(0, -55); ctx.lineTo(Math.cos(am) * 68, -55 + Math.sin(am) * 68); ctx.stroke(); ctx.fillStyle = C.ink; ctx.beginPath(); ctx.arc(0, -55, 9, 0, 6.28); ctx.fill();
+  face(ctx, 0, 45, 1.0, e.face || 'flat', t); ctx.restore(); }
+const DRAW = { cig, mug, plate, hand, pendant, moon, door, shoes, phone, clock };
 function drawEls(ctx, i, t) { const sc = SC[i]; (sc.els || []).forEach(e => {
   if (DRAW[e.t]) { const ta = e.at !== undefined ? wordT(i, e.at) : -99; const p = clamp((t - ta) / .3); if (p <= 0) return; const pe = { ...e }; if (e.faceAt && t >= wordT(i, e.faceAt[0])) pe.face = e.faceAt[1]; if (e.holdAt && t >= wordT(i, e.holdAt[0])) pe.hold = e.holdAt[1];
     if (e.exit !== undefined) { const q = clamp((t - wordT(i, e.exit)) / .5); pe.x = e.x + eIO(q) * 900; pe.rot = (e.rot || 0) + q * 60; }
