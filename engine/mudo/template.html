@@ -113,6 +113,9 @@ function clock(ctx, e, t, i) { const ring = e.ringAt !== undefined && t >= wordT
 function glass(ctx, e, t) { ctx.save(); ctx.translate(e.x, e.y); ctx.scale(e.s || 1, e.s || 1); ctx.fillStyle = 'rgba(235,235,235,.18)'; ctx.strokeStyle = C.paper; ctx.lineWidth = 5; ctx.beginPath(); ctx.moveTo(-60, -200); ctx.lineTo(60, -200); ctx.lineTo(48, 0); ctx.lineTo(-48, 0); ctx.closePath(); ctx.fill(); ctx.stroke();
   ctx.fillStyle = 'rgba(200,210,220,.45)'; ctx.beginPath(); ctx.moveTo(-55, -120); ctx.lineTo(55, -120); ctx.lineTo(48, 0); ctx.lineTo(-48, 0); ctx.closePath(); ctx.fill(); ctx.restore(); }
 
+function busstop(ctx, e, t) { ctx.save(); ctx.translate(e.x, e.y); ctx.scale(e.s || 1, e.s || 1); ctx.fillStyle = '#2a2a2a'; ctx.fillRect(-14, -560, 28, 560); ctx.fillStyle = '#1b1b1b'; ctx.fillRect(-60, -10, 120, 14);
+  ctx.beginPath(); ctx.arc(0, -620, 95, 0, Math.PI * 2); ctx.fillStyle = C.paper; ctx.fill(); ctx.lineWidth = 12; ctx.strokeStyle = '#151515'; ctx.stroke(); ctx.font = '64px Serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillStyle = '#151515'; ctx.fillText('BUS', 0, -614);
+  ctx.fillStyle = '#3a3a3a'; ctx.fillRect(30, -420, 150, 210); ctx.strokeStyle = C.paper; ctx.lineWidth = 3; ctx.strokeRect(40, -410, 130, 190); ctx.fillStyle = 'rgba(235,235,235,.55)'; for (let k = 0; k < 5; k++) ctx.fillRect(56, -385 + k * 34, 98 - (k % 2) * 30, 8); ctx.restore(); }
 // ---------- carteles ----------
 function frameBox(ctx, x, y, w, h, a = 1) { ctx.save(); ctx.globalAlpha *= a; ctx.fillStyle = 'rgba(8,8,8,.94)'; ctx.fillRect(x, y, w, h); ctx.strokeStyle = 'rgba(230,226,216,.85)'; ctx.lineWidth = 3; ctx.strokeRect(x + 10, y + 10, w - 20, h - 20); ctx.lineWidth = 1.5; ctx.strokeRect(x + 18, y + 18, w - 36, h - 36);
   ctx.beginPath(); for (const [cx, cy, dx, dy] of [[x + 18, y + 18, 1, 1], [x + w - 18, y + 18, -1, 1], [x + 18, y + h - 18, 1, -1], [x + w - 18, y + h - 18, -1, -1]]) { ctx.moveTo(cx, cy + dy * 40); ctx.lineTo(cx + dx * 40, cy); } ctx.stroke(); ctx.restore(); }
@@ -142,7 +145,7 @@ function drawEls(ctx, i, t) { const sc = SC[i]; (sc.els || []).forEach(e => { co
   if (e.moveTo && e.moveAt !== undefined) { const m = eIO(clamp((t - wordT(i, e.moveAt)) / .7)); pe.x = lerp(e.x, e.moveTo[0], m); pe.y = lerp(e.y, e.moveTo[1], m); }
   ctx.save(); ctx.globalAlpha = e.at !== undefined && ['card', 'big', 'cta', 'pendant'].indexOf(e.t) < 0 ? eOut(q) : 1;
   if (e.t === 'mime') { const g = e.glowAt !== undefined ? clamp((t - wordT(i, e.glowAt)) / .6) : (e.glow ?? 0); mime(ctx, pe, t, g); }
-  else if (e.t === 'cig') cig(ctx, pe, t); else if (e.t === 'box') box(ctx, pe, t, i); else if (e.t === 'cup') cup(ctx, pe, t); else if (e.t === 'clock') clock(ctx, pe, t, i); else if (e.t === 'glass') glass(ctx, pe, t);
+  else if (e.t === 'cig') cig(ctx, pe, t); else if (e.t === 'box') box(ctx, pe, t, i); else if (e.t === 'cup') cup(ctx, pe, t); else if (e.t === 'clock') clock(ctx, pe, t, i); else if (e.t === 'glass') glass(ctx, pe, t); else if (e.t === 'busstop') busstop(ctx, pe, t);
   else if (e.t === 'pendant') pendantBig(ctx, e, t, i); else if (e.t === 'card') card(ctx, e, t, i); else if (e.t === 'big') bigText(ctx, e, t, i); else if (e.t === 'cta') ctaEl(ctx, e, t, i);
   ctx.restore(); }); }
 function drawScene(ctx, i, t) { const sc = SC[i], bg = sc.bg || {}; const st = T.scenes[i].start, en = T.scenes[i].end, c = sc.cam || {}; const p = eIO(clamp((t - st) / Math.max(.1, en - st)));

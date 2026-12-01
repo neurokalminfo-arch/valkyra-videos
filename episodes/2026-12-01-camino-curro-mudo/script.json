@@ -1,0 +1,342 @@
+{
+ "account": "oficial",
+ "target": "tiktok-valkyra.oficial",
+ "style": "mudo",
+ "topic": "El piti de camino al curro: no lo pide el tabaco, lo enciende la ruta (misma calle, misma parada, mismo piti, en automático); truco de hoy: cambia la ruta (otra calle u otra parada) y deja el tabaco en casa, no en el bolsillo; si las ganas te pillan esperando, algo dorado en la mano: Valkyra",
+ "pillar": "truco",
+ "hook": "pregunta",
+ "cta": "compartir",
+ "scenes": [
+  {
+   "say": "¿Fumas camino del curro? No es el tabaco, es la ruta.",
+   "caption": "¿Fumas camino del curro? No es el *tabaco,* es la *ruta.*",
+   "instant": true,
+   "bg": {
+    "spotX": 620
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "cy": 1180
+   },
+   "els": [
+    {
+     "t": "busstop",
+     "x": 820,
+     "y": 1560,
+     "s": 1.0
+    },
+    {
+     "t": "mime",
+     "x": 420,
+     "y": 1600,
+     "s": 1.2,
+     "who": "el",
+     "face": "neutral",
+     "faceAt": [
+      "ruta",
+      "o"
+     ],
+     "pose": "rest",
+     "poseAt": [
+      "ruta",
+      "point"
+     ]
+    },
+    {
+     "t": "cig",
+     "x": 640,
+     "y": 1600,
+     "s": 0.7,
+     "face": "sly",
+     "at": "tabaco"
+    }
+   ]
+  },
+  {
+   "say": "Misma calle, misma parada, mismo piti. En automático.",
+   "caption": "Misma calle, misma parada, mismo piti. En *automático.*",
+   "bg": {
+    "spotX": 540,
+    "dark": 0.2
+   },
+   "els": [
+    {
+     "t": "card",
+     "text": "Misma calle",
+     "x": 540,
+     "y": 560,
+     "w": 560,
+     "h": 130,
+     "size": 64,
+     "at": "calle"
+    },
+    {
+     "t": "card",
+     "text": "Misma parada",
+     "x": 540,
+     "y": 710,
+     "w": 560,
+     "h": 130,
+     "size": 64,
+     "at": "parada"
+    },
+    {
+     "t": "card",
+     "text": "Mismo piti",
+     "x": 540,
+     "y": 860,
+     "w": 560,
+     "h": 130,
+     "size": 64,
+     "color": "gold",
+     "at": "piti"
+    },
+    {
+     "t": "busstop",
+     "x": 260,
+     "y": 1560,
+     "s": 0.85,
+     "at": "parada"
+    },
+    {
+     "t": "cig",
+     "x": 760,
+     "y": 1560,
+     "s": 0.9,
+     "face": "happy",
+     "at": "piti"
+    }
+   ]
+  },
+  {
+   "say": "Hoy cambia la ruta: otra calle u otra parada.",
+   "caption": "Hoy cambia la *ruta:* otra calle u otra parada.",
+   "bg": {
+    "spotX": 540
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "els": [
+    {
+     "t": "card",
+     "text": "1. Otra ruta",
+     "x": 540,
+     "y": 620,
+     "w": 520,
+     "font": "serif",
+     "color": "gold",
+     "at": "ruta"
+    },
+    {
+     "t": "busstop",
+     "x": 300,
+     "y": 1560,
+     "s": 0.85,
+     "moveTo": [
+      -300,
+      1560
+     ],
+     "moveAt": "otra"
+    },
+    {
+     "t": "mime",
+     "x": 700,
+     "y": 1620,
+     "s": 1.15,
+     "who": "el",
+     "face": "serious",
+     "faceAt": [
+      "otra",
+      "smile"
+     ],
+     "pose": "rest",
+     "poseAt": [
+      "otra",
+      "wave"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Y deja el tabaco en casa, no en el bolsillo.",
+   "caption": "Y deja el tabaco en *casa,* no en el bolsillo.",
+   "bg": {
+    "spotX": 540
+   },
+   "els": [
+    {
+     "t": "card",
+     "text": "2. Tabaco en casa",
+     "x": 540,
+     "y": 620,
+     "w": 680,
+     "font": "serif",
+     "at": "deja"
+    },
+    {
+     "t": "card",
+     "text": "¿En el bolsillo?",
+     "x": 540,
+     "y": 800,
+     "w": 600,
+     "strike": "bolsillo",
+     "at": "no"
+    },
+    {
+     "t": "cig",
+     "x": 540,
+     "y": 1560,
+     "s": 0.95,
+     "face": "angry",
+     "faceAt": [
+      "bolsillo",
+      "sad"
+     ],
+     "exit": "bolsillo"
+    }
+   ]
+  },
+  {
+   "say": "Si las ganas te pillan esperando, algo dorado a mano.",
+   "caption": "Si las ganas te pillan esperando, algo *dorado* a mano.",
+   "bg": {
+    "spotX": 540,
+    "warm": 1
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.08,
+    "cy": 1250
+   },
+   "els": [
+    {
+     "t": "mime",
+     "x": 190,
+     "y": 1640,
+     "s": 1.0,
+     "who": "el",
+     "face": "o",
+     "pose": "up",
+     "poseAt": [
+      "esperando",
+      "rest"
+     ]
+    },
+    {
+     "t": "box",
+     "x": 600,
+     "y": 1600,
+     "s": 0.85,
+     "openAt": "dorado"
+    },
+    {
+     "t": "cig",
+     "x": 920,
+     "y": 1600,
+     "s": 0.75,
+     "face": "sly",
+     "faceAt": [
+      "dorado",
+      "scared"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Valkyra: tus manos ocupadas en vez del piti.",
+   "caption": "*Valkyra:* tus manos ocupadas en vez del piti.",
+   "bg": {
+    "spotX": 540,
+    "warm": 1
+   },
+   "cam": {
+    "z0": 1.35,
+    "z1": 1.45,
+    "cy": 1180
+   },
+   "els": [
+    {
+     "t": "mime",
+     "x": 540,
+     "y": 1640,
+     "s": 1.25,
+     "who": "el",
+     "face": "smile",
+     "faceAt": [
+      "manos",
+      "calm"
+     ],
+     "pose": "hold",
+     "glow": 1
+    },
+    {
+     "t": "cig",
+     "x": 860,
+     "y": 1600,
+     "s": 0.8,
+     "face": "sad",
+     "exit": "piti"
+    }
+   ]
+  },
+  {
+   "say": "Síguenos y mándaselo a quien va al curro contigo.",
+   "caption": "Síguenos y *mándaselo* a quien va al curro contigo.",
+   "bg": {
+    "spotX": 540,
+    "warm": 1,
+    "dark": 0.35
+   },
+   "els": [
+    {
+     "t": "pendant",
+     "x": 540,
+     "y": 640,
+     "s": 1.0
+    },
+    {
+     "t": "big",
+     "text": "Valkyra",
+     "x": 540,
+     "y": 1110,
+     "size": 150
+    },
+    {
+     "t": "cta",
+     "x": 540,
+     "y": 1310,
+     "items": [
+      {
+       "text": "Síguenos",
+       "at": "Síguenos"
+      },
+      {
+       "text": "Compártelo",
+       "at": "mándaselo"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "caption": "¿Fumas camino del curro? No es el tabaco, es la ruta 🚌🚬 Misma calle, misma parada, mismo piti, en automático. Hoy cambia la ruta: otra calle u otra parada. Y deja el tabaco en casa, no en el bolsillo. Si las ganas te pillan esperando, ten algo en la mano: Valkyra, en el perfil. Mándaselo a quien va al curro contigo. ¿Cuál es tu piti de camino al trabajo: andando, en el bus o en el coche? 👇",
+ "hashtags": [
+  "#dejardefumar",
+  "#sintabaco",
+  "#ganasdefumar",
+  "#caminoaltrabajo",
+  "#trucos",
+  "#valkyra"
+ ],
+ "cover": {
+  "title": [
+   "¿Fumas camino",
+   "del *curro?*"
+  ],
+  "t": 1.0
+ },
+ "tiktok_title": "¿Fumas camino del curro? No es el tabaco"
+}
