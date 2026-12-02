@@ -9,12 +9,15 @@ Referencia: papel crema con renglones, margen rojo y espiral a la izquierda; dib
 
 ## script.json
 `"style": "libreta"`. Cada escena: `say`, `head` (titular; por defecto `say`; `*palabra*` = subrayador dorado, `~palabra~` = tachado rojo), `instant: true` en la escena 0 (titular completo desde el fotograma 0), `same: true` (sin pasar página), `cam: {z0, z1, cx, cy}`, `els`.
-Zona de dibujo: y 450–1600 (el titular ocupa y 180–360; abajo tapan los botones de la app).
+Zona de dibujo: y 600–1380 (el titular ocupa y 340–560). Anotaciones, pósits, `big` y `cta` siempre entre y 600 y 1380 y x < 920.
 `els` (`at` = palabra en la que aparece; los objetos entran con un pequeño rebote):
 - Objetos con cara (`face: smile|calm|sad|worry|o|sly|flat`, `faceAt: [palabra, cara]`, `s`, `rot`, `exit: palabra` = sale volando): `cig` (`lit`, `arms: true|"wave"`, `hat`, `lying`), `mug`, `plate`, `hand` (`hold: "hold"|"lips"`, `holdAt`, `glow`), `pendant` (`lips`, `glow`), `moon`, `door`, `shoes`, `phone` (móvil con cara en la pantalla; `buzz: true` = vibra, ondas azules y botón verde de llamada; añadido el 30-11-2026), `clock` (despertador rojo con campanas y cara en la esfera; las agujas giran despacio, `fast: true` = deprisa, `ring: true` = tiembla; añadido el 01-12-2026).
 - `table` (`x, y, w`).
 - Anotaciones: `note` (texto a boli, `color: blue|red|gold`, `size`, `rot`), `ring` (círculo azul: `x, y, w, h`), `cross` (X roja: `s`), `arrow` (`from, to, bend, dash, color`), `sticky` (pósit: `text` con `\n`, `w, h, size, rot`), `big` (palabra grande a mano con subrayador: `text, size, color`), `marks` (`text: "??"`), `hearts` (`n`), `cta` (pósits finales: `items: [{text, at}]`).
 - `cover`: `{"title": ["línea", "con *subrayado*"], "t": segundo}`.
+
+## Zona segura (obligatorio, 02-12-2026)
+TikTok e Instagram tapan con sus botones: arriba hasta y≈280 (pestañas), abajo desde y≈1400 (usuario, texto del post, comentarios) y a la derecha x>940 entre y≈750 y 1400 (likes, compartir). Todo el texto y lo importante va entre y 300 y 1380 y entre x 80 y 920. El motor ya coloca ahí el texto de arriba/abajo; en los `els` no pongas textos, carteles ni CTA fuera de esa zona (los dibujos de decorado sí pueden salirse). Antes de renderizar, mira los fotogramas de prueba pensando en esa zona.
 
 ## Reglas
 - Escena 0 = gancho: nombra el cigarro/tabaco/fumar y se lee entero desde el fotograma 0 (`instant: true`).

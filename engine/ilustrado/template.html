@@ -218,8 +218,8 @@ function parseCap(s) { const out = []; s.replace(/(\*[^*]+\*|[^*]+)/g, m => { co
 function captions(ctx, i, t) { const sc = SC[i]; if (sc.noCap) return; const words = parseCap(sc.caption || sc.say), tw = T.scenes[i].words;
   const real = w => /[0-9a-záéíóúñü]/i.test(w.w); let j = 0; words.forEach(w => { w.t = tw.length ? tw[Math.min(j, tw.length - 1)][1] : T.scenes[i].start; if (real(w)) j++; });
   const size = sc.capSize || 66; ctx.font = `${size}px SerifI`; const sp = ctx.measureText(' ').width; const lines = [[]]; let lw = 0;
-  words.forEach(w => { const ww = ctx.measureText(w.w).width; if (lines[lines.length - 1].length && lw + sp + ww > 880) { lines.push([]); lw = 0; } lw += (lw ? sp : 0) + ww; lines[lines.length - 1].push(w); });
-  const y0 = (sc.capY || 1560) - (lines.length - 1) * size * 1.1; const fade = clamp((sceneEnd(i) - t) / .2);
+  words.forEach(w => { const ww = ctx.measureText(w.w).width; if (lines[lines.length - 1].length && lw + sp + ww > 820) { lines.push([]); lw = 0; } lw += (lw ? sp : 0) + ww; lines[lines.length - 1].push(w); });
+  const y0 = Math.min(sc.capY || 1330, 1330) - (lines.length - 1) * size * 1.1; /* zona segura: debajo tapa el texto de la app */ const fade = clamp((sceneEnd(i) - t) / .2);
   lines.forEach((ln, k) => { const tot = ln.reduce((a, w, n) => a + ctx.measureText(w.w).width + (n ? sp : 0), 0); let x = 540 - tot / 2;
     ln.forEach(w => { const on = t >= w.t - .02; ctx.save(); ctx.globalAlpha = fade * (on ? 1 : .45); ctx.textBaseline = 'middle'; ctx.shadowColor = 'rgba(0,0,0,.55)'; ctx.shadowBlur = 18;
       ctx.fillStyle = on ? (w.gold ? C.goldL : '#FFF8EE') : 'rgba(255,248,238,.9)'; ctx.fillText(w.w, x, y0 + k * size * 1.1); ctx.restore(); x += ctx.measureText(w.w).width + sp; }); }); }
@@ -235,9 +235,9 @@ function render(t) { const i = sceneAt(Math.max(0, t)); X.save(); X.fillStyle = 
   X.fillStyle = '#000'; X.fillRect(0, 0, W, 120); X.fillRect(0, 1800, W, 120); // franjas de cine
   if (document.body.classList.contains('cover')) coverOverlay(X);
   X.restore(); }
-function coverOverlay(ctx) { const c = S.cover || {}; if (!c.title) return; ctx.save(); const g = ctx.createLinearGradient(0, 120, 0, 700); g.addColorStop(0, 'rgba(0,0,0,.6)'); g.addColorStop(1, 'rgba(0,0,0,0)'); ctx.fillStyle = g; ctx.fillRect(0, 120, W, 600);
+function coverOverlay(ctx) { const c = S.cover || {}; if (!c.title) return; ctx.save(); const g = ctx.createLinearGradient(0, 120, 0, 820); g.addColorStop(0, 'rgba(0,0,0,.6)'); g.addColorStop(1, 'rgba(0,0,0,0)'); ctx.fillStyle = g; ctx.fillRect(0, 120, W, 700);
   ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.font = '120px SerifI'; ctx.shadowColor = 'rgba(0,0,0,.6)'; ctx.shadowBlur = 24;
   c.title.forEach((l, k) => { let x = 540; const parts = parseCap(l); const tot = parts.reduce((a, w, n) => a + ctx.measureText(w.w).width + (n ? ctx.measureText(' ').width : 0), 0); x -= tot / 2; ctx.textAlign = 'left';
-    parts.forEach(w => { ctx.fillStyle = w.gold ? C.goldL : '#FFF8EE'; ctx.fillText(w.w, x, 300 + k * 130); x += ctx.measureText(w.w + ' ').width; }); }); ctx.restore(); }
+    parts.forEach(w => { ctx.fillStyle = w.gold ? C.goldL : '#FFF8EE'; ctx.fillText(w.w, x, 420 + k * 130); x += ctx.measureText(w.w + ' ').width; }); }); ctx.restore(); }
 window.render = render; window.READY = Promise.all(['66px SerifI', '60px Serif', '46px Anton'].map(f => document.fonts.load(f))).then(() => true);
 </script></body></html>

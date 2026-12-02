@@ -29,6 +29,7 @@ const GRAIN = (() => { const cs = []; for (let k = 0; k < 6; k++) { const c = do
   for (let i = 0; i < im.data.length; i += 4) { const v = r() * 255; im.data[i] = im.data[i + 1] = im.data[i + 2] = v; im.data[i + 3] = 26; } g.putImageData(im, 0, 0); cs.push(c); } return cs; })();
 
 // ---------- escenario ----------
+const TOP = 300; // zona segura: por encima tapan las pestañas de TikTok/Instagram
 const FR = { x: 40, y: 40, w: 1000, h: 1840 }; // marco de la película
 function stage(ctx, t, bg) { // telón de rayas + foco + suelo
   const g = ctx.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#3A3A3A'); g.addColorStop(1, '#2A2A2A'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
@@ -137,12 +138,13 @@ function intertitle(ctx, i, t) { const sc = SC[i]; const words = parseCap(sc.cap
   words.forEach(w => { w.t = tw.length ? tw[Math.min(j, tw.length - 1)][1] : T.scenes[i].start; if (real(w)) j++; });
   let size = 66; ctx.font = `${size}px Serif`; let sp = ctx.measureText(' ').width; const fit = () => { const ls = [[]]; let lw = 0; words.forEach(w => { const ww = ctx.measureText(w.w).width; if (ls[ls.length - 1].length && lw + sp + ww > 820) { ls.push([]); lw = 0; } lw += (lw ? sp : 0) + ww; ls[ls.length - 1].push(w); }); return ls; };
   let lines = fit(); while (lines.length > 2 && size > 48) { size -= 4; ctx.font = `${size}px Serif`; sp = ctx.measureText(' ').width; lines = fit(); }
-  const bh = 90 + lines.length * size * 1.12; frameBox(ctx, 80, 110, 920, bh); const y0 = 110 + bh / 2 - (lines.length - 1) * size * .56;
+  const bh = 90 + lines.length * size * 1.12; frameBox(ctx, 80, TOP, 920, bh); const y0 = TOP + bh / 2 - (lines.length - 1) * size * .56;
   lines.forEach((ln, k) => { const tot = ln.reduce((a, w, n) => a + ctx.measureText(w.w).width + (n ? sp : 0), 0); let x = 540 - tot / 2;
     ln.forEach(w => { const on = t >= w.t - .02 || sc.instant; ctx.fillStyle = on ? (w.gold ? C.goldL : '#EDEAE2') : 'rgba(237,234,226,.28)'; ctx.textBaseline = 'middle'; ctx.fillText(w.w, x, y0 + k * size * 1.12 + 4); x += ctx.measureText(w.w).width + sp; }); }); }
 
 // ---------- render ----------
-function drawEls(ctx, i, t) { const sc = SC[i]; (sc.els || []).forEach(e => { const ta = e.at !== undefined ? wordT(i, e.at) : -99; let q = clamp((t - ta) / .35); if (q <= 0) return;
+function cardShift(sc) { /* los carteles nunca pisan el intertítulo (zona segura desde TOP) */ const cs = (sc.els || []).filter(e => e.t === 'card'); if (!cs.length) return 0; const top = Math.min(...cs.map(e => e.y - (e.h || 150) / 2)); return Math.max(0, TOP + 280 - top); }
+function drawEls(ctx, i, t) { const sc = SC[i]; const cdy = cardShift(sc); (sc.els || []).forEach(e0 => { const e = e0.t === 'card' && cdy ? { ...e0, y: e0.y + cdy } : e0; const ta = e.at !== undefined ? wordT(i, e.at) : -99; let q = clamp((t - ta) / .35); if (q <= 0) return;
   const pe = { ...e }; if (e.faceAt && t >= wordT(i, e.faceAt[0])) pe.face = e.faceAt[1]; if (e.poseAt && t >= wordT(i, e.poseAt[0])) pe.pose = e.poseAt[1];
   if (e.exit !== undefined) { const x = clamp((t - wordT(i, e.exit)) / .6); pe.x = e.x + eIO(x) * 800; pe.rot = (e.rot || 0) + x * 40; }
   if (e.moveTo && e.moveAt !== undefined) { const m = eIO(clamp((t - wordT(i, e.moveAt)) / .7)); pe.x = lerp(e.x, e.moveTo[0], m); pe.y = lerp(e.y, e.moveTo[1], m); }
@@ -158,8 +160,8 @@ function render(t) { const i = sceneAt(Math.max(0, t)); X.save(); X.fillStyle = 
   const st = T.scenes[i].start, cut = i > 0 && !SC[i].same; if (cut && t - st < .18) { X.fillStyle = `rgba(0,0,0,${1 - (t - st) / .18})`; X.fillRect(0, 0, W, H); }
   if (i + 1 < SC.length && !SC[i + 1].same && T.scenes[i].end - t < .12) { X.fillStyle = `rgba(0,0,0,${1 - (T.scenes[i].end - t) / .12})`; X.fillRect(0, 0, W, H); }
   filmFX(X, t); if (!document.body.classList.contains('cover')) intertitle(X, i, t); else coverOverlay(X); X.restore(); }
-function coverOverlay(ctx) { const c = S.cover || {}; const lines = c.title || [SC[0].say]; const size = 104; ctx.font = `${size}px Serif`; const bh = 100 + lines.length * size * 1.1; frameBox(ctx, 80, 110, 920, bh);
+function coverOverlay(ctx) { const c = S.cover || {}; const lines = c.title || [SC[0].say]; const size = 104; ctx.font = `${size}px Serif`; const bh = 100 + lines.length * size * 1.1; frameBox(ctx, 80, TOP, 920, bh);
   lines.forEach((l, k) => { const parts = parseCap(l); const sp = ctx.measureText(' ').width; const tot = parts.reduce((a, w, n) => a + ctx.measureText(w.w).width + (n ? sp : 0), 0); let x = 540 - tot / 2;
-    parts.forEach(w => { ctx.fillStyle = w.gold ? C.goldL : '#EDEAE2'; ctx.textBaseline = 'middle'; ctx.fillText(w.w, x, 110 + 50 + size * .6 + k * size * 1.1); x += ctx.measureText(w.w).width + sp; }); }); }
+    parts.forEach(w => { ctx.fillStyle = w.gold ? C.goldL : '#EDEAE2'; ctx.textBaseline = 'middle'; ctx.fillText(w.w, x, TOP + 50 + size * .6 + k * size * 1.1); x += ctx.measureText(w.w).width + sp; }); }); }
 window.render = render; window.READY = Promise.all(['66px Serif', '66px SerifI'].map(f => document.fonts.load(f))).then(() => true);
 </script></body></html>

@@ -9,13 +9,16 @@ Referencia: escenario con telón gris de rayas y un foco que cae desde arriba, s
 
 ## script.json
 `"style": "mudo"`, `"account": "oficial"`. Cada escena: `say`, `caption` (opcional), `instant: true` en la escena 0 (intertítulo completo desde el fotograma 0), `same: true` (sin corte), `bg: {spotX, warm (0–1, luz más cálida), dark (0–1)}`, `cam: {z0, z1, cx, cy}`, `els`.
-Zona de juego: y 450–1650 (el intertítulo ocupa y 110–300). El suelo empieza en y=1560: ancla ahí los pies.
+Zona de juego: el intertítulo ocupa y 300–540; los carteles (`card`) se bajan solos si lo pisan. Personajes y objetos con los pies en el suelo (y≈1560; pueden quedar tapados por abajo, son decorado); carteles y CTA entre y 600 y 1380.
 `els` (`at` = palabra en la que aparece; `faceAt`/`poseAt: [palabra, valor]`; `exit: palabra` = sale por la derecha; `moveTo: [x, y]` + `moveAt`):
 - `mime` · `x, y, s, who: el|ella, moustache, face: neutral|smile|o|sad|calm|serious, pose: rest|wave|up|point|hold|lips, collar, glow / glowAt`.
 - `cig` · `face: grumpy|angry|sad|scared|sly|happy`, `moustache: false` para quitarlo.
 - `box` (caja negra que se abre en `openAt` y sube el colgante con brillo), `pendant` (colgante grande), `cup`, `glass`, `clock` (`ringAt`, `ringFor`), `busstop` (poste de parada de autobús con señal redonda "BUS" y panel de horarios; pies en y=1560, mide ~720 px de alto a s=1; desde el 01-12-2026), `door` (puerta de despacho con letrero blanco, por defecto "REUNIÓN", cambiable con `label`; pies en y=1560, 380×760 px a s=1; desde el 02-12-2026).
 - `card` (cartel con marco: `text, w, h, size, font: serif|italic, color: gold, strike: palabra` = tachado rojo, `ghost` + `solidAt`), `big` (texto grande dorado, p. ej. "Valkyra"), `cta` (`items: [{text, at}]`).
 - `cover`: `{"title": ["línea", "con *dorado*"], "t": segundo}`.
+
+## Zona segura (obligatorio, 02-12-2026)
+TikTok e Instagram tapan con sus botones: arriba hasta y≈280 (pestañas), abajo desde y≈1400 (usuario, texto del post, comentarios) y a la derecha x>940 entre y≈750 y 1400 (likes, compartir). Todo el texto y lo importante va entre y 300 y 1380 y entre x 80 y 920. El motor ya coloca ahí el texto de arriba/abajo; en los `els` no pongas textos, carteles ni CTA fuera de esa zona (los dibujos de decorado sí pueden salirse). Antes de renderizar, mira los fotogramas de prueba pensando en esa zona.
 
 ## Reglas
 - Escena 0 = gancho: nombra el cigarro/tabaco/fumar/piti.

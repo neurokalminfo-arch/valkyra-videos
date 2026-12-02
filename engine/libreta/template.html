@@ -151,7 +151,7 @@ function drawEls(ctx, i, t) { const sc = SC[i]; (sc.els || []).forEach(e => {
 function parseHead(s) { const out = []; s.replace(/(\*[^*]+\*|~[^~]+~|[^*~]+)/g, m => { const a = m[0] === '*' ? 'hl' : m[0] === '~' ? 'strike' : ''; (a ? m.slice(1, -1) : m).split(/\s+/).filter(Boolean).forEach(w => out.push({ w, a })); }); return out; }
 function heading(ctx, i, t) { const sc = SC[i]; const words = parseHead(sc.head || sc.say), tw = T.scenes[i].words; let j = 0; const real = w => /[0-9a-záéíóúñü]/i.test(w.w);
   words.forEach(w => { w.t = i === 0 && sc.instant ? -99 : (tw.length ? tw[Math.min(j, tw.length - 1)][1] : T.scenes[i].start); if (real(w)) j++; });
-  const size = sc.headSize || 66; ctx.font = `800 ${size}px Inter8`; const sp = ctx.measureText(' ').width; let x = 120, y = 230; const maxX = 990;
+  const size = sc.headSize || 66; ctx.font = `800 ${size}px Inter8`; const sp = ctx.measureText(' ').width; let x = 120, y = 370; const maxX = 900;
   words.forEach(w => { const ww = ctx.measureText(w.w).width; if (x + ww > maxX && x > 120) { x = 120; y += size * 1.18; } w.x = x; w.y = y; w.ww = ww; x += ww + sp; });
   words.forEach(w => { if (t < w.t - .02) return; const q = clamp((t - w.t) / .12);
     if (w.a === 'hl') { const h = clamp((t - w.t) / .35); ctx.fillStyle = C.hl; ctx.fillRect(w.x - 8, w.y - size * .42, (w.ww + 16) * eOut(h), size * .62); }
@@ -166,7 +166,7 @@ function render(t) { BOIL = Math.floor(Math.max(0, t) * 8); const i = sceneAt(Ma
   if (turn < 1) { drawScene(X, i - 1, st - .001); X.save(); const off = (1 - eOut(turn)) * W; X.translate(off, 0); X.shadowColor = 'rgba(0,0,0,.35)'; X.shadowBlur = 40; X.fillStyle = C.paper; X.fillRect(0, 0, W, H); X.shadowBlur = 0; drawScene(X, i, t); X.restore(); }
   else drawScene(X, i, t);
   if (document.body.classList.contains('cover')) coverOverlay(X); }
-function coverOverlay(ctx) { const c = S.cover || {}; if (!c.title) return; ctx.save(); ctx.fillStyle = C.paper; ctx.fillRect(100, 140, 900, 140 + c.title.length * 120); const size = 108; ctx.font = `800 ${size}px Inter8`; ctx.textBaseline = 'middle';
-  c.title.forEach((l, k) => { let x = 120; const y = 240 + k * size * 1.12; parseHead(l).forEach(w => { const ww = ctx.measureText(w.w).width; if (w.a === 'hl') { ctx.fillStyle = C.hl; ctx.fillRect(x - 8, y - size * .42, ww + 16, size * .62); } ctx.fillStyle = C.ink; ctx.fillText(w.w, x, y); x += ww + ctx.measureText(' ').width; }); }); ctx.restore(); }
+function coverOverlay(ctx) { const c = S.cover || {}; if (!c.title) return; ctx.save(); ctx.fillStyle = C.paper; ctx.fillRect(100, 290, 900, 140 + c.title.length * 120); const size = 108; ctx.font = `800 ${size}px Inter8`; ctx.textBaseline = 'middle';
+  c.title.forEach((l, k) => { let x = 120; const y = 390 + k * size * 1.12; parseHead(l).forEach(w => { const ww = ctx.measureText(w.w).width; if (w.a === 'hl') { ctx.fillStyle = C.hl; ctx.fillRect(x - 8, y - size * .42, ww + 16, size * .62); } ctx.fillStyle = C.ink; ctx.fillText(w.w, x, y); x += ww + ctx.measureText(' ').width; }); }); ctx.restore(); }
 window.render = render; window.READY = Promise.all(['800 66px Inter8', '64px Hand', '64px Hand6'].map(f => document.fonts.load(f))).then(() => true);
 </script></body></html>

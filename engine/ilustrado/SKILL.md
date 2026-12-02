@@ -5,7 +5,7 @@ description: Estilo "ilustrado" para el TikTok @calma.valkyra (desde el 29-11-20
 
 # Valkyra · estilo ILUSTRADO (TikTok @calma.valkyra)
 
-Referencia: ilustración plana (sin contorno), colores apagados y cálidos (morado, terracota, salvia, azul noche), franjas negras arriba y abajo (de cine), cámara que se acerca despacio, y subtítulos en **Instrument Serif cursiva** abajo: la palabra dicha en blanco, las que vienen atenuadas y `*palabra*` en dorado. El colgante es una barra dorada que brilla. Música de piano suave sintetizada (engine/ilustrado/audio.py) bajo la voz de Eva Dorado.
+Referencia: ilustración plana (sin contorno), colores apagados y cálidos (morado, terracota, salvia, azul noche), franjas negras arriba y abajo (de cine), cámara que se acerca despacio, y subtítulos en **Instrument Serif cursiva** a la altura y≈1330 (nunca más abajo: lo tapa el texto de la app): la palabra dicha en blanco, las que vienen atenuadas y `*palabra*` en dorado. El colgante es una barra dorada que brilla. Música de piano suave sintetizada (engine/ilustrado/audio.py) bajo la voz de Eva Dorado.
 
 ## script.json
 `"style": "ilustrado"`. Cada escena: `say`, `caption` (opcional, con `*dorado*`), `bg`, `cam`, `els`.
@@ -16,6 +16,9 @@ Referencia: ilustración plana (sin contorno), colores apagados y cálidos (mora
   - `desk` (mesa de trabajo en primer plano con portátil y papeles; tapa a la persona sentada de cintura para abajo: `x, y` = borde de la mesa, `w`, `lx` = posición del portátil; ponla DESPUÉS de la persona en `els`), `stove` (encimera de cocina en primer plano con olla roja humeante y cuchara de madera, como `desk`: `x, y`, `w`, `px` = posición de la olla, `pot` color, `bx` cuenco de verduras o `bowl: false`, `color` del mueble; ponla DESPUÉS de la persona), `blanket` (manta en el regazo), `mug` (taza humeante), `thought` (bocadillo de pensamiento con un cigarro, `at`), `breath` (ondas de aire al exhalar, `at`), `heart`, `pendant` (colgante grande con brillo, para el cierre), `text` (serif cursiva grande: `text, x, y, size, a, color: "gold"`), `pill` (botón: `text`, `fill: "line"` = solo borde).
   - `at` = palabra de la voz en la que aparece.
 - `cover`: `{"title": ["línea", "con *dorado*"], "t": segundo}` (el título se pinta encima del fotograma `t`; los `text` de escena se ocultan en la portada).
+
+## Zona segura (obligatorio, 02-12-2026)
+TikTok e Instagram tapan con sus botones: arriba hasta y≈280 (pestañas), abajo desde y≈1400 (usuario, texto del post, comentarios) y a la derecha x>940 entre y≈750 y 1400 (likes, compartir). Todo el texto y lo importante va entre y 300 y 1380 y entre x 80 y 920. El motor ya coloca ahí el texto de arriba/abajo; en los `els` no pongas textos, carteles ni CTA fuera de esa zona (los dibujos de decorado sí pueden salirse). Antes de renderizar, mira los fotogramas de prueba pensando en esa zona.
 
 ## Reglas
 - Se entiende a la primera que hablamos de dejar de fumar (voz y subtítulo de la escena 1).
