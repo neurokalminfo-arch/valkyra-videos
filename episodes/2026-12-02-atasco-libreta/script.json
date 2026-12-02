@@ -1,0 +1,69 @@
+{
+ "account": "calma",
+ "target": "tiktok-neurokalm.oficial+instagram-neurokalm",
+ "style": "libreta",
+ "topic": "El cigarro del coche en el atasco de vuelta a casa: no lo pide el tabaco, lo pide el coche quieto con las manos libres (semáforo en rojo y el piti se enciende solo); truco de hoy: saca el tabaco y el mechero del coche y deja en su lugar agua y tu canción favorita; en el semáforo, dale a la mano otro gesto; Valkyra al final como ese gesto",
+ "pillar": "truco",
+ "hook": "pregunta",
+ "cta": "comentar",
+ "scenes": [
+  {"say": "¿Por qué el atasco te pide un cigarro?", "head": "¿Por qué el atasco te pide *un cigarro?*", "instant": true,
+   "els": [
+    {"t": "car", "x": 400, "y": 1100, "s": 0.95, "face": "sly"},
+    {"t": "cig", "x": 800, "y": 1060, "s": 0.85, "rot": 8, "lit": true, "arms": "wave", "face": "sly"},
+    {"t": "marks", "text": "??", "x": 740, "y": 760, "at": "Por"},
+    {"t": "arrow", "from": [560, 900], "to": [720, 930], "bend": -80, "dash": true, "at": "cigarro"}
+   ]},
+  {"say": "No es el tabaco: es el coche quieto y las manos libres.", "head": "No es el tabaco: es el coche quieto y *las manos libres.*",
+   "els": [
+    {"t": "note", "text": "tabaco", "x": 330, "y": 690, "rot": -4, "at": "tabaco"},
+    {"t": "cross", "x": 330, "y": 690, "s": 0.7, "at": "coche"},
+    {"t": "car", "x": 420, "y": 1060, "s": 0.8, "face": "flat", "idle": false, "at": "coche"},
+    {"t": "note", "text": "quieto…", "x": 420, "y": 1300, "rot": -3, "at": "quieto"},
+    {"t": "hand", "x": 760, "y": 1110, "s": 0.8, "rot": 10, "face": "worry", "at": "manos"}
+   ]},
+  {"say": "En rojo, sin nada que hacer, el piti se enciende solo.", "head": "En rojo, sin nada que hacer, el piti *se enciende solo.*",
+   "els": [
+    {"t": "light", "x": 300, "y": 930, "s": 0.85, "on": "red", "face": "sad"},
+    {"t": "cig", "x": 760, "y": 1030, "s": 0.95, "rot": -6, "face": "sly", "at": "piti"},
+    {"t": "cig", "x": 760, "y": 1030, "s": 0.95, "rot": -6, "lit": true, "face": "sly", "faceAt": ["solo", "o"], "at": "enciende"},
+    {"t": "note", "text": "¡en automático!", "x": 700, "y": 1310, "rot": -4, "size": 58, "at": "hacer"}
+   ]},
+  {"say": "Hoy prueba esto: saca el tabaco y el mechero del coche.", "head": "*Hoy* prueba esto: saca el tabaco y el mechero *del coche.*",
+   "els": [
+    {"t": "big", "text": "HOY", "x": 300, "y": 700, "size": 150, "at": "Hoy"},
+    {"t": "sticky", "text": "prueba\nesto:", "x": 740, "y": 710, "w": 260, "h": 180, "size": 56, "at": "prueba"},
+    {"t": "car", "x": 430, "y": 1160, "s": 0.7, "face": "o", "faceAt": ["coche", "smile"]},
+    {"t": "cig", "x": 800, "y": 1110, "s": 0.7, "rot": 10, "face": "worry", "exit": "coche"},
+    {"t": "note", "text": "¡fuera del coche!", "x": 560, "y": 1340, "rot": -3, "size": 58, "at": "mechero"}
+   ]},
+  {"say": "En su lugar, deja agua y tu canción favorita.", "head": "En su lugar, deja *agua* y tu canción favorita.",
+   "els": [
+    {"t": "sticky", "text": "en el coche:\n1. agua\n2. tu canción", "x": 500, "y": 870, "w": 620, "h": 330, "size": 64, "rot": 3, "at": "lugar"},
+    {"t": "ring", "x": 470, "y": 870, "w": 260, "h": 90, "at": "agua"},
+    {"t": "car", "x": 400, "y": 1240, "s": 0.5, "face": "smile"},
+    {"t": "hearts", "n": 3, "x": 740, "y": 1260, "at": "favorita"}
+   ]},
+  {"say": "Y en el semáforo, dale a la mano otro gesto.", "head": "Y en el semáforo, dale a la mano *otro gesto.*",
+   "els": [
+    {"t": "light", "x": 230, "y": 880, "s": 0.6, "on": "red", "face": "calm"},
+    {"t": "hand", "x": 630, "y": 1130, "s": 1.15, "face": "worry", "faceAt": ["gesto", "smile"], "holdAt": ["gesto", "hold"]},
+    {"t": "note", "text": "gesto nuevo", "x": 250, "y": 1300, "rot": -4, "size": 56, "at": "otro"}
+   ]},
+  {"say": "Ese gesto puede ser Valkyra.", "head": "Ese gesto puede ser *Valkyra.*",
+   "els": [
+    {"t": "hand", "x": 560, "y": 1010, "s": 1.15, "face": "calm", "hold": "lips", "glow": true},
+    {"t": "big", "text": "Valkyra", "x": 540, "y": 1310, "size": 130, "color": "gold", "at": "Valkyra"}
+   ]},
+  {"say": "Síguenos y comenta COCHE si es tu piti más difícil.", "head": "Síguenos y comenta *COCHE* si es tu piti más difícil.",
+   "els": [
+    {"t": "cta", "x": 540, "y": 700, "items": [{"text": "+ Síguenos", "at": "Síguenos"}, {"text": "Comenta COCHE", "at": "comenta"}]},
+    {"t": "car", "x": 340, "y": 1220, "s": 0.5, "face": "smile"},
+    {"t": "light", "x": 780, "y": 1130, "s": 0.45, "on": "green", "face": "smile"}
+   ]}
+ ],
+ "caption": "Semáforo en rojo y la mano ya busca el cigarro 🚗🚬 No te lo pide el tabaco: te lo piden el coche quieto y las manos libres. Hoy prueba esto: saca el tabaco y el mechero del coche y deja en su lugar una botella de agua y tu canción favorita. Y en el semáforo, dale a la mano otro gesto. Ese gesto puede ser Valkyra (lo tienes en el perfil). Guárdalo para el próximo atasco o mándaselo a quien fuma al volante 💛 ¿Es el coche tu piti más difícil? Comenta COCHE 👇",
+ "hashtags": ["#dejardefumar", "#sintabaco", "#ganasdefumar", "#coche", "#habitos", "#valkyra"],
+ "cover": {"title": ["El piti", "del *atasco*"], "t": 1.0},
+ "tiktok_title": "¿Por qué el atasco te pide un cigarro?"
+}
