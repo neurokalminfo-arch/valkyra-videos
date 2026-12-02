@@ -1,0 +1,494 @@
+{
+ "account": "calma",
+ "target": "tiktok-calma.valkyra",
+ "slot": "pm",
+ "format": "A",
+ "style": "ilustrado",
+ "topic": "El cigarro de tender la ropa en el balcón o la terraza (tarde de invierno): tender no es fumar, pero años de balcón, pinzas y cigarro lo han unido; truco de hoy: tiende sin prisa con las manos ocupadas (pinza, sacude, cuelga) y si aprietan, colgante a los labios y suelta el aire; a las 72 horas sin fumar respirar puede ser más fácil (NHS); la ropa huele a limpio y tú también; Valkyra al final",
+ "pillar": "truco",
+ "hook": "contraintuitivo",
+ "cta": "comentar",
+ "scenes": [
+  {
+   "say": "Tender la ropa no es fumar. Tu cuerpo aún no lo sabe.",
+   "caption": "Tender la ropa no es *fumar.* Tu cuerpo aún no lo sabe.",
+   "bg": {
+    "type": "terrace"
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "cx": 540,
+    "cy": 1080
+   },
+   "els": [
+    {
+     "t": "clothesline",
+     "x0": 40,
+     "x1": 1040,
+     "y": 760,
+     "sag": 50,
+     "items": [
+      {
+       "c": "#4C6A9A",
+       "k": "shirt"
+      },
+      {
+       "c": "#F4E9D8",
+       "k": "towel"
+      },
+      {
+       "c": "#E9B949",
+       "k": "sock"
+      },
+      {
+       "c": "#7E9A7A",
+       "k": "dress"
+      },
+      {
+       "c": "#C65A57",
+       "k": "towel"
+      }
+     ]
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 470,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#8B5E83",
+     "hairC": "#7A4A2A",
+     "face": "calm",
+     "faceAt": [
+      "cuerpo",
+      "flat"
+     ]
+    },
+    {
+     "t": "basket",
+     "x": 190,
+     "y": 1760,
+     "s": 1.0
+    }
+   ]
+  },
+  {
+   "say": "Años de balcón, pinzas y cigarro: ahora te lo pide.",
+   "caption": "Años de balcón, pinzas y *cigarro:* ahora te lo pide.",
+   "bg": {
+    "type": "terrace"
+   },
+   "cam": {
+    "z0": 1.3,
+    "z1": 1.4,
+    "cx": 540,
+    "cy": 1170
+   },
+   "els": [
+    {
+     "t": "clothesline",
+     "x0": 40,
+     "x1": 1040,
+     "y": 760,
+     "sag": 50,
+     "items": [
+      {
+       "c": "#4C6A9A",
+       "k": "shirt"
+      },
+      {
+       "c": "#F4E9D8",
+       "k": "towel"
+      },
+      {
+       "c": "#E9B949",
+       "k": "sock"
+      },
+      {
+       "c": "#7E9A7A",
+       "k": "dress"
+      },
+      {
+       "c": "#C65A57",
+       "k": "towel"
+      }
+     ]
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 470,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#8B5E83",
+     "hairC": "#7A4A2A",
+     "face": "flat",
+     "faceAt": [
+      "cigarro",
+      "worry"
+     ],
+     "look": 1
+    },
+    {
+     "t": "basket",
+     "x": 190,
+     "y": 1760,
+     "s": 1.0
+    },
+    {
+     "t": "thought",
+     "x": 770,
+     "y": 900,
+     "s": 0.85,
+     "at": "cigarro"
+    }
+   ]
+  },
+  {
+   "say": "Truco de hoy: tiende sin prisa. Pinza, sacude, cuelga.",
+   "caption": "Truco de hoy: tiende sin prisa. *Pinza, sacude, cuelga.*",
+   "bg": {
+    "type": "terrace"
+   },
+   "cam": {
+    "z0": 1.1,
+    "z1": 1.18,
+    "cx": 480,
+    "cy": 1150
+   },
+   "els": [
+    {
+     "t": "clothesline",
+     "x0": 40,
+     "x1": 1040,
+     "y": 760,
+     "sag": 50,
+     "items": [
+      {
+       "c": "#4C6A9A",
+       "k": "shirt"
+      },
+      {
+       "c": "#F4E9D8",
+       "k": "towel"
+      },
+      {
+       "c": "#E9B949",
+       "k": "sock"
+      },
+      {
+       "c": "#7E9A7A",
+       "k": "dress"
+      },
+      {
+       "c": "#C65A57",
+       "k": "towel"
+      }
+     ]
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 470,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#8B5E83",
+     "hairC": "#7A4A2A",
+     "face": "flat",
+     "faceAt": [
+      "sacude",
+      "calm"
+     ],
+     "collar": true
+    },
+    {
+     "t": "basket",
+     "x": 190,
+     "y": 1760,
+     "s": 1.0
+    },
+    {
+     "t": "text",
+     "text": "pinza · sacude · cuelga",
+     "x": 540,
+     "y": 400,
+     "size": 72,
+     "a": 1,
+     "at": "Pinza"
+    }
+   ]
+  },
+  {
+   "say": "¿Aprietan? Colgante a los labios y suelta el aire.",
+   "caption": "¿Aprietan? *Colgante* a los labios y suelta el aire.",
+   "bg": {
+    "type": "terrace"
+   },
+   "cam": {
+    "z0": 1.7,
+    "z1": 1.85,
+    "cx": 480,
+    "cy": 1200
+   },
+   "els": [
+    {
+     "t": "clothesline",
+     "x0": 40,
+     "x1": 1040,
+     "y": 760,
+     "sag": 50,
+     "items": [
+      {
+       "c": "#4C6A9A",
+       "k": "shirt"
+      },
+      {
+       "c": "#F4E9D8",
+       "k": "towel"
+      },
+      {
+       "c": "#E9B949",
+       "k": "sock"
+      },
+      {
+       "c": "#7E9A7A",
+       "k": "dress"
+      },
+      {
+       "c": "#C65A57",
+       "k": "towel"
+      }
+     ]
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 470,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#8B5E83",
+     "hairC": "#7A4A2A",
+     "face": "calm",
+     "pose": "hold",
+     "poseAt": [
+      "labios",
+      "lips"
+     ],
+     "collar": true,
+     "glowAt": "Colgante"
+    },
+    {
+     "t": "breath",
+     "x": 535,
+     "y": 1230,
+     "at": "suelta"
+    }
+   ]
+  },
+  {
+   "say": "A las 72 horas sin fumar, respirar puede ser más fácil.",
+   "caption": "A las 72 horas sin fumar, *respirar* puede ser más fácil.",
+   "bg": {
+    "type": "terrace"
+   },
+   "cam": {
+    "z0": 1.2,
+    "z1": 1.28,
+    "cx": 520,
+    "cy": 1100
+   },
+   "els": [
+    {
+     "t": "clothesline",
+     "x0": 40,
+     "x1": 1040,
+     "y": 760,
+     "sag": 50,
+     "items": [
+      {
+       "c": "#4C6A9A",
+       "k": "shirt"
+      },
+      {
+       "c": "#F4E9D8",
+       "k": "towel"
+      },
+      {
+       "c": "#E9B949",
+       "k": "sock"
+      },
+      {
+       "c": "#7E9A7A",
+       "k": "dress"
+      },
+      {
+       "c": "#C65A57",
+       "k": "towel"
+      }
+     ]
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 470,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#8B5E83",
+     "hairC": "#7A4A2A",
+     "face": "calm",
+     "faceAt": [
+      "respirar",
+      "smile"
+     ],
+     "collar": true,
+     "glow": 0.3
+    },
+    {
+     "t": "basket",
+     "x": 190,
+     "y": 1760,
+     "s": 1.0
+    },
+    {
+     "t": "text",
+     "text": "según el NHS",
+     "x": 700,
+     "y": 420,
+     "size": 72,
+     "a": 0.95
+    }
+   ]
+  },
+  {
+   "say": "La ropa huele a limpio. Y tú también.",
+   "caption": "La ropa huele a limpio. Y *tú también.*",
+   "bg": {
+    "type": "terrace"
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "cx": 540,
+    "cy": 1080
+   },
+   "els": [
+    {
+     "t": "clothesline",
+     "x0": 40,
+     "x1": 1040,
+     "y": 760,
+     "sag": 50,
+     "items": [
+      {
+       "c": "#4C6A9A",
+       "k": "shirt"
+      },
+      {
+       "c": "#F4E9D8",
+       "k": "towel"
+      },
+      {
+       "c": "#E9B949",
+       "k": "sock"
+      },
+      {
+       "c": "#7E9A7A",
+       "k": "dress"
+      },
+      {
+       "c": "#C65A57",
+       "k": "towel"
+      }
+     ]
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 470,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#8B5E83",
+     "hairC": "#7A4A2A",
+     "face": "smile",
+     "collar": true,
+     "glow": 0.6
+    },
+    {
+     "t": "basket",
+     "x": 190,
+     "y": 1760,
+     "s": 1.0
+    },
+    {
+     "t": "heart",
+     "x": 760,
+     "y": 980,
+     "s": 1.1,
+     "at": "también"
+    }
+   ]
+  },
+  {
+   "say": "Valkyra. Síguenos y comenta qué tarea te pide fumar.",
+   "caption": "Valkyra. Síguenos y *comenta* qué tarea te pide fumar.",
+   "bg": {
+    "type": "end"
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.03,
+    "cx": 540,
+    "cy": 1000
+   },
+   "els": [
+    {
+     "t": "pendant",
+     "x": 540,
+     "y": 470,
+     "s": 1.0
+    },
+    {
+     "t": "text",
+     "text": "Valkyra",
+     "x": 540,
+     "y": 900,
+     "size": 130,
+     "color": "gold"
+    },
+    {
+     "t": "pill",
+     "text": "SÍGUENOS",
+     "x": 540,
+     "y": 1040,
+     "fill": "line",
+     "at": "Síguenos"
+    },
+    {
+     "t": "pill",
+     "text": "COMENTA",
+     "x": 540,
+     "y": 1150,
+     "at": "comenta"
+    }
+   ]
+  }
+ ],
+ "caption": "Sales a la terraza a tender la ropa… y la mano ya busca el cigarro 👕🚬 Tender no es fumar, pero años de balcón, pinzas y cigarro lo han unido. Truco de hoy: tiende sin prisa, con las manos ocupadas: pinza, sacude, cuelga. ¿Aprietan las ganas? Colgante a los labios y suelta el aire despacio. Según el NHS, a las 72 horas sin fumar respirar puede resultar más fácil. La ropa huele a limpio, y tú también 💛 ¿Qué tarea de casa te pide fumar a ti?",
+ "hashtags": [
+  "#dejardefumar",
+  "#sintabaco",
+  "#ganasdefumar",
+  "#tenderlaropa",
+  "#rutinas",
+  "#valkyra"
+ ],
+ "cover": {
+  "title": [
+   "El cigarro de",
+   "tender la *ropa*"
+  ],
+  "t": 3.4
+ },
+ "tiktok_title": "El cigarro de tender la ropa"
+}

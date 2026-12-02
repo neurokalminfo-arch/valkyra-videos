@@ -115,7 +115,42 @@ function stove(ctx, e, t) { // encimera en primer plano con vitro, olla humeante
   ctx.globalAlpha = 1; if (e.bowl !== false) { const bx = e.bx ?? -300; ctx.fillStyle = '#F4E9D8'; ctx.beginPath(); ctx.moveTo(bx - 90, -30); ctx.quadraticCurveTo(bx, 60, bx + 90, -30); ctx.closePath(); ctx.fill();
     ctx.fillStyle = '#7E9A7A'; ctx.beginPath(); ctx.arc(bx - 30, -36, 26, 0, 6.28); ctx.arc(bx + 20, -42, 30, 0, 6.28); ctx.fill(); ctx.fillStyle = '#E9B949'; ctx.beginPath(); ctx.arc(bx + 50, -30, 18, 0, 6.28); ctx.fill(); }
   ctx.restore(); }
-const BG = { room: bgRoom, city: bgCity, end: bgEnd, kitchen: bgKitchen, office: bgOffice };
+function bgTerrace(ctx, t, o) { // terraza al atardecer de invierno: cielo turquesa a melocotón, tejados bajos con chimeneas y antenas, barandilla blanca de hierro, suelo de barro, geranio opcional
+  const g = ctx.createLinearGradient(0, 0, 0, 1350); g.addColorStop(0, '#3E6E7E'); g.addColorStop(.55, '#C9A38A'); g.addColorStop(1, '#F2B07A'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  const sx = o.sunX ?? 260, sy = 1060; glow(ctx, sx, sy, 260, .5, '255,205,140'); ctx.fillStyle = '#FFE2B0'; ctx.beginPath(); ctx.arc(sx, sy, 62, 0, 6.28); ctx.fill();
+  ctx.fillStyle = 'rgba(255,240,225,.6)'; for (let k = 0; k < 3; k++) { const cxx = ((t * 10 + k * 420) % (W + 400)) - 200, cyy = 430 + k * 130; ctx.beginPath(); ctx.ellipse(cxx, cyy, 110, 22, 0, 0, 6.28); ctx.ellipse(cxx + 50, cyy - 14, 60, 20, 0, 0, 6.28); ctx.fill(); }
+  const birds = o.birds !== false; if (birds) { ctx.strokeStyle = 'rgba(40,40,60,.55)'; ctx.lineWidth = 4; ctx.lineCap = 'round'; for (let k = 0; k < 3; k++) { const bx = ((t * 40 + k * 90) % (W + 200)) - 100, by = 640 + k * 34 + Math.sin(t * 2 + k) * 8, fl = Math.sin(t * 9 + k) * 8; ctx.beginPath(); ctx.moveTo(bx - 16, by - fl); ctx.quadraticCurveTo(bx - 6, by - 10, bx, by); ctx.quadraticCurveTo(bx + 6, by - 10, bx + 16, by - fl); ctx.stroke(); } }
+  const r = rng(21); let x = -30; while (x < W) { const bw = 140 + r() * 120, top = 1050 + r() * 140; ctx.fillStyle = '#9A5E52'; ctx.beginPath(); ctx.moveTo(x, top + 40); ctx.lineTo(x + bw / 2, top); ctx.lineTo(x + bw, top + 40); ctx.lineTo(x + bw, 1400); ctx.lineTo(x, 1400); ctx.closePath(); ctx.fill();
+    ctx.fillStyle = '#B8786A'; ctx.fillRect(x + 8, top + 50, bw - 16, 1400 - top); ctx.fillStyle = '#7A4A44'; if (r() < .6) ctx.fillRect(x + bw * .7, top - 50, 26, 70);
+    ctx.fillStyle = '#FFD9A0'; for (let yy = top + 90; yy < 1330; yy += 80) for (let xx = x + 26; xx < x + bw - 40; xx += 56) if (r() < .35) { ctx.globalAlpha = .7 + .3 * Math.sin(t * 1.5 + xx); ctx.fillRect(xx, yy, 22, 30); ctx.globalAlpha = 1; }
+    if (r() < .5) { ctx.strokeStyle = '#5A3A3A'; ctx.lineWidth = 4; const ax = x + bw * .3; ctx.beginPath(); ctx.moveTo(ax, top + 10); ctx.lineTo(ax, top - 70); ctx.moveTo(ax - 30, top - 50); ctx.lineTo(ax + 30, top - 50); ctx.moveTo(ax - 20, top - 30); ctx.lineTo(ax + 20, top - 30); ctx.stroke(); }
+    x += bw + 10; }
+  ctx.fillStyle = '#C46E4E'; ctx.fillRect(0, 1470, W, H - 1470); ctx.strokeStyle = 'rgba(80,30,20,.25)'; ctx.lineWidth = 4; for (let y = 1530; y < H; y += 90) { ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(W, y); ctx.stroke(); } for (let xx = 0; xx < W; xx += 120) { ctx.beginPath(); ctx.moveTo(xx, 1470); ctx.lineTo(xx - 60, H); ctx.stroke(); }
+  ctx.strokeStyle = o.rail || '#2F2A36'; ctx.lineWidth = 14; ctx.beginPath(); ctx.moveTo(0, 1300); ctx.lineTo(W, 1300); ctx.stroke(); ctx.lineWidth = 8; for (let xx = 30; xx < W; xx += 72) { ctx.beginPath(); ctx.moveTo(xx, 1300); ctx.lineTo(xx, 1475); ctx.stroke(); }
+  ctx.lineWidth = 5; for (let xx = 66; xx < W; xx += 144) { ctx.beginPath(); ctx.arc(xx, 1340, 26, 0, Math.PI); ctx.stroke(); }
+  if (o.geranium !== false) geranium(ctx, o.gerX ?? 900, 1470, t);
+  const warm = ctx.createRadialGradient(W * .4, 1000, 200, W * .4, 1000, 1100); warm.addColorStop(0, 'rgba(255,200,150,0)'); warm.addColorStop(1, 'rgba(60,30,40,.3)'); ctx.fillStyle = warm; ctx.fillRect(0, 0, W, H); }
+function geranium(ctx, x, y, t) { ctx.fillStyle = '#B85A3E'; ctx.beginPath(); ctx.moveTo(x - 80, y - 150); ctx.lineTo(x + 80, y - 150); ctx.lineTo(x + 60, y); ctx.lineTo(x - 60, y); ctx.closePath(); ctx.fill(); ctx.fillStyle = '#A04C34'; ctx.fillRect(x - 90, y - 165, 180, 24);
+  ctx.fillStyle = '#5E8A62'; for (let k = 0; k < 6; k++) { const a = (k - 2.5) * .45 + Math.sin(t + k) * .04; ctx.beginPath(); ctx.arc(x + Math.sin(a) * 90, y - 200 - Math.cos(a) * 50, 42, 0, 6.28); ctx.fill(); }
+  ctx.fillStyle = '#E2555A'; for (let k = 0; k < 4; k++) { const fx = x - 70 + k * 46, fy = y - 270 - (k % 2) * 30 + Math.sin(t * 1.2 + k) * 3; ctx.beginPath(); ctx.arc(fx, fy, 22, 0, 6.28); ctx.arc(fx + 14, fy + 10, 18, 0, 6.28); ctx.arc(fx - 12, fy + 12, 18, 0, 6.28); ctx.fill(); } }
+function clothesline(ctx, e, t) { // cuerda de tender con ropa y pinzas que se mece con el aire: x0, x1, y, items [{c: color, k: 'shirt'|'towel'|'sock'|'dress'}]
+  const x0 = e.x0 ?? 40, x1 = e.x1 ?? 1040, y = e.y ?? 820, sag = e.sag ?? 60; const yAt = x => y + sag * Math.sin(Math.PI * (x - x0) / (x1 - x0));
+  ctx.strokeStyle = '#8A8A94'; ctx.lineWidth = 14; ctx.beginPath(); ctx.moveTo(x0, y - 40); ctx.lineTo(x0, y + 700); ctx.moveTo(x1, y - 40); ctx.lineTo(x1, y + 700); ctx.stroke();
+  ctx.strokeStyle = '#EDE6DA'; ctx.lineWidth = 4; ctx.beginPath(); for (let q = 0; q <= 40; q++) { const xx = x0 + (x1 - x0) * q / 40; q ? ctx.lineTo(xx, yAt(xx)) : ctx.moveTo(xx, yAt(xx)); } ctx.stroke();
+  const items = e.items || [{ c: '#4C6A9A', k: 'shirt' }, { c: '#F4E9D8', k: 'towel' }, { c: '#E9B949', k: 'sock' }, { c: '#7E9A7A', k: 'dress' }, { c: '#C65A57', k: 'towel' }];
+  const n = items.length; items.forEach((it, k) => { const cx = x0 + (x1 - x0) * (k + .5) / n, cy = yAt(cx), sw = Math.sin(t * 1.4 + k * 1.3) * .05;
+    ctx.save(); ctx.translate(cx, cy); ctx.rotate(sw); ctx.fillStyle = it.c;
+    if (it.k === 'shirt') { ctx.beginPath(); ctx.moveTo(-60, 0); ctx.lineTo(60, 0); ctx.lineTo(110, 60); ctx.lineTo(80, 90); ctx.lineTo(60, 70); ctx.lineTo(60, 200); ctx.lineTo(-60, 200); ctx.lineTo(-60, 70); ctx.lineTo(-80, 90); ctx.lineTo(-110, 60); ctx.closePath(); ctx.fill(); ctx.fillStyle = 'rgba(255,255,255,.18)'; ctx.fillRect(-6, 10, 12, 185); }
+    else if (it.k === 'towel') { rr(ctx, -70, 0, 140, 210, [0, 0, 10, 10]); ctx.fill(); ctx.fillStyle = 'rgba(255,255,255,.3)'; ctx.fillRect(-70, 160, 140, 14); ctx.fillRect(-70, 182, 140, 8); }
+    else if (it.k === 'sock') { rr(ctx, -16, 0, 32, 90, 10); ctx.fill(); rr(ctx, -16, 70, 60, 32, 16); ctx.fill(); }
+    else { ctx.beginPath(); ctx.moveTo(-40, 0); ctx.lineTo(40, 0); ctx.lineTo(90, 230); ctx.lineTo(-90, 230); ctx.closePath(); ctx.fill(); ctx.fillStyle = 'rgba(255,255,255,.25)'; for (let d = 0; d < 6; d++) { ctx.beginPath(); ctx.arc(-50 + d * 20, 120 + (d % 2) * 50, 8, 0, 6.28); ctx.fill(); } }
+    const pw = it.k === 'sock' ? [0] : [-40, 40]; pw.forEach(px => { ctx.fillStyle = '#E9B949'; rr(ctx, px - 7, -22, 14, 40, 4); ctx.fill(); }); ctx.restore(); }); }
+function basket(ctx, e) { // cesto de mimbre con ropa doblada (en el suelo): x, y (base), s
+  ctx.save(); ctx.translate(e.x, e.y); ctx.scale(e.s || 1, e.s || 1); ctx.fillStyle = '#F4E9D8'; rr(ctx, -120, -190, 240, 60, 20); ctx.fill(); ctx.fillStyle = '#7E9A7A'; rr(ctx, -100, -220, 170, 50, 18); ctx.fill(); ctx.fillStyle = '#C65A57'; rr(ctx, -40, -160, 140, 40, 14); ctx.fill();
+  ctx.fillStyle = '#C9955E'; ctx.beginPath(); ctx.moveTo(-160, -140); ctx.lineTo(160, -140); ctx.lineTo(130, 0); ctx.lineTo(-130, 0); ctx.closePath(); ctx.fill(); ctx.strokeStyle = 'rgba(110,70,30,.45)'; ctx.lineWidth = 5;
+  for (let yy = -115; yy < 0; yy += 26) { ctx.beginPath(); ctx.moveTo(-155 + (yy + 140) * .2, yy); ctx.lineTo(155 - (yy + 140) * .2, yy); ctx.stroke(); } for (let xx = -120; xx <= 120; xx += 40) { ctx.beginPath(); ctx.moveTo(xx * 1.2, -140); ctx.lineTo(xx, 0); ctx.stroke(); }
+  ctx.fillStyle = '#A8763E'; rr(ctx, -170, -158, 340, 26, 12); ctx.fill(); ctx.restore(); }
+const BG = { room: bgRoom, city: bgCity, end: bgEnd, kitchen: bgKitchen, office: bgOffice, terrace: bgTerrace };
 
 // ---------- personaje ----------
 // p: {x, y (base), s, who:'ella'|'el', top, face:'smile'|'calm'|'sad'|'worry'|'o'|'flat', pose:'rest'|'hold'|'lips', collar, look}
@@ -208,6 +243,8 @@ function drawScene(ctx, i, t) { const sc = SC[i], bg = sc.bg || { type: 'room' }
     else if (e.t === 'mug') mug(ctx, e, t, ta);
     else if (e.t === 'desk') desk(ctx, e, t);
     else if (e.t === 'stove') stove(ctx, e, t);
+    else if (e.t === 'clothesline') clothesline(ctx, e, t);
+    else if (e.t === 'basket') basket(ctx, e);
   });
   ctx.restore();
   els.forEach(e => { const ta = e.at !== undefined ? wordT(i, e.at) : (i === 0 ? -99 : T.scenes[i].start); if (e.t === 'text') { if (!document.body.classList.contains('cover')) textEl(ctx, e, t, ta); } else if (e.t === 'pill') pill(ctx, e, t, ta); });
