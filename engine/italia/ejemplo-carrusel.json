@@ -1,0 +1,299 @@
+{
+ "type": "carrusel",
+ "style": "ilustrado",
+ "lang": "it",
+ "slides": [
+  {
+   "bg": {
+    "type": "terrace"
+   },
+   "cam": {
+    "z0": 1,
+    "z1": 1,
+    "cx": 540,
+    "cy": 1080
+   },
+   "els": [
+    {
+     "t": "clothesline",
+     "x0": 40,
+     "x1": 1040,
+     "y": 760,
+     "sag": 50,
+     "items": [
+      {
+       "c": "#4C6A9A",
+       "k": "shirt"
+      },
+      {
+       "c": "#F4E9D8",
+       "k": "towel"
+      },
+      {
+       "c": "#E9B949",
+       "k": "sock"
+      },
+      {
+       "c": "#7E9A7A",
+       "k": "dress"
+      },
+      {
+       "c": "#C65A57",
+       "k": "towel"
+      }
+     ]
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 470,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#8B5E83",
+     "hairC": "#7A4A2A",
+     "face": "calm"
+    },
+    {
+     "t": "basket",
+     "x": 190,
+     "y": 1760,
+     "s": 1.0
+    },
+    {
+     "t": "text",
+     "text": "La sigaretta\ndei panni stesi",
+     "x": 540,
+     "y": 430,
+     "size": 110
+    }
+   ],
+   "caption": "Stendi i panni… e la mano cerca già la *sigaretta.*"
+  },
+  {
+   "bg": {
+    "type": "terrace"
+   },
+   "cam": {
+    "z0": 1.25,
+    "z1": 1.25,
+    "cx": 540,
+    "cy": 1150
+   },
+   "els": [
+    {
+     "t": "clothesline",
+     "x0": 40,
+     "x1": 1040,
+     "y": 760,
+     "sag": 50,
+     "items": [
+      {
+       "c": "#4C6A9A",
+       "k": "shirt"
+      },
+      {
+       "c": "#F4E9D8",
+       "k": "towel"
+      },
+      {
+       "c": "#E9B949",
+       "k": "sock"
+      },
+      {
+       "c": "#7E9A7A",
+       "k": "dress"
+      },
+      {
+       "c": "#C65A57",
+       "k": "towel"
+      }
+     ]
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 470,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#8B5E83",
+     "hairC": "#7A4A2A",
+     "face": "flat",
+     "look": 1
+    },
+    {
+     "t": "basket",
+     "x": 190,
+     "y": 1760,
+     "s": 1.0
+    },
+    {
+     "t": "thought",
+     "x": 770,
+     "y": 900,
+     "s": 0.85
+    }
+   ],
+   "caption": "Non è il tabacco: è l'*abitudine* di anni."
+  },
+  {
+   "bg": {
+    "type": "terrace"
+   },
+   "cam": {
+    "z0": 1.1,
+    "z1": 1.18,
+    "cx": 480,
+    "cy": 1150
+   },
+   "els": [
+    {
+     "t": "clothesline",
+     "x0": 40,
+     "x1": 1040,
+     "y": 760,
+     "sag": 50,
+     "items": [
+      {
+       "c": "#4C6A9A",
+       "k": "shirt"
+      },
+      {
+       "c": "#F4E9D8",
+       "k": "towel"
+      },
+      {
+       "c": "#E9B949",
+       "k": "sock"
+      },
+      {
+       "c": "#7E9A7A",
+       "k": "dress"
+      },
+      {
+       "c": "#C65A57",
+       "k": "towel"
+      }
+     ]
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 470,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#8B5E83",
+     "hairC": "#7A4A2A",
+     "face": "flat",
+     "collar": true
+    },
+    {
+     "t": "basket",
+     "x": 190,
+     "y": 1760,
+     "s": 1.0
+    },
+    {
+     "t": "text",
+     "text": "molletta · scuoti · appendi",
+     "x": 540,
+     "y": 420,
+     "size": 72
+    }
+   ],
+   "caption": "Trucco: stendi con calma, *mani occupate.*"
+  },
+  {
+   "bg": {
+    "type": "terrace"
+   },
+   "cam": {
+    "z0": 1.7,
+    "z1": 1.85,
+    "cx": 480,
+    "cy": 1200
+   },
+   "els": [
+    {
+     "t": "clothesline",
+     "x0": 40,
+     "x1": 1040,
+     "y": 760,
+     "sag": 50,
+     "items": [
+      {
+       "c": "#4C6A9A",
+       "k": "shirt"
+      },
+      {
+       "c": "#F4E9D8",
+       "k": "towel"
+      },
+      {
+       "c": "#E9B949",
+       "k": "sock"
+      },
+      {
+       "c": "#7E9A7A",
+       "k": "dress"
+      },
+      {
+       "c": "#C65A57",
+       "k": "towel"
+      }
+     ]
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 470,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#8B5E83",
+     "hairC": "#7A4A2A",
+     "face": "calm",
+     "pose": "lips",
+     "collar": true,
+     "glow": 1
+    },
+    {
+     "t": "breath",
+     "x": 535,
+     "y": 1230
+    }
+   ],
+   "caption": "Arriva la voglia? *Ciondolo* alle labbra ed espira piano."
+  },
+  {
+   "bg": {
+    "type": "end"
+   },
+   "cam": {
+    "z0": 1,
+    "z1": 1
+   },
+   "els": [
+    {
+     "t": "pendant",
+     "x": 540,
+     "y": 470,
+     "s": 1.0
+    },
+    {
+     "t": "text",
+     "text": "Valkyra",
+     "x": 540,
+     "y": 900,
+     "size": 130,
+     "color": "gold"
+    },
+    {
+     "t": "pill",
+     "text": "LINK IN BIO",
+     "x": 540,
+     "y": 1150
+    }
+   ],
+   "caption": "Se ti va di avere qualcosa tra le mani, *Valkyra* è nel link in bio."
+  }
+ ]
+}

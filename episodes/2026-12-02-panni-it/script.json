@@ -1,0 +1,498 @@
+{
+ "account": "calma",
+ "target": "tiktok-valkyra-italia (blog 7796202)",
+ "slot": "pm",
+ "format": "A",
+ "style": "ilustrado",
+ "topic": "[IT] La sigaretta mentre stendi i panni: adattamento in italiano del video ilustrado del 02-12 (stendere con calma, molletta-scuoti-appendi, ciondolo alle labbra, 72 ore NHS), invito leggero al link in bio",
+ "pillar": "truco",
+ "hook": "contraintuitivo",
+ "cta": "comentar",
+ "scenes": [
+  {
+   "say": "Stendere i panni non è fumare. Ma il corpo non lo sa.",
+   "caption": "Stendere i panni non è *fumare.* Ma il corpo non lo sa.",
+   "bg": {
+    "type": "terrace"
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "cx": 540,
+    "cy": 1080
+   },
+   "els": [
+    {
+     "t": "clothesline",
+     "x0": 40,
+     "x1": 1040,
+     "y": 760,
+     "sag": 50,
+     "items": [
+      {
+       "c": "#4C6A9A",
+       "k": "shirt"
+      },
+      {
+       "c": "#F4E9D8",
+       "k": "towel"
+      },
+      {
+       "c": "#E9B949",
+       "k": "sock"
+      },
+      {
+       "c": "#7E9A7A",
+       "k": "dress"
+      },
+      {
+       "c": "#C65A57",
+       "k": "towel"
+      }
+     ]
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 470,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#8B5E83",
+     "hairC": "#7A4A2A",
+     "face": "calm",
+     "faceAt": [
+      "corpo",
+      "flat"
+     ]
+    },
+    {
+     "t": "basket",
+     "x": 190,
+     "y": 1760,
+     "s": 1.0
+    }
+   ]
+  },
+  {
+   "say": "Anni di balcone, mollette e sigaretta: ora te la chiede.",
+   "caption": "Anni di balcone, mollette e *sigaretta:* ora te la chiede.",
+   "bg": {
+    "type": "terrace"
+   },
+   "cam": {
+    "z0": 1.3,
+    "z1": 1.4,
+    "cx": 540,
+    "cy": 1170
+   },
+   "els": [
+    {
+     "t": "clothesline",
+     "x0": 40,
+     "x1": 1040,
+     "y": 760,
+     "sag": 50,
+     "items": [
+      {
+       "c": "#4C6A9A",
+       "k": "shirt"
+      },
+      {
+       "c": "#F4E9D8",
+       "k": "towel"
+      },
+      {
+       "c": "#E9B949",
+       "k": "sock"
+      },
+      {
+       "c": "#7E9A7A",
+       "k": "dress"
+      },
+      {
+       "c": "#C65A57",
+       "k": "towel"
+      }
+     ]
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 470,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#8B5E83",
+     "hairC": "#7A4A2A",
+     "face": "flat",
+     "faceAt": [
+      "sigaretta",
+      "worry"
+     ],
+     "look": 1
+    },
+    {
+     "t": "basket",
+     "x": 190,
+     "y": 1760,
+     "s": 1.0
+    },
+    {
+     "t": "thought",
+     "x": 770,
+     "y": 900,
+     "s": 0.85,
+     "at": "sigaretta"
+    }
+   ]
+  },
+  {
+   "say": "Trucco di oggi: stendi con calma. Molletta, scuoti, appendi.",
+   "caption": "Trucco di oggi: stendi con calma. *Molletta, scuoti, appendi.*",
+   "bg": {
+    "type": "terrace"
+   },
+   "cam": {
+    "z0": 1.1,
+    "z1": 1.18,
+    "cx": 480,
+    "cy": 1150
+   },
+   "els": [
+    {
+     "t": "clothesline",
+     "x0": 40,
+     "x1": 1040,
+     "y": 760,
+     "sag": 50,
+     "items": [
+      {
+       "c": "#4C6A9A",
+       "k": "shirt"
+      },
+      {
+       "c": "#F4E9D8",
+       "k": "towel"
+      },
+      {
+       "c": "#E9B949",
+       "k": "sock"
+      },
+      {
+       "c": "#7E9A7A",
+       "k": "dress"
+      },
+      {
+       "c": "#C65A57",
+       "k": "towel"
+      }
+     ]
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 470,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#8B5E83",
+     "hairC": "#7A4A2A",
+     "face": "flat",
+     "faceAt": [
+      "scuoti",
+      "calm"
+     ],
+     "collar": true
+    },
+    {
+     "t": "basket",
+     "x": 190,
+     "y": 1760,
+     "s": 1.0
+    },
+    {
+     "t": "text",
+     "text": "molletta · scuoti · appendi",
+     "x": 540,
+     "y": 400,
+     "size": 72,
+     "a": 1,
+     "at": "Molletta"
+    }
+   ]
+  },
+  {
+   "say": "Arriva la voglia? Ciondolo alle labbra ed espira piano.",
+   "caption": "Arriva la voglia? *Ciondolo* alle labbra ed espira piano.",
+   "bg": {
+    "type": "terrace"
+   },
+   "cam": {
+    "z0": 1.7,
+    "z1": 1.85,
+    "cx": 480,
+    "cy": 1200
+   },
+   "els": [
+    {
+     "t": "clothesline",
+     "x0": 40,
+     "x1": 1040,
+     "y": 760,
+     "sag": 50,
+     "items": [
+      {
+       "c": "#4C6A9A",
+       "k": "shirt"
+      },
+      {
+       "c": "#F4E9D8",
+       "k": "towel"
+      },
+      {
+       "c": "#E9B949",
+       "k": "sock"
+      },
+      {
+       "c": "#7E9A7A",
+       "k": "dress"
+      },
+      {
+       "c": "#C65A57",
+       "k": "towel"
+      }
+     ]
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 470,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#8B5E83",
+     "hairC": "#7A4A2A",
+     "face": "calm",
+     "pose": "hold",
+     "poseAt": [
+      "labbra",
+      "lips"
+     ],
+     "collar": true,
+     "glowAt": "Ciondolo"
+    },
+    {
+     "t": "breath",
+     "x": 535,
+     "y": 1230,
+     "at": "espira"
+    }
+   ]
+  },
+  {
+   "say": "Dopo 72 ore senza fumare, respirare può essere più facile.",
+   "caption": "Dopo 72 ore senza fumare, *respirare* può essere più facile.",
+   "bg": {
+    "type": "terrace"
+   },
+   "cam": {
+    "z0": 1.2,
+    "z1": 1.28,
+    "cx": 520,
+    "cy": 1100
+   },
+   "els": [
+    {
+     "t": "clothesline",
+     "x0": 40,
+     "x1": 1040,
+     "y": 760,
+     "sag": 50,
+     "items": [
+      {
+       "c": "#4C6A9A",
+       "k": "shirt"
+      },
+      {
+       "c": "#F4E9D8",
+       "k": "towel"
+      },
+      {
+       "c": "#E9B949",
+       "k": "sock"
+      },
+      {
+       "c": "#7E9A7A",
+       "k": "dress"
+      },
+      {
+       "c": "#C65A57",
+       "k": "towel"
+      }
+     ]
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 470,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#8B5E83",
+     "hairC": "#7A4A2A",
+     "face": "calm",
+     "faceAt": [
+      "respirare",
+      "smile"
+     ],
+     "collar": true,
+     "glow": 0.3
+    },
+    {
+     "t": "basket",
+     "x": 190,
+     "y": 1760,
+     "s": 1.0
+    },
+    {
+     "t": "text",
+     "text": "secondo l'NHS",
+     "x": 700,
+     "y": 420,
+     "size": 72,
+     "a": 0.95
+    }
+   ]
+  },
+  {
+   "say": "I panni sanno di pulito. E anche tu.",
+   "caption": "I panni sanno di pulito. E *anche tu.*",
+   "bg": {
+    "type": "terrace"
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "cx": 540,
+    "cy": 1080
+   },
+   "els": [
+    {
+     "t": "clothesline",
+     "x0": 40,
+     "x1": 1040,
+     "y": 760,
+     "sag": 50,
+     "items": [
+      {
+       "c": "#4C6A9A",
+       "k": "shirt"
+      },
+      {
+       "c": "#F4E9D8",
+       "k": "towel"
+      },
+      {
+       "c": "#E9B949",
+       "k": "sock"
+      },
+      {
+       "c": "#7E9A7A",
+       "k": "dress"
+      },
+      {
+       "c": "#C65A57",
+       "k": "towel"
+      }
+     ]
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 470,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#8B5E83",
+     "hairC": "#7A4A2A",
+     "face": "smile",
+     "collar": true,
+     "glow": 0.6
+    },
+    {
+     "t": "basket",
+     "x": 190,
+     "y": 1760,
+     "s": 1.0
+    },
+    {
+     "t": "heart",
+     "x": 760,
+     "y": 980,
+     "s": 1.1,
+     "at": "tu"
+    }
+   ]
+  },
+  {
+   "say": "Valkyra è nel link in bio. Seguici per altri trucchi.",
+   "caption": "*Valkyra* è nel link in bio. Seguici per altri trucchi.",
+   "bg": {
+    "type": "end"
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.03,
+    "cx": 540,
+    "cy": 1000
+   },
+   "els": [
+    {
+     "t": "pendant",
+     "x": 540,
+     "y": 470,
+     "s": 1.0
+    },
+    {
+     "t": "text",
+     "text": "Valkyra",
+     "x": 540,
+     "y": 900,
+     "size": 130,
+     "color": "gold"
+    },
+    {
+     "t": "pill",
+     "text": "SEGUICI",
+     "x": 540,
+     "y": 1040,
+     "fill": "line",
+     "at": "Seguici"
+    },
+    {
+     "t": "pill",
+     "text": "LINK IN BIO",
+     "x": 540,
+     "y": 1150,
+     "at": "link"
+    }
+   ]
+  }
+ ],
+ "caption": "Esci in terrazzo a stendere i panni… e la mano cerca già la sigaretta 👕🚬 Stendere non è fumare, ma anni di balcone, mollette e sigaretta li hanno legati. Trucco di oggi: stendi con calma, con le mani occupate: molletta, scuoti, appendi. Arriva la voglia? Ciondolo alle labbra ed espira piano. Secondo l'NHS, dopo 72 ore senza fumare respirare può essere più facile. I panni sanno di pulito, e anche tu 💛 Se ti va di avere qualcosa tra le mani in quei momenti, Valkyra è nel link in bio. E a te, quale faccenda di casa fa venire voglia di fumare?",
+ "hashtags": [
+  "#smetteredifumare",
+  "#senzafumo",
+  "#vogliadifumare",
+  "#sigaretta",
+  "#benessere",
+  "#valkyra"
+ ],
+ "cover": {
+  "title": [
+   "La sigaretta",
+   "dei *panni stesi*"
+  ],
+  "t": 3.4
+ },
+ "tiktok_title": "La sigaretta mentre stendi i panni: prova questo",
+ "lang": "it",
+ "voice_id": "fQmr8dTaOQq116mo2X7F",
+ "type": "reel",
+ "source": "2026-12-02-tender-ropa-ilustrado"
+}
