@@ -1,0 +1,344 @@
+{
+ "account": "calma",
+ "type": "reel",
+ "lang": "it",
+ "style": "ilustrado",
+ "target": "tiktok-valkyra-italia (blog 7796202)",
+ "voice_id": "litDcG1avVppv4R90BLu",
+ "voice_settings": {
+  "stability": 0.4,
+  "similarity_boost": 0.8,
+  "style": 0.25,
+  "use_speaker_boost": true,
+  "speed": 0.97
+ },
+ "topic": "[IT] Storia in prima persona: pensavo che mi piacesse fumare, in realtà mi piaceva fermarmi; a calmare era il fiato lungo che usciva, non il fumo; quando sei nervosa non ti ricordi di respirare così; Valkyra ha un foro calibrato che ridà al respiro il ritmo lungo di un tiro, senza fumo: ritrovare la calma con il proprio respiro",
+ "pillar": "emocion",
+ "hook": "contraintuitivo",
+ "cta": "seguir+link",
+ "scenes": [
+  {
+   "say": "Per anni ho pensato che mi piacesse fumare.",
+   "caption": "Per anni ho pensato che mi piacesse *fumare.*",
+   "bg": {
+    "type": "room",
+    "dusk": true,
+    "sofa": true,
+    "plant": true,
+    "sofaX": 640
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "cx": 600,
+    "cy": 1100
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 600,
+     "y": 1640,
+     "s": 1.0,
+     "face": "flat",
+     "faceAt": [
+      "fumare",
+      "worry"
+     ],
+     "top": "#7E9A7A"
+    },
+    {
+     "t": "blanket",
+     "x": 600,
+     "y": 1600,
+     "color": "#C65A57"
+    },
+    {
+     "t": "thought",
+     "x": 860,
+     "y": 820,
+     "s": 0.95,
+     "at": "fumare"
+    }
+   ]
+  },
+  {
+   "say": "Poi ho capito che mi piaceva solo fermarmi.",
+   "caption": "Poi ho capito che mi piaceva solo *fermarmi.*",
+   "bg": {
+    "type": "room",
+    "dusk": true,
+    "sofa": true,
+    "plant": true,
+    "sofaX": 640
+   },
+   "cam": {
+    "z0": 1.35,
+    "z1": 1.45,
+    "cx": 620,
+    "cy": 1180
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 600,
+     "y": 1640,
+     "s": 1.0,
+     "face": "flat",
+     "faceAt": [
+      "fermarmi",
+      "calm"
+     ],
+     "top": "#7E9A7A"
+    },
+    {
+     "t": "blanket",
+     "x": 600,
+     "y": 1600,
+     "color": "#C65A57"
+    }
+   ]
+  },
+  {
+   "say": "Quei cinque minuti sul balcone, il fiato lungo che usciva piano…",
+   "caption": "Quei cinque minuti sul balcone, il *fiato lungo* che usciva piano…",
+   "bg": {
+    "type": "city",
+    "dusk": true,
+    "moonX": 300
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.08,
+    "cx": 540,
+    "cy": 1050
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 600,
+     "y": 1720,
+     "s": 0.85,
+     "face": "calm",
+     "top": "#7E9A7A"
+    },
+    {
+     "t": "breath",
+     "x": 655,
+     "y": 1290,
+     "at": "fiato"
+    }
+   ]
+  },
+  {
+   "say": "Era quello a calmarmi. Non il fumo.",
+   "caption": "Era quello a *calmarmi.* Non il fumo.",
+   "bg": {
+    "type": "city",
+    "dusk": true,
+    "moonX": 300
+   },
+   "cam": {
+    "z0": 1.5,
+    "z1": 1.65,
+    "cx": 600,
+    "cy": 1180
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 600,
+     "y": 1720,
+     "s": 0.85,
+     "face": "calm",
+     "faceAt": [
+      "fumo",
+      "smile"
+     ],
+     "top": "#7E9A7A"
+    },
+    {
+     "t": "breath",
+     "x": 655,
+     "y": 1290
+    }
+   ]
+  },
+  {
+   "say": "Ma quando sei nervosa, non ti ricordi di respirare così.",
+   "caption": "Ma quando sei nervosa, non ti ricordi di *respirare così.*",
+   "bg": {
+    "type": "room",
+    "dusk": true,
+    "sofa": true,
+    "plant": true,
+    "sofaX": 640
+   },
+   "cam": {
+    "z0": 1.05,
+    "z1": 1.12,
+    "cx": 600,
+    "cy": 1100
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 600,
+     "y": 1640,
+     "s": 1.0,
+     "face": "worry",
+     "top": "#7E9A7A",
+     "collar": true
+    },
+    {
+     "t": "mug",
+     "x": 880,
+     "y": 1530,
+     "s": 1.0
+    },
+    {
+     "t": "thought",
+     "x": 860,
+     "y": 820,
+     "s": 0.85,
+     "at": "nervosa"
+    }
+   ]
+  },
+  {
+   "say": "Valkyra ha un foro calibrato. La porti alle labbra…",
+   "caption": "*Valkyra* ha un foro calibrato. La porti alle labbra…",
+   "bg": {
+    "type": "city",
+    "dusk": true,
+    "moonX": 300
+   },
+   "cam": {
+    "z0": 1.75,
+    "z1": 1.9,
+    "cx": 600,
+    "cy": 1180
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 600,
+     "y": 1720,
+     "s": 0.85,
+     "face": "calm",
+     "pose": "hold",
+     "poseAt": [
+      "labbra",
+      "lips"
+     ],
+     "collar": true,
+     "glowAt": "Valkyra",
+     "top": "#7E9A7A"
+    }
+   ]
+  },
+  {
+   "say": "…e il respiro ritrova da solo quel ritmo lungo. Senza fumo.",
+   "caption": "…e il respiro ritrova da solo quel *ritmo lungo.* Senza fumo.",
+   "bg": {
+    "type": "city",
+    "dusk": true,
+    "moonX": 300
+   },
+   "cam": {
+    "z0": 1.9,
+    "z1": 1.35,
+    "cx0": 600,
+    "cx1": 590,
+    "cy0": 1180,
+    "cy1": 1250
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 600,
+     "y": 1720,
+     "s": 0.85,
+     "face": "calm",
+     "pose": "lips",
+     "collar": true,
+     "glow": 1,
+     "top": "#7E9A7A"
+    },
+    {
+     "t": "breath",
+     "x": 655,
+     "y": 1290,
+     "at": "respiro"
+    }
+   ]
+  },
+  {
+   "say": "Se ti va di conoscerla, è nel link in bio. Seguici: qui ci diamo una mano.",
+   "caption": "Se ti va di conoscerla, è nel *link in bio.* Seguici: qui ci diamo una mano.",
+   "bg": {
+    "type": "end"
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.03,
+    "cx": 540,
+    "cy": 1000
+   },
+   "els": [
+    {
+     "t": "pendant",
+     "x": 540,
+     "y": 440,
+     "s": 1.0
+    },
+    {
+     "t": "text",
+     "text": "Valkyra",
+     "x": 540,
+     "y": 860,
+     "size": 130,
+     "color": "gold"
+    },
+    {
+     "t": "pill",
+     "text": "LINK IN BIO",
+     "x": 540,
+     "y": 990,
+     "at": "link"
+    },
+    {
+     "t": "pill",
+     "text": "SEGUICI",
+     "x": 540,
+     "y": 1090,
+     "fill": "line",
+     "at": "Seguici"
+    }
+   ]
+  }
+ ],
+ "caption": "Per anni ho pensato che mi piacesse fumare. Poi ho capito che mi piaceva solo fermarmi 🌙 Quei cinque minuti sul balcone, il fiato lungo che usciva piano: era quello a calmarmi, non il fumo. Il problema è che, quando sei nervosa, non ti ricordi di respirare così. Per questo Valkyra ha un foro calibrato: la porti alle labbra e il respiro ritrova da solo quel ritmo lungo, senza fumo. Un modo per ritrovare la calma con il tuo respiro, ovunque tu sia 💛 Se ti va di conoscerla, è nel link in bio. E tu, quando senti più bisogno di fermarti?",
+ "hashtags": [
+  "#smetteredifumare",
+  "#senzafumo",
+  "#calma",
+  "#respiro",
+  "#ansia",
+  "#valkyra"
+ ],
+ "cover": {
+  "title": [
+   "Non mi piaceva",
+   "*fumare*"
+  ],
+  "t": 1.2
+ },
+ "tiktok_title": "Non mi piaceva fumare. Mi piaceva fermarmi."
+}
