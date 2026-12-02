@@ -13,7 +13,7 @@ Zona de juego: y 450–1650 (el intertítulo ocupa y 110–300). El suelo empiez
 `els` (`at` = palabra en la que aparece; `faceAt`/`poseAt: [palabra, valor]`; `exit: palabra` = sale por la derecha; `moveTo: [x, y]` + `moveAt`):
 - `mime` · `x, y, s, who: el|ella, moustache, face: neutral|smile|o|sad|calm|serious, pose: rest|wave|up|point|hold|lips, collar, glow / glowAt`.
 - `cig` · `face: grumpy|angry|sad|scared|sly|happy`, `moustache: false` para quitarlo.
-- `box` (caja negra que se abre en `openAt` y sube el colgante con brillo), `pendant` (colgante grande), `cup`, `glass`, `clock` (`ringAt`, `ringFor`), `busstop` (poste de parada de autobús con señal redonda "BUS" y panel de horarios; pies en y=1560, mide ~720 px de alto a s=1; desde el 01-12-2026).
+- `box` (caja negra que se abre en `openAt` y sube el colgante con brillo), `pendant` (colgante grande), `cup`, `glass`, `clock` (`ringAt`, `ringFor`), `busstop` (poste de parada de autobús con señal redonda "BUS" y panel de horarios; pies en y=1560, mide ~720 px de alto a s=1; desde el 01-12-2026), `door` (puerta de despacho con letrero blanco, por defecto "REUNIÓN", cambiable con `label`; pies en y=1560, 380×760 px a s=1; desde el 02-12-2026).
 - `card` (cartel con marco: `text, w, h, size, font: serif|italic, color: gold, strike: palabra` = tachado rojo, `ghost` + `solidAt`), `big` (texto grande dorado, p. ej. "Valkyra"), `cta` (`items: [{text, at}]`).
 - `cover`: `{"title": ["línea", "con *dorado*"], "t": segundo}`.
 

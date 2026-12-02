@@ -1,0 +1,351 @@
+{
+ "account": "oficial",
+ "target": "tiktok-valkyra.oficial",
+ "style": "mudo",
+ "topic": "El piti de los nervios antes de la reunión de la mañana: crees que te calma, pero vuelves con los mismos nervios y oliendo a tabaco; truco de hoy: cinco minutos antes apunta en un papel las tres frases que quieres decir y bébete un vaso de agua; si te tiemblan las manos, dales algo dorado que sujetar: Valkyra",
+ "pillar": "truco",
+ "hook": "error",
+ "cta": "guardar",
+ "scenes": [
+  {
+   "say": "¿Un piti para los nervios antes de la reunión? Error.",
+   "caption": "¿Un *piti* para los nervios antes de la reunión? *Error.*",
+   "instant": true,
+   "bg": {
+    "spotX": 600
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "cy": 1180
+   },
+   "els": [
+    {
+     "t": "door",
+     "x": 800,
+     "y": 1560,
+     "s": 1.0
+    },
+    {
+     "t": "mime",
+     "x": 380,
+     "y": 1600,
+     "s": 1.2,
+     "who": "el",
+     "face": "o",
+     "faceAt": [
+      "Error",
+      "serious"
+     ],
+     "pose": "rest",
+     "poseAt": [
+      "Error",
+      "point"
+     ]
+    },
+    {
+     "t": "cig",
+     "x": 580,
+     "y": 1600,
+     "s": 0.7,
+     "face": "sly",
+     "faceAt": [
+      "Error",
+      "scared"
+     ],
+     "at": "piti"
+    }
+   ]
+  },
+  {
+   "say": "Vuelves con los mismos nervios… y oliendo a tabaco.",
+   "caption": "Vuelves con los *mismos nervios…* y oliendo a tabaco.",
+   "bg": {
+    "spotX": 540,
+    "dark": 0.2
+   },
+   "els": [
+    {
+     "t": "card",
+     "text": "Mismos nervios",
+     "x": 540,
+     "y": 600,
+     "w": 600,
+     "h": 140,
+     "size": 66,
+     "at": "mismos"
+    },
+    {
+     "t": "card",
+     "text": "+ olor a tabaco",
+     "x": 540,
+     "y": 770,
+     "w": 600,
+     "h": 140,
+     "size": 66,
+     "color": "gold",
+     "at": "oliendo"
+    },
+    {
+     "t": "door",
+     "x": 270,
+     "y": 1560,
+     "s": 0.85
+    },
+    {
+     "t": "mime",
+     "x": 720,
+     "y": 1620,
+     "s": 1.1,
+     "who": "el",
+     "face": "sad",
+     "pose": "rest"
+    }
+   ]
+  },
+  {
+   "say": "Truco: cinco minutos antes, apunta tres frases.",
+   "caption": "Truco: cinco minutos antes, apunta *tres frases.*",
+   "bg": {
+    "spotX": 540
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "els": [
+    {
+     "t": "card",
+     "text": "1. Tus tres frases",
+     "x": 540,
+     "y": 620,
+     "w": 700,
+     "font": "serif",
+     "color": "gold",
+     "at": "apunta"
+    },
+    {
+     "t": "clock",
+     "x": 260,
+     "y": 1560,
+     "s": 0.7,
+     "ringAt": "cinco",
+     "ringFor": 1.2
+    },
+    {
+     "t": "mime",
+     "x": 700,
+     "y": 1620,
+     "s": 1.15,
+     "who": "el",
+     "face": "serious",
+     "faceAt": [
+      "frases",
+      "smile"
+     ],
+     "pose": "rest",
+     "poseAt": [
+      "frases",
+      "wave"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Lo que quieres decir, en un papel. Y un vaso de agua.",
+   "caption": "Lo que quieres decir, en un *papel.* Y un vaso de *agua.*",
+   "bg": {
+    "spotX": 540
+   },
+   "els": [
+    {
+     "t": "card",
+     "text": "2. Un vaso de agua",
+     "x": 540,
+     "y": 620,
+     "w": 700,
+     "font": "serif",
+     "at": "vaso"
+    },
+    {
+     "t": "card",
+     "text": "¿El piti?",
+     "x": 540,
+     "y": 800,
+     "w": 460,
+     "strike": "agua",
+     "at": "papel"
+    },
+    {
+     "t": "glass",
+     "x": 380,
+     "y": 1560,
+     "s": 1.0,
+     "at": "vaso"
+    },
+    {
+     "t": "cig",
+     "x": 760,
+     "y": 1560,
+     "s": 0.9,
+     "face": "angry",
+     "faceAt": [
+      "agua",
+      "sad"
+     ],
+     "exit": "agua"
+    }
+   ]
+  },
+  {
+   "say": "¿Te tiemblan las manos? Dales algo dorado que sujetar.",
+   "caption": "¿Te tiemblan las manos? Dales algo *dorado* que sujetar.",
+   "bg": {
+    "spotX": 540,
+    "warm": 1
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.08,
+    "cy": 1250
+   },
+   "els": [
+    {
+     "t": "mime",
+     "x": 200,
+     "y": 1640,
+     "s": 1.0,
+     "who": "el",
+     "face": "o",
+     "faceAt": [
+      "dorado",
+      "smile"
+     ],
+     "pose": "up",
+     "poseAt": [
+      "dorado",
+      "point"
+     ]
+    },
+    {
+     "t": "box",
+     "x": 620,
+     "y": 1600,
+     "s": 0.85,
+     "openAt": "dorado"
+    },
+    {
+     "t": "cig",
+     "x": 930,
+     "y": 1600,
+     "s": 0.7,
+     "face": "sly",
+     "faceAt": [
+      "dorado",
+      "scared"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Valkyra: entras con las manos ocupadas, no con un piti.",
+   "caption": "*Valkyra:* entras con las manos ocupadas, no con un piti.",
+   "bg": {
+    "spotX": 540,
+    "warm": 1
+   },
+   "cam": {
+    "z0": 1.3,
+    "z1": 1.4,
+    "cy": 1180
+   },
+   "els": [
+    {
+     "t": "door",
+     "x": 720,
+     "y": 1560,
+     "s": 0.8
+    },
+    {
+     "t": "mime",
+     "x": 400,
+     "y": 1640,
+     "s": 1.25,
+     "who": "el",
+     "face": "calm",
+     "faceAt": [
+      "ocupadas",
+      "smile"
+     ],
+     "pose": "hold",
+     "glow": 1
+    },
+    {
+     "t": "cig",
+     "x": 640,
+     "y": 1600,
+     "s": 0.75,
+     "face": "sad",
+     "exit": "piti"
+    }
+   ]
+  },
+  {
+   "say": "Síguenos y guárdalo para tu próxima reunión.",
+   "caption": "Síguenos y *guárdalo* para tu próxima reunión.",
+   "bg": {
+    "spotX": 540,
+    "warm": 1,
+    "dark": 0.35
+   },
+   "els": [
+    {
+     "t": "pendant",
+     "x": 540,
+     "y": 640,
+     "s": 1.0
+    },
+    {
+     "t": "big",
+     "text": "Valkyra",
+     "x": 540,
+     "y": 1110,
+     "size": 150
+    },
+    {
+     "t": "cta",
+     "x": 540,
+     "y": 1310,
+     "items": [
+      {
+       "text": "Síguenos",
+       "at": "Síguenos"
+      },
+      {
+       "text": "Guárdalo",
+       "at": "guárdalo"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "caption": "¿Un piti para los nervios antes de la reunión? Error 🚪🚬 Vuelves con los mismos nervios… y oliendo a tabaco. Truco de hoy: cinco minutos antes, apunta en un papel las tres frases que quieres decir y bébete un vaso de agua. Y si te tiemblan las manos, dales algo que sujetar: Valkyra, en el perfil. Guárdalo para tu próxima reunión. ¿Cuándo te apetece más un piti: antes de una reunión, de un examen o de una llamada importante? 👇",
+ "hashtags": [
+  "#dejardefumar",
+  "#sintabaco",
+  "#ganasdefumar",
+  "#nervios",
+  "#trucos",
+  "#valkyra"
+ ],
+ "cover": {
+  "title": [
+   "¿Un *piti*",
+   "antes de la",
+   "reunión?"
+  ],
+  "t": 1.0
+ },
+ "tiktok_title": "¿Un piti antes de la reunión? Error"
+}
