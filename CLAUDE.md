@@ -1,3 +1,5 @@
+> **⛔ HOY 03-12-2026 (decisión del usuario): NO SE PUBLICA NADA EN LAS CUENTAS ESPAÑOLAS.** Ni TikTok @calma.valkyra (7796197), ni Instagram @neurokalm (7796202, libreta), ni TikTok @valkyra.oficial (7738323). Las tareas de hoy de esas cuentas no crean vídeo ni programan nada en Metricool: terminan sin publicar. La cuenta italiana (TikTok de la marca 7796202, `engine/italia/SKILL.md`) sigue con normalidad. Desde el 04-12-2026 esta línea ya no aplica.
+
 # Fábrica diaria de vídeos Valkyra
 
 > **DESDE EL 29-11-2026 (decisión del usuario): TikTok @calma.valkyra cada día a las 17:30 (Madrid) con el estilo ILUSTRADO (`"style": "ilustrado"`, `engine/ilustrado/SKILL.md`; los pasos de abajo).**
