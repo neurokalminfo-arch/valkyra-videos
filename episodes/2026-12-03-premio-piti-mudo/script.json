@@ -1,0 +1,370 @@
+{
+ "account": "oficial",
+ "target": "tiktok-valkyra.oficial",
+ "style": "mudo",
+ "topic": "El piti de «me lo he ganado» a media mañana: acabas la tarea difícil y te premias con un cigarro; lo que te has ganado es una pausa, no el humo; truco de hoy: tacha la tarea en grande y date otro premio (cinco minutos fuera, andando); lo que te calmaba era soltar el aire largo, no el humo: Valkyra, con su orificio calibrado, te marca esa calada larga sin humo",
+ "pillar": "truco",
+ "hook": "contraintuitivo",
+ "cta": "compartir",
+ "scenes": [
+  {
+   "say": "Ese piti de «me lo he ganado» no es un premio.",
+   "caption": "Ese *piti* de «me lo he ganado» *no es un premio.*",
+   "instant": true,
+   "bg": {
+    "spotX": 480
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "cy": 1180
+   },
+   "els": [
+    {
+     "t": "desk",
+     "x": 270,
+     "y": 1560,
+     "s": 0.85,
+     "tickAt": "ganado"
+    },
+    {
+     "t": "mime",
+     "x": 790,
+     "y": 1600,
+     "s": 1.2,
+     "who": "el",
+     "moustache": true,
+     "face": "smile",
+     "faceAt": [
+      "premio",
+      "o"
+     ],
+     "pose": "up",
+     "poseAt": [
+      "premio",
+      "rest"
+     ]
+    },
+    {
+     "t": "cig",
+     "x": 560,
+     "y": 1600,
+     "s": 0.75,
+     "face": "happy",
+     "faceAt": [
+      "premio",
+      "scared"
+     ],
+     "at": "piti"
+    }
+   ]
+  },
+  {
+   "say": "Lo que te has ganado es una pausa, no el humo.",
+   "caption": "Lo que te has ganado es una *pausa,* no el humo.",
+   "bg": {
+    "spotX": 540,
+    "dark": 0.15
+   },
+   "els": [
+    {
+     "t": "card",
+     "text": "Te has ganado una pausa",
+     "x": 540,
+     "y": 620,
+     "w": 780,
+     "h": 140,
+     "size": 60,
+     "color": "gold",
+     "at": "pausa"
+    },
+    {
+     "t": "card",
+     "text": "el humo",
+     "x": 540,
+     "y": 790,
+     "w": 420,
+     "h": 130,
+     "size": 60,
+     "strike": "humo",
+     "at": "humo"
+    },
+    {
+     "t": "mime",
+     "x": 380,
+     "y": 1620,
+     "s": 1.1,
+     "who": "el",
+     "moustache": true,
+     "face": "o",
+     "faceAt": [
+      "pausa",
+      "calm"
+     ],
+     "pose": "rest"
+    },
+    {
+     "t": "cig",
+     "x": 740,
+     "y": 1600,
+     "s": 0.8,
+     "face": "sly",
+     "faceAt": [
+      "humo",
+      "angry"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Truco: tacha la tarea en grande, que se vea.",
+   "caption": "Truco: *tacha la tarea* en grande, que se vea.",
+   "bg": {
+    "spotX": 540
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "els": [
+    {
+     "t": "card",
+     "text": "Informe difícil",
+     "x": 540,
+     "y": 620,
+     "w": 640,
+     "font": "serif",
+     "strike": "grande",
+     "at": "tacha"
+    },
+    {
+     "t": "card",
+     "text": "1. Táchala en grande",
+     "x": 540,
+     "y": 800,
+     "w": 700,
+     "h": 140,
+     "size": 60,
+     "font": "serif",
+     "color": "gold",
+     "at": "vea"
+    },
+    {
+     "t": "desk",
+     "x": 720,
+     "y": 1560,
+     "s": 0.85,
+     "tickAt": "grande"
+    },
+    {
+     "t": "mime",
+     "x": 300,
+     "y": 1620,
+     "s": 1.15,
+     "who": "el",
+     "moustache": true,
+     "face": "serious",
+     "faceAt": [
+      "grande",
+      "smile"
+     ],
+     "pose": "point"
+    }
+   ]
+  },
+  {
+   "say": "Y date otro premio: cinco minutos fuera, andando.",
+   "caption": "Y date *otro premio:* cinco minutos fuera, *andando.*",
+   "bg": {
+    "spotX": 600,
+    "dark": 0.1
+   },
+   "els": [
+    {
+     "t": "card",
+     "text": "2. Cinco minutos andando",
+     "x": 540,
+     "y": 620,
+     "w": 760,
+     "h": 140,
+     "size": 58,
+     "font": "serif",
+     "at": "cinco"
+    },
+    {
+     "t": "clock",
+     "x": 250,
+     "y": 1560,
+     "s": 0.7,
+     "ringAt": "cinco",
+     "ringFor": 1.2
+    },
+    {
+     "t": "mime",
+     "x": 560,
+     "y": 1620,
+     "s": 1.1,
+     "who": "el",
+     "moustache": true,
+     "face": "smile",
+     "pose": "wave",
+     "moveTo": [
+      700,
+      1620
+     ],
+     "moveAt": "andando"
+    },
+    {
+     "t": "cig",
+     "x": 860,
+     "y": 1580,
+     "s": 0.7,
+     "face": "sad",
+     "exit": "fuera"
+    }
+   ]
+  },
+  {
+   "say": "Lo que te calmaba era soltar el aire largo, no el humo.",
+   "caption": "Lo que te calmaba era soltar el *aire largo,* no el humo.",
+   "bg": {
+    "spotX": 540,
+    "warm": 1
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.08,
+    "cy": 1250
+   },
+   "els": [
+    {
+     "t": "mime",
+     "x": 230,
+     "y": 1640,
+     "s": 1.0,
+     "who": "el",
+     "moustache": true,
+     "face": "o",
+     "faceAt": [
+      "largo",
+      "smile"
+     ],
+     "pose": "rest",
+     "poseAt": [
+      "largo",
+      "point"
+     ]
+    },
+    {
+     "t": "box",
+     "x": 640,
+     "y": 1600,
+     "s": 0.85,
+     "openAt": "largo"
+    },
+    {
+     "t": "cig",
+     "x": 920,
+     "y": 1600,
+     "s": 0.65,
+     "face": "grumpy",
+     "faceAt": [
+      "humo",
+      "scared"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Valkyra: su orificio te marca esa calada, sin humo.",
+   "caption": "*Valkyra:* su orificio te marca esa *calada,* sin humo.",
+   "bg": {
+    "spotX": 540,
+    "warm": 1
+   },
+   "cam": {
+    "z0": 1.3,
+    "z1": 1.4,
+    "cy": 1180
+   },
+   "els": [
+    {
+     "t": "mime",
+     "x": 540,
+     "y": 1640,
+     "s": 1.25,
+     "who": "el",
+     "moustache": true,
+     "face": "calm",
+     "pose": "lips",
+     "glow": 1
+    },
+    {
+     "t": "cig",
+     "x": 800,
+     "y": 1600,
+     "s": 0.7,
+     "face": "sad",
+     "exit": "humo"
+    }
+   ]
+  },
+  {
+   "say": "Síguenos y mándaselo a quien se premia con un piti.",
+   "caption": "Síguenos y *mándaselo* a quien se premia con un piti.",
+   "bg": {
+    "spotX": 540,
+    "warm": 1,
+    "dark": 0.35
+   },
+   "els": [
+    {
+     "t": "pendant",
+     "x": 540,
+     "y": 640,
+     "s": 1.0
+    },
+    {
+     "t": "big",
+     "text": "Valkyra",
+     "x": 540,
+     "y": 1110,
+     "size": 150
+    },
+    {
+     "t": "cta",
+     "x": 540,
+     "y": 1310,
+     "items": [
+      {
+       "text": "Síguenos",
+       "at": "Síguenos"
+      },
+      {
+       "text": "Mándaselo",
+       "at": "mándaselo"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "caption": "¿Acabas la tarea difícil de la mañana y piensas «me he ganado un piti»? 🚬✅ Lo que te has ganado es una pausa, no el humo. Truco de hoy: tacha la tarea en grande, que se vea, y date otro premio: cinco minutos fuera, andando. Lo que te calmaba de verdad era soltar el aire largo de la calada. Valkyra tiene un orificio calibrado que te marca ese ritmo largo, sin humo, para encontrar la calma con tu propia respiración (en el perfil). Mándaselo a quien se premia con un piti. ¿Cuál es tu «me lo he ganado» de la mañana? 👇",
+ "hashtags": [
+  "#dejardefumar",
+  "#sintabaco",
+  "#ganasdefumar",
+  "#trabajo",
+  "#trucos",
+  "#valkyra"
+ ],
+ "cover": {
+  "title": [
+   "¿Te has",
+   "*ganado*",
+   "un piti?"
+  ],
+  "t": 1.2
+ },
+ "tiktok_title": "El piti de «me lo he ganado» no es un premio"
+}

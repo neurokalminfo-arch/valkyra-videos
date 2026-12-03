@@ -120,6 +120,13 @@ function busstop(ctx, e, t) { ctx.save(); ctx.translate(e.x, e.y); ctx.scale(e.s
 function door(ctx, e, t) { ctx.save(); ctx.translate(e.x, e.y); ctx.scale(e.s || 1, e.s || 1); ctx.fillStyle = '#1a1a1a'; ctx.fillRect(-190, -760, 380, 760); ctx.fillStyle = '#3c3c3c'; ctx.fillRect(-160, -730, 320, 730);
   ctx.strokeStyle = 'rgba(20,20,20,.85)'; ctx.lineWidth = 6; ctx.strokeRect(-125, -690, 250, 260); ctx.strokeRect(-125, -390, 250, 330); ctx.fillStyle = C.paper; ctx.fillRect(-120, -560, 240, 80); ctx.strokeStyle = '#151515'; ctx.lineWidth = 4; ctx.strokeRect(-112, -552, 224, 64);
   ctx.font = '44px Serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillStyle = '#151515'; ctx.fillText(e.label || 'REUNIÓN', 0, -518); ctx.fillStyle = '#bdbdbd'; ctx.beginPath(); ctx.arc(118, -360, 16, 0, 6.28); ctx.fill(); ctx.fillRect(108, -366, 40, 12); ctx.restore(); }
+function desk(ctx, e, t, i) { ctx.save(); ctx.translate(e.x, e.y); ctx.scale(e.s || 1, e.s || 1);
+  ctx.fillStyle = '#1c1c1c'; ctx.fillRect(-250, -330, 24, 330); ctx.fillRect(226, -330, 24, 330); ctx.fillRect(-250, -120, 500, 14);
+  ctx.fillStyle = '#4a4a4a'; ctx.fillRect(-280, -350, 560, 30); ctx.fillStyle = '#2e2e2e'; ctx.fillRect(-280, -322, 560, 8);
+  ctx.fillStyle = '#262626'; ctx.fillRect(-150, -362, 300, 14); ctx.save(); ctx.translate(0, -362); ctx.fillStyle = '#202020'; ctx.fillRect(-140, -200, 280, 200); ctx.fillStyle = '#6a6a6a'; ctx.fillRect(-124, -186, 248, 172);
+  ctx.fillStyle = '#d8d6d0'; for (let k = 0; k < 3; k++) ctx.fillRect(-96, -160 + k * 50, 150 - k * 24, 14);
+  const q = e.tickAt !== undefined ? clamp((t - wordT(i, e.tickAt)) / .35) : 0; if (q > 0) { ctx.strokeStyle = '#f2f0ea'; ctx.lineWidth = 12; ctx.lineCap = 'round'; ctx.lineJoin = 'round'; ctx.beginPath(); ctx.moveTo(60, -104); const a = Math.min(1, q * 2), b = clamp(q * 2 - 1); ctx.lineTo(60 + 22 * a, -104 + 24 * a); if (b > 0) ctx.lineTo(82 + 40 * b, -80 - 64 * b); ctx.stroke(); }
+  ctx.restore(); ctx.restore(); }
 // ---------- carteles ----------
 function frameBox(ctx, x, y, w, h, a = 1) { ctx.save(); ctx.globalAlpha *= a; ctx.fillStyle = 'rgba(8,8,8,.94)'; ctx.fillRect(x, y, w, h); ctx.strokeStyle = 'rgba(230,226,216,.85)'; ctx.lineWidth = 3; ctx.strokeRect(x + 10, y + 10, w - 20, h - 20); ctx.lineWidth = 1.5; ctx.strokeRect(x + 18, y + 18, w - 36, h - 36);
   ctx.beginPath(); for (const [cx, cy, dx, dy] of [[x + 18, y + 18, 1, 1], [x + w - 18, y + 18, -1, 1], [x + 18, y + h - 18, 1, -1], [x + w - 18, y + h - 18, -1, -1]]) { ctx.moveTo(cx, cy + dy * 40); ctx.lineTo(cx + dx * 40, cy); } ctx.stroke(); ctx.restore(); }
@@ -150,7 +157,7 @@ function drawEls(ctx, i, t) { const sc = SC[i]; const cdy = cardShift(sc); (sc.e
   if (e.moveTo && e.moveAt !== undefined) { const m = eIO(clamp((t - wordT(i, e.moveAt)) / .7)); pe.x = lerp(e.x, e.moveTo[0], m); pe.y = lerp(e.y, e.moveTo[1], m); }
   ctx.save(); ctx.globalAlpha = e.at !== undefined && ['card', 'big', 'cta', 'pendant'].indexOf(e.t) < 0 ? eOut(q) : 1;
   if (e.t === 'mime') { const g = e.glowAt !== undefined ? clamp((t - wordT(i, e.glowAt)) / .6) : (e.glow ?? 0); mime(ctx, pe, t, g); }
-  else if (e.t === 'cig') cig(ctx, pe, t); else if (e.t === 'box') box(ctx, pe, t, i); else if (e.t === 'cup') cup(ctx, pe, t); else if (e.t === 'clock') clock(ctx, pe, t, i); else if (e.t === 'glass') glass(ctx, pe, t); else if (e.t === 'busstop') busstop(ctx, pe, t); else if (e.t === 'door') door(ctx, pe, t);
+  else if (e.t === 'cig') cig(ctx, pe, t); else if (e.t === 'box') box(ctx, pe, t, i); else if (e.t === 'cup') cup(ctx, pe, t); else if (e.t === 'clock') clock(ctx, pe, t, i); else if (e.t === 'glass') glass(ctx, pe, t); else if (e.t === 'busstop') busstop(ctx, pe, t); else if (e.t === 'door') door(ctx, pe, t); else if (e.t === 'desk') desk(ctx, pe, t, i);
   else if (e.t === 'pendant') pendantBig(ctx, e, t, i); else if (e.t === 'card') card(ctx, e, t, i); else if (e.t === 'big') bigText(ctx, e, t, i); else if (e.t === 'cta') ctaEl(ctx, e, t, i);
   ctx.restore(); }); }
 function drawScene(ctx, i, t) { const sc = SC[i], bg = sc.bg || {}; const st = T.scenes[i].start, en = T.scenes[i].end, c = sc.cam || {}; const p = eIO(clamp((t - st) / Math.max(.1, en - st)));
