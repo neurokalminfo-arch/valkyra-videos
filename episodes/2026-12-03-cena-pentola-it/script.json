@@ -1,0 +1,313 @@
+{
+ "type": "carrusel",
+ "style": "ilustrado",
+ "lang": "it",
+ "source": "2026-12-01-hacer-cena-ilustrado",
+ "topic": "[IT] Carosello: la sigaretta mentre cuoce la cena. Storia in prima persona: non era voglia di fumare ma l'attesa con le mani ferme; a calmare era il fiato lungo del tiro; trucco: girare, assaggiare, annusare la cena; se stringe, ciondolo alle labbra (foro calibrato) e il fiato torna lungo senza fumo; 48 ore gusto e olfatto (NHS); Valkyra nel link in bio",
+ "hook": "frase-identificacion",
+ "slides": [
+  {
+   "bg": {
+    "type": "kitchen",
+    "night": true,
+    "winX": 930,
+    "lampX": 130
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.0,
+    "cx": 540,
+    "cy": 1080
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 480,
+     "y": 1700,
+     "s": 1.0,
+     "top": "#C65A57",
+     "hairC": "#2E2320",
+     "face": "calm"
+    },
+    {
+     "t": "stove",
+     "x": 540,
+     "y": 1470,
+     "w": 980,
+     "px": 300,
+     "bx": -330
+    },
+    {
+     "t": "text",
+     "text": "La sigaretta\nmentre cuoce la cena",
+     "x": 500,
+     "y": 450,
+     "size": 92,
+     "color": "#3B2A26",
+     "font": "serif"
+    }
+   ],
+   "caption": "La pentola sul fuoco, la cena che bolle… e la voglia di *sigaretta.*"
+  },
+  {
+   "bg": {
+    "type": "kitchen",
+    "night": true,
+    "winX": 930,
+    "lampX": 130
+   },
+   "cam": {
+    "z0": 1.3,
+    "z1": 1.3,
+    "cx": 520,
+    "cy": 1180
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 480,
+     "y": 1700,
+     "s": 1.0,
+     "top": "#C65A57",
+     "hairC": "#2E2320",
+     "face": "worry",
+     "look": 1
+    },
+    {
+     "t": "stove",
+     "x": 540,
+     "y": 1470,
+     "w": 980,
+     "px": 300,
+     "bx": -330
+    },
+    {
+     "t": "thought",
+     "x": 780,
+     "y": 860,
+     "s": 0.85
+    }
+   ],
+   "caption": "Per anni ho pensato fosse voglia di fumare. Era solo *l'attesa.*"
+  },
+  {
+   "bg": {
+    "type": "kitchen",
+    "night": true,
+    "winX": 930,
+    "lampX": 130
+   },
+   "cam": {
+    "z0": 1.55,
+    "z1": 1.55,
+    "cx": 480,
+    "cy": 1250
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 480,
+     "y": 1700,
+     "s": 1.0,
+     "top": "#C65A57",
+     "hairC": "#2E2320",
+     "face": "flat"
+    },
+    {
+     "t": "stove",
+     "x": 540,
+     "y": 1470,
+     "w": 980,
+     "px": 300,
+     "bx": -330
+    }
+   ],
+   "caption": "Mani ferme, testa piena. A calmarmi era il *fiato lungo* del tiro."
+  },
+  {
+   "bg": {
+    "type": "kitchen",
+    "night": true,
+    "winX": 930,
+    "lampX": 130
+   },
+   "cam": {
+    "z0": 1.2,
+    "z1": 1.2,
+    "cx": 420,
+    "cy": 1250
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 480,
+     "y": 1700,
+     "s": 1.0,
+     "top": "#C65A57",
+     "hairC": "#2E2320",
+     "face": "smile",
+     "collar": true
+    },
+    {
+     "t": "stove",
+     "x": 540,
+     "y": 1470,
+     "w": 980,
+     "px": 300,
+     "bx": -330
+    },
+    {
+     "t": "text",
+     "text": "giro · assaggio · annuso",
+     "x": 520,
+     "y": 680,
+     "size": 68,
+     "color": "#3B2A26",
+     "font": "serif"
+    }
+   ],
+   "caption": "Ora, mentre bolle, giro, assaggio e *annuso* la cena."
+  },
+  {
+   "bg": {
+    "type": "kitchen",
+    "night": true,
+    "winX": 930,
+    "lampX": 130
+   },
+   "cam": {
+    "z0": 1.8,
+    "z1": 1.8,
+    "cx": 480,
+    "cy": 1190
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 480,
+     "y": 1700,
+     "s": 1.0,
+     "top": "#C65A57",
+     "hairC": "#2E2320",
+     "face": "calm",
+     "pose": "lips",
+     "collar": true,
+     "glow": 1
+    },
+    {
+     "t": "stove",
+     "x": 540,
+     "y": 1470,
+     "w": 980,
+     "px": 300,
+     "bx": -330
+    },
+    {
+     "t": "breath",
+     "x": 545,
+     "y": 1220
+    }
+   ],
+   "caption": "Se stringe: *ciondolo* alle labbra, e il fiato torna lungo. Senza fumo."
+  },
+  {
+   "bg": {
+    "type": "kitchen",
+    "night": true,
+    "winX": 930,
+    "lampX": 130
+   },
+   "cam": {
+    "z0": 1.02,
+    "z1": 1.02,
+    "cx": 540,
+    "cy": 1100
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 480,
+     "y": 1700,
+     "s": 1.0,
+     "top": "#C65A57",
+     "hairC": "#2E2320",
+     "face": "smile",
+     "collar": true,
+     "glow": 0.6
+    },
+    {
+     "t": "stove",
+     "x": 540,
+     "y": 1470,
+     "w": 980,
+     "px": 300,
+     "bx": -330
+    },
+    {
+     "t": "heart",
+     "x": 800,
+     "y": 820,
+     "s": 1.1
+    },
+    {
+     "t": "text",
+     "text": "secondo l'NHS",
+     "x": 500,
+     "y": 470,
+     "size": 70,
+     "color": "#3B2A26",
+     "font": "serif"
+    }
+   ],
+   "caption": "Dopo 48 ore senza fumo, gusto e olfatto *migliorano.*"
+  },
+  {
+   "bg": {
+    "type": "end"
+   },
+   "cam": {
+    "z0": 1,
+    "z1": 1
+   },
+   "els": [
+    {
+     "t": "pendant",
+     "x": 540,
+     "y": 470,
+     "s": 1.0
+    },
+    {
+     "t": "text",
+     "text": "Valkyra",
+     "x": 540,
+     "y": 900,
+     "size": 130,
+     "color": "gold"
+    },
+    {
+     "t": "pill",
+     "text": "LINK IN BIO",
+     "x": 540,
+     "y": 1050
+    }
+   ],
+   "caption": "Se ti va di provarla in quei momenti, *Valkyra* è nel link in bio."
+  }
+ ],
+ "caption": "La pentola sul fuoco, la cena che bolle… e proprio lì mi veniva voglia di una sigaretta 🍲 Per anni ho pensato che fosse voglia di fumare. In realtà era l'attesa: mani ferme, testa piena, e quel tiro lungo che mi faceva tirare il fiato. Ora, mentre bolle, giro, assaggio, annuso. E se la voglia stringe, porto il ciondolo alle labbra: il suo foro calibrato ridà al respiro quel ritmo lungo di un tiro, senza fumo. Così ritrovo la calma con il mio respiro 💛 E secondo l'NHS, dopo 48 ore senza fumo gusto e olfatto migliorano: la cena torna a sapere di più. Se ti va di provarla in quei momenti, Valkyra è nel link in bio. E tu, qual è il piatto che non vedi l'ora di gustare di nuovo?",
+ "hashtags": [
+  "#smetteredifumare",
+  "#senzafumo",
+  "#vogliadifumare",
+  "#cena",
+  "#calma",
+  "#valkyra"
+ ],
+ "tiktok_title": "La sigaretta mentre cuoce la cena"
+}
