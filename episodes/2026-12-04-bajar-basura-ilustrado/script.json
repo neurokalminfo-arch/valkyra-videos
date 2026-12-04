@@ -1,0 +1,350 @@
+{
+ "account": "calma",
+ "target": "tiktok-calma.valkyra",
+ "slot": "pm",
+ "format": "A",
+ "style": "ilustrado",
+ "topic": "El cigarro de bajar la basura por la noche: bajas con el tabaco en el bolsillo y vuelves con un cigarro fumado; no bajabas por la basura, eran cinco minutos solo tuyos; truco de hoy: baja solo con las llaves (sin tabaco ni mechero) y da la vuelta a la manzana, la pausa sigue siendo tuya; lo que calmaba era la calada larga, no el humo: Valkyra, con su orificio calibrado, te marca ese ritmo sin humo; subes más tranquila y sin olor a tabaco",
+ "pillar": "truco",
+ "hook": "error",
+ "cta": "guardar",
+ "scenes": [
+  {
+   "say": "El error: bajar la basura con el tabaco en el bolsillo.",
+   "caption": "El error: bajar la basura con el *tabaco* en el bolsillo.",
+   "bg": {
+    "type": "street"
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "cx": 540,
+    "cy": 1230
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 380,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#D9824E",
+     "hairC": "#4A2C20",
+     "face": "calm",
+     "faceAt": [
+      "tabaco",
+      "flat"
+     ]
+    },
+    {
+     "t": "thought",
+     "x": 720,
+     "y": 880,
+     "s": 0.85,
+     "at": "tabaco"
+    },
+    {
+     "t": "bag",
+     "x": 515,
+     "y": 1700,
+     "s": 1.1
+    }
+   ]
+  },
+  {
+   "say": "No bajabas por la basura: eran cinco minutos solo tuyos.",
+   "caption": "No bajabas por la basura: eran *cinco minutos* solo tuyos.",
+   "bg": {
+    "type": "street"
+   },
+   "cam": {
+    "z0": 1.3,
+    "z1": 1.4,
+    "cx": 560,
+    "cy": 1180
+   },
+   "els": [
+    {
+     "t": "cat",
+     "x": 775,
+     "y": 1232,
+     "s": 0.8
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 380,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#D9824E",
+     "hairC": "#4A2C20",
+     "face": "flat",
+     "faceAt": [
+      "cinco",
+      "calm"
+     ],
+     "look": 1
+    },
+    {
+     "t": "text",
+     "text": "5 minutos tuyos",
+     "x": 540,
+     "y": 420,
+     "size": 80,
+     "a": 0.95,
+     "at": "cinco"
+    }
+   ]
+  },
+  {
+   "say": "Truco de hoy: baja con las llaves. Sin tabaco.",
+   "caption": "Truco de hoy: baja con las *llaves.* Sin tabaco.",
+   "bg": {
+    "type": "street"
+   },
+   "cam": {
+    "z0": 1.15,
+    "z1": 1.22,
+    "cx": 420,
+    "cy": 1150
+   },
+   "els": [
+    {
+     "t": "cat",
+     "x": 775,
+     "y": 1232,
+     "s": 0.8
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 380,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#D9824E",
+     "hairC": "#4A2C20",
+     "face": "calm"
+    },
+    {
+     "t": "keys",
+     "x": 225,
+     "y": 1120,
+     "s": 1.1,
+     "at": "llaves"
+    },
+    {
+     "t": "text",
+     "text": "llaves sí · tabaco no",
+     "x": 540,
+     "y": 420,
+     "size": 76,
+     "a": 1,
+     "at": "llaves"
+    }
+   ]
+  },
+  {
+   "say": "Da la vuelta a la manzana. La pausa sigue siendo tuya.",
+   "caption": "Da la vuelta a la manzana. La *pausa* sigue siendo tuya.",
+   "bg": {
+    "type": "street"
+   },
+   "cam": {
+    "z0": 1.05,
+    "z1": 1.1,
+    "cx0": 460,
+    "cx1": 620,
+    "cy": 1100
+   },
+   "els": [
+    {
+     "t": "cat",
+     "x": 775,
+     "y": 1232,
+     "s": 0.8
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 380,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#D9824E",
+     "hairC": "#4A2C20",
+     "face": "smile",
+     "collar": true,
+     "look": 1
+    }
+   ]
+  },
+  {
+   "say": "Lo que te calmaba era la calada larga, no el humo.",
+   "caption": "Lo que te calmaba era la *calada larga,* no el humo.",
+   "bg": {
+    "type": "street"
+   },
+   "cam": {
+    "z0": 1.55,
+    "z1": 1.65,
+    "cx": 420,
+    "cy": 1220
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 380,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#D9824E",
+     "hairC": "#4A2C20",
+     "face": "flat",
+     "faceAt": [
+      "calada",
+      "calm"
+     ],
+     "collar": true
+    }
+   ]
+  },
+  {
+   "say": "Colgante a los labios: su orificio te marca ese ritmo.",
+   "caption": "*Colgante* a los labios: su orificio te marca ese ritmo.",
+   "bg": {
+    "type": "street"
+   },
+   "cam": {
+    "z0": 1.75,
+    "z1": 1.88,
+    "cx": 420,
+    "cy": 1200
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 380,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#D9824E",
+     "hairC": "#4A2C20",
+     "face": "calm",
+     "pose": "hold",
+     "poseAt": [
+      "labios",
+      "lips"
+     ],
+     "collar": true,
+     "glowAt": "Colgante"
+    },
+    {
+     "t": "breath",
+     "x": 445,
+     "y": 1235,
+     "at": "orificio"
+    }
+   ]
+  },
+  {
+   "say": "Subes a casa más tranquila, y sin olor a tabaco.",
+   "caption": "Subes a casa más *tranquila,* y sin olor a tabaco.",
+   "bg": {
+    "type": "street"
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "cx": 540,
+    "cy": 1080
+   },
+   "els": [
+    {
+     "t": "cat",
+     "x": 775,
+     "y": 1232,
+     "s": 0.8
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 380,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#D9824E",
+     "hairC": "#4A2C20",
+     "face": "smile",
+     "collar": true,
+     "glow": 0.6
+    },
+    {
+     "t": "heart",
+     "x": 600,
+     "y": 980,
+     "s": 1.1,
+     "at": "tranquila"
+    }
+   ]
+  },
+  {
+   "say": "Valkyra. Síguenos y guárdalo para esta noche.",
+   "caption": "Valkyra. Síguenos y *guárdalo* para esta noche.",
+   "bg": {
+    "type": "end"
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.03,
+    "cx": 540,
+    "cy": 1000
+   },
+   "els": [
+    {
+     "t": "pendant",
+     "x": 540,
+     "y": 470,
+     "s": 1.0
+    },
+    {
+     "t": "text",
+     "text": "Valkyra",
+     "x": 540,
+     "y": 900,
+     "size": 130,
+     "color": "gold"
+    },
+    {
+     "t": "pill",
+     "text": "SÍGUENOS",
+     "x": 540,
+     "y": 1040,
+     "fill": "line",
+     "at": "Síguenos"
+    },
+    {
+     "t": "pill",
+     "text": "GUÁRDALO",
+     "x": 540,
+     "y": 1150,
+     "at": "guárdalo"
+    }
+   ]
+  }
+ ],
+ "caption": "Bajas la basura un momento… y vuelves con un cigarro fumado 🗑️🚬 No bajabas por la basura: eran cinco minutos solo para ti. Truco de hoy: baja solo con las llaves, sin tabaco ni mechero, y da la vuelta a la manzana. La pausa sigue siendo tuya. Lo que te calmaba era la calada larga, no el humo: el colgante de Valkyra tiene un orificio calibrado que, al llevarlo a los labios, te marca ese ritmo largo sin humo. Subes a casa más tranquila, y sin olor a tabaco 💛 Guárdalo para esta noche. ¿Qué excusa de casa usabas tú para fumar?",
+ "hashtags": [
+  "#dejardefumar",
+  "#sintabaco",
+  "#ganasdefumar",
+  "#rutinas",
+  "#calma",
+  "#valkyra"
+ ],
+ "cover": {
+  "title": [
+   "El cigarro de",
+   "bajar la *basura*"
+  ],
+  "t": 3.6
+ },
+ "tiktok_title": "El cigarro de bajar la basura"
+}
