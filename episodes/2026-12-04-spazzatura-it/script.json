@@ -1,0 +1,390 @@
+{
+ "account": "calma",
+ "type": "reel",
+ "lang": "it",
+ "style": "ilustrado",
+ "target": "tiktok-valkyra-italia (blog 7796202)",
+ "source": "2026-12-04-bajar-basura-ilustrado",
+ "voice_id": "litDcG1avVppv4R90BLu",
+ "voice_settings": {
+  "stability": 0.4,
+  "similarity_boost": 0.8,
+  "style": 0.25,
+  "use_speaker_boost": true,
+  "speed": 0.97
+ },
+ "topic": "[IT] Storia in prima persona: la sigaretta di quando scendi a buttare la spazzatura la sera; non scendevo per la spazzatura, erano cinque minuti miei; trucco: scendere solo con le chiavi e fare il giro dell'isolato, la pausa resta tua; a calmare era il fiato lungo del tiro, non il fumo; ciondolo alle labbra, foro calibrato che ridà il respiro lungo senza fumo; risalire più tranquilla e senza odore di fumo",
+ "pillar": "truco",
+ "hook": "frase-identificacion",
+ "cta": "seguir+link",
+ "scenes": [
+  {
+   "say": "Per anni ho buttato la spazzatura con le sigarette in tasca.",
+   "caption": "Per anni ho buttato la spazzatura con le *sigarette* in tasca.",
+   "bg": {
+    "type": "street"
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "cx": 540,
+    "cy": 1230
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 380,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#D9824E",
+     "hairC": "#4A2C20",
+     "face": "calm",
+     "faceAt": [
+      "sigarette",
+      "flat"
+     ]
+    },
+    {
+     "t": "thought",
+     "x": 720,
+     "y": 880,
+     "s": 0.85,
+     "at": "sigarette"
+    },
+    {
+     "t": "bag",
+     "x": 515,
+     "y": 1700,
+     "s": 1.1
+    }
+   ]
+  },
+  {
+   "say": "Non scendevo per la spazzatura. Erano cinque minuti miei.",
+   "caption": "Non scendevo per la spazzatura. Erano *cinque minuti* miei.",
+   "bg": {
+    "type": "street"
+   },
+   "cam": {
+    "z0": 1.3,
+    "z1": 1.4,
+    "cx": 560,
+    "cy": 1180
+   },
+   "els": [
+    {
+     "t": "cat",
+     "x": 775,
+     "y": 1232,
+     "s": 0.8
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 380,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#D9824E",
+     "hairC": "#4A2C20",
+     "face": "flat",
+     "faceAt": [
+      "cinque",
+      "calm"
+     ],
+     "look": 1
+    },
+    {
+     "t": "text",
+     "text": "5 minuti miei",
+     "x": 540,
+     "y": 420,
+     "size": 80,
+     "a": 0.95,
+     "at": "cinque"
+    }
+   ]
+  },
+  {
+   "say": "Ora scendo solo con le chiavi. Niente sigarette.",
+   "caption": "Ora scendo solo con le *chiavi.* Niente sigarette.",
+   "bg": {
+    "type": "street"
+   },
+   "cam": {
+    "z0": 1.15,
+    "z1": 1.22,
+    "cx": 420,
+    "cy": 1150
+   },
+   "els": [
+    {
+     "t": "cat",
+     "x": 775,
+     "y": 1232,
+     "s": 0.8
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 380,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#D9824E",
+     "hairC": "#4A2C20",
+     "face": "calm"
+    },
+    {
+     "t": "keys",
+     "x": 225,
+     "y": 1120,
+     "s": 1.1,
+     "at": "chiavi"
+    },
+    {
+     "t": "text",
+     "text": "chiavi sì · sigarette no",
+     "x": 540,
+     "y": 420,
+     "size": 76,
+     "a": 1,
+     "at": "chiavi"
+    }
+   ]
+  },
+  {
+   "say": "Faccio il giro dell'isolato. La pausa resta mia.",
+   "caption": "Faccio il giro dell'isolato. La *pausa* resta mia.",
+   "bg": {
+    "type": "street"
+   },
+   "cam": {
+    "z0": 1.05,
+    "z1": 1.1,
+    "cx0": 460,
+    "cx1": 620,
+    "cy": 1100
+   },
+   "els": [
+    {
+     "t": "cat",
+     "x": 775,
+     "y": 1232,
+     "s": 0.8
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 380,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#D9824E",
+     "hairC": "#4A2C20",
+     "face": "smile",
+     "collar": true,
+     "look": 1
+    }
+   ]
+  },
+  {
+   "say": "A calmarmi era il fiato lungo del tiro, non il fumo.",
+   "caption": "A calmarmi era il *fiato lungo* del tiro, non il fumo.",
+   "bg": {
+    "type": "street"
+   },
+   "cam": {
+    "z0": 1.55,
+    "z1": 1.65,
+    "cx": 420,
+    "cy": 1220
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 380,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#D9824E",
+     "hairC": "#4A2C20",
+     "face": "flat",
+     "faceAt": [
+      "fiato",
+      "calm"
+     ],
+     "collar": true
+    }
+   ]
+  },
+  {
+   "say": "Se stringe, porto il ciondolo alle labbra…",
+   "caption": "Se stringe, porto il *ciondolo* alle labbra…",
+   "bg": {
+    "type": "street"
+   },
+   "cam": {
+    "z0": 1.75,
+    "z1": 1.88,
+    "cx": 420,
+    "cy": 1200
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 380,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#D9824E",
+     "hairC": "#4A2C20",
+     "face": "calm",
+     "pose": "hold",
+     "poseAt": [
+      "labbra",
+      "lips"
+     ],
+     "collar": true,
+     "glowAt": "ciondolo"
+    }
+   ]
+  },
+  {
+   "say": "…e il foro calibrato mi ridà il respiro lungo. Senza fumo.",
+   "caption": "…e il *foro calibrato* mi ridà il respiro lungo. Senza fumo.",
+   "bg": {
+    "type": "street"
+   },
+   "cam": {
+    "z0": 1.88,
+    "z1": 1.4,
+    "cx0": 420,
+    "cx1": 460,
+    "cy0": 1200,
+    "cy1": 1220
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 380,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#D9824E",
+     "hairC": "#4A2C20",
+     "face": "calm",
+     "pose": "lips",
+     "collar": true,
+     "glow": 1
+    },
+    {
+     "t": "breath",
+     "x": 445,
+     "y": 1235,
+     "at": "foro"
+    }
+   ]
+  },
+  {
+   "say": "Risalgo più tranquilla, e senza odore di fumo.",
+   "caption": "Risalgo più *tranquilla,* e senza odore di fumo.",
+   "bg": {
+    "type": "street"
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "cx": 540,
+    "cy": 1080
+   },
+   "els": [
+    {
+     "t": "cat",
+     "x": 775,
+     "y": 1232,
+     "s": 0.8
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 380,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#D9824E",
+     "hairC": "#4A2C20",
+     "face": "smile",
+     "collar": true,
+     "glow": 0.6
+    },
+    {
+     "t": "heart",
+     "x": 600,
+     "y": 980,
+     "s": 1.1,
+     "at": "tranquilla"
+    }
+   ]
+  },
+  {
+   "say": "Valkyra è nel link in bio, se ti va. Seguici: ci facciamo compagnia.",
+   "caption": "Valkyra è nel *link in bio,* se ti va. Seguici: ci facciamo compagnia.",
+   "bg": {
+    "type": "end"
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.03,
+    "cx": 540,
+    "cy": 1000
+   },
+   "els": [
+    {
+     "t": "pendant",
+     "x": 540,
+     "y": 440,
+     "s": 1.0
+    },
+    {
+     "t": "text",
+     "text": "Valkyra",
+     "x": 540,
+     "y": 860,
+     "size": 130,
+     "color": "gold"
+    },
+    {
+     "t": "pill",
+     "text": "LINK IN BIO",
+     "x": 540,
+     "y": 990,
+     "at": "link"
+    },
+    {
+     "t": "pill",
+     "text": "SEGUICI",
+     "x": 540,
+     "y": 1090,
+     "fill": "line",
+     "at": "Seguici"
+    }
+   ]
+  }
+ ],
+ "caption": "Per anni ho buttato la spazzatura con le sigarette in tasca 🗑️🚬 Scendevo un attimo… e risalivo con una sigaretta fumata. La verità? Non scendevo per la spazzatura: erano cinque minuti solo miei. Adesso scendo solo con le chiavi, niente sigarette né accendino, e faccio il giro dell'isolato. La pausa resta mia. Ho capito che a calmarmi era il fiato lungo del tiro, non il fumo. Quando stringe, porto il ciondolo alle labbra: il suo foro calibrato mi ridà quel respiro lungo, senza fumo. E risalgo più tranquilla, senza odore di fumo addosso 💛 Valkyra è nel link in bio, se ti va. E tu, che scusa usavi in casa per scendere a fumare?",
+ "hashtags": [
+  "#smetteredifumare",
+  "#senzafumo",
+  "#vogliadifumare",
+  "#calma",
+  "#abitudini",
+  "#valkyra"
+ ],
+ "cover": {
+  "title": [
+   "La sigaretta",
+   "della",
+   "*spazzatura*"
+  ],
+  "t": 1.5
+ },
+ "tiktok_title": "La sigaretta della spazzatura"
+}
