@@ -120,6 +120,10 @@ function busstop(ctx, e, t) { ctx.save(); ctx.translate(e.x, e.y); ctx.scale(e.s
 function door(ctx, e, t) { ctx.save(); ctx.translate(e.x, e.y); ctx.scale(e.s || 1, e.s || 1); ctx.fillStyle = '#1a1a1a'; ctx.fillRect(-190, -760, 380, 760); ctx.fillStyle = '#3c3c3c'; ctx.fillRect(-160, -730, 320, 730);
   ctx.strokeStyle = 'rgba(20,20,20,.85)'; ctx.lineWidth = 6; ctx.strokeRect(-125, -690, 250, 260); ctx.strokeRect(-125, -390, 250, 330); ctx.fillStyle = C.paper; ctx.fillRect(-120, -560, 240, 80); ctx.strokeStyle = '#151515'; ctx.lineWidth = 4; ctx.strokeRect(-112, -552, 224, 64);
   ctx.font = '44px Serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillStyle = '#151515'; ctx.fillText(e.label || 'REUNIÓN', 0, -518); ctx.fillStyle = '#bdbdbd'; ctx.beginPath(); ctx.arc(118, -360, 16, 0, 6.28); ctx.fill(); ctx.fillRect(108, -366, 40, 12); ctx.restore(); }
+function stairs(ctx, e, t) { ctx.save(); ctx.translate(e.x, e.y); ctx.scale(e.s || 1, e.s || 1); const n = 5, sw = 90, sh = 90;
+  for (let k = 0; k < n; k++) { const x0 = -225 + k * sw; ctx.fillStyle = k % 2 ? '#3a3a3a' : '#444'; ctx.fillRect(x0, -(k + 1) * sh, 450 - k * sw, sh); ctx.fillStyle = '#5c5c5c'; ctx.fillRect(x0, -(k + 1) * sh, 450 - k * sw, 10); }
+  ctx.strokeStyle = '#bdbdbd'; ctx.lineWidth = 8; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(-225, -170); ctx.lineTo(225, -620); ctx.stroke(); ctx.lineWidth = 5; for (let k = 0; k <= 5; k++) { const x = -205 + k * 86, yb = -sh * Math.min(n, Math.floor((x + 225) / sw) + 1); ctx.beginPath(); ctx.moveTo(x, yb); ctx.lineTo(x, -190 - (x + 205)); ctx.stroke(); }
+  ctx.restore(); }
 function desk(ctx, e, t, i) { ctx.save(); ctx.translate(e.x, e.y); ctx.scale(e.s || 1, e.s || 1);
   ctx.fillStyle = '#1c1c1c'; ctx.fillRect(-250, -330, 24, 330); ctx.fillRect(226, -330, 24, 330); ctx.fillRect(-250, -120, 500, 14);
   ctx.fillStyle = '#4a4a4a'; ctx.fillRect(-280, -350, 560, 30); ctx.fillStyle = '#2e2e2e'; ctx.fillRect(-280, -322, 560, 8);
@@ -136,7 +140,7 @@ function card(ctx, e, t, i) { const ta = e.at !== undefined ? wordT(i, e.at) : -
   ctx.restore(); }
 function bigText(ctx, e, t, i) { const ta = e.at !== undefined ? wordT(i, e.at) : -99, p = clamp((t - ta) / .5); if (p <= 0) return; ctx.save(); ctx.globalAlpha = eOut(p); ctx.font = `${e.size || 150}px Serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
   ctx.fillStyle = e.color === 'white' ? '#EDEAE2' : C.goldL; ctx.shadowColor = 'rgba(255,200,90,.55)'; ctx.shadowBlur = e.color === 'white' ? 0 : 30; ctx.fillText(e.text, e.x, e.y + (1 - eOut(p)) * 16); ctx.restore(); }
-function ctaEl(ctx, e, t, i) { e.items.forEach((it, k) => { const ta = wordT(i, it.at), p = clamp((t - ta) / .3); if (p <= 0) return; ctx.save(); ctx.translate(e.x, e.y + k * 150); const s = eBack(p); ctx.scale(s, s); frameBox(ctx, -230, -55, 460, 110);
+function ctaEl(ctx, e, t, i) { e.items.forEach((it, k) => { const ta = wordT(i, it.at), p = clamp((t - ta) / .3); if (p <= 0) return; ctx.save(); ctx.translate(e.x, e.y + k * 150); const s = eBack(p); ctx.scale(s, s); ctx.font = '62px Serif'; const bw = Math.max(460, ctx.measureText(it.text).width + 120); frameBox(ctx, -bw / 2, -55, bw, 110);
   ctx.font = '62px Serif'; ctx.fillStyle = k ? C.goldL : '#EDEAE2'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(it.text, 0, 4); ctx.restore(); }); }
 
 // ---------- intertítulo (arriba) ----------
@@ -157,7 +161,7 @@ function drawEls(ctx, i, t) { const sc = SC[i]; const cdy = cardShift(sc); (sc.e
   if (e.moveTo && e.moveAt !== undefined) { const m = eIO(clamp((t - wordT(i, e.moveAt)) / .7)); pe.x = lerp(e.x, e.moveTo[0], m); pe.y = lerp(e.y, e.moveTo[1], m); }
   ctx.save(); ctx.globalAlpha = e.at !== undefined && ['card', 'big', 'cta', 'pendant'].indexOf(e.t) < 0 ? eOut(q) : 1;
   if (e.t === 'mime') { const g = e.glowAt !== undefined ? clamp((t - wordT(i, e.glowAt)) / .6) : (e.glow ?? 0); mime(ctx, pe, t, g); }
-  else if (e.t === 'cig') cig(ctx, pe, t); else if (e.t === 'box') box(ctx, pe, t, i); else if (e.t === 'cup') cup(ctx, pe, t); else if (e.t === 'clock') clock(ctx, pe, t, i); else if (e.t === 'glass') glass(ctx, pe, t); else if (e.t === 'busstop') busstop(ctx, pe, t); else if (e.t === 'door') door(ctx, pe, t); else if (e.t === 'desk') desk(ctx, pe, t, i);
+  else if (e.t === 'cig') cig(ctx, pe, t); else if (e.t === 'box') box(ctx, pe, t, i); else if (e.t === 'cup') cup(ctx, pe, t); else if (e.t === 'clock') clock(ctx, pe, t, i); else if (e.t === 'glass') glass(ctx, pe, t); else if (e.t === 'busstop') busstop(ctx, pe, t); else if (e.t === 'door') door(ctx, pe, t); else if (e.t === 'desk') desk(ctx, pe, t, i); else if (e.t === 'stairs') stairs(ctx, pe, t);
   else if (e.t === 'pendant') pendantBig(ctx, e, t, i); else if (e.t === 'card') card(ctx, e, t, i); else if (e.t === 'big') bigText(ctx, e, t, i); else if (e.t === 'cta') ctaEl(ctx, e, t, i);
   ctx.restore(); }); }
 function drawScene(ctx, i, t) { const sc = SC[i], bg = sc.bg || {}; const st = T.scenes[i].start, en = T.scenes[i].end, c = sc.cam || {}; const p = eIO(clamp((t - st) / Math.max(.1, en - st)));
