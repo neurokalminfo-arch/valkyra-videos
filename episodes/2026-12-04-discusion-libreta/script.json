@@ -1,0 +1,74 @@
+{
+ "account": "calma",
+ "target": "instagram-neurokalm",
+ "style": "libreta",
+ "topic": "El cigarro de después de discutir: sales con el portazo, enciendes uno y vuelves con el mismo enfado; lo que calmaba era soltar el aire largo, no el humo; truco de hoy: sal, abre una ventana, bebe un vaso de agua y, antes de volver, suelta el aire largo tres veces, como en una calada; si la mano busca el cigarro, dale otro gesto; Valkyra (orificio calibrado) te marca esa calada larga sin humo",
+ "pillar": "truco",
+ "hook": "contraintuitivo",
+ "cta": "guardar",
+ "scenes": [
+  {"say": "Después de discutir, el cigarro no te calma.", "head": "Después de discutir, el cigarro *no te calma.*", "instant": true,
+   "els": [
+    {"t": "door", "x": 300, "y": 1300},
+    {"t": "marks", "text": "!!", "x": 250, "y": 930, "color": "red", "size": 110, "at": "Después"},
+    {"t": "cig", "x": 700, "y": 1060, "s": 0.95, "rot": 8, "lit": true, "arms": true, "face": "worry"},
+    {"t": "cross", "x": 700, "y": 1060, "s": 0.9, "at": "calma"}
+   ]},
+  {"say": "Sales, enciendes uno y vuelves con el mismo enfado.", "head": "Sales, enciendes uno y vuelves con *el mismo enfado.*",
+   "els": [
+    {"t": "door", "x": 280, "y": 1330},
+    {"t": "cig", "x": 680, "y": 1050, "s": 0.85, "rot": -6, "lit": true, "face": "sly", "at": "enciendes"},
+    {"t": "note", "text": "grrr!!", "x": 300, "y": 760, "color": "red", "rot": -6, "size": 80, "at": "enfado"},
+    {"t": "arrow", "from": [600, 1300], "to": [400, 1250], "bend": 80, "dash": true, "at": "vuelves"},
+    {"t": "note", "text": "igual que antes", "x": 640, "y": 1350, "rot": -3, "size": 56, "at": "mismo"}
+   ]},
+  {"say": "Lo que calmaba era soltar el aire largo, no el humo.", "head": "Lo que calmaba era *soltar el aire largo,* no ~el humo.~",
+   "els": [
+    {"t": "pendant", "x": 330, "y": 1020, "s": 1.1, "rot": -12, "face": "calm"},
+    {"t": "arrow", "from": [420, 820], "to": [800, 760], "bend": -60, "color": "gold", "at": "aire"},
+    {"t": "note", "text": "aire largo", "x": 620, "y": 690, "color": "gold", "rot": -4, "size": 70, "at": "largo"},
+    {"t": "cig", "x": 720, "y": 1080, "s": 0.75, "rot": 12, "lit": true, "face": "flat", "at": "humo"},
+    {"t": "cross", "x": 720, "y": 1080, "s": 0.75, "at": "humo"}
+   ]},
+  {"say": "Hoy prueba esto: sal, abre una ventana y bebe agua.", "head": "*Hoy* prueba esto: sal, abre una ventana y *bebe agua.*",
+   "els": [
+    {"t": "big", "text": "HOY", "x": 280, "y": 700, "size": 150, "at": "Hoy"},
+    {"t": "sticky", "text": "prueba\nesto:", "x": 720, "y": 710, "w": 260, "h": 180, "size": 56, "at": "prueba"},
+    {"t": "window", "x": 340, "y": 1110, "s": 0.75, "face": "smile", "at": "ventana"},
+    {"t": "glass", "x": 720, "y": 1130, "s": 0.85, "face": "smile", "at": "agua"},
+    {"t": "note", "text": "1. ventana", "x": 330, "y": 1350, "rot": -3, "size": 56, "at": "ventana"},
+    {"t": "note", "text": "2. agua", "x": 720, "y": 1350, "rot": -3, "size": 56, "at": "agua"}
+   ]},
+  {"say": "Y antes de volver, suelta el aire largo tres veces.", "head": "Y antes de volver, suelta el aire largo *tres veces.*",
+   "els": [
+    {"t": "window", "x": 300, "y": 1080, "s": 0.6, "face": "calm"},
+    {"t": "sticky", "text": "3. aire largo\nx3", "x": 680, "y": 900, "w": 380, "h": 230, "size": 62, "rot": 3, "at": "suelta"},
+    {"t": "note", "text": "1", "x": 560, "y": 1180, "size": 90, "at": "aire"},
+    {"t": "note", "text": "2", "x": 680, "y": 1180, "size": 90, "at": "largo"},
+    {"t": "note", "text": "3", "x": 800, "y": 1180, "size": 90, "at": "tres"},
+    {"t": "ring", "x": 680, "y": 1180, "w": 360, "h": 130, "at": "veces"},
+    {"t": "note", "text": "como en una calada", "x": 480, "y": 1340, "rot": -3, "size": 58, "at": "tres"}
+   ]},
+  {"say": "Si la mano busca el cigarro, dale otro gesto.", "head": "Si la mano busca el cigarro, dale *otro gesto.*",
+   "els": [
+    {"t": "hand", "x": 560, "y": 1110, "s": 1.15, "face": "worry", "faceAt": ["gesto", "smile"], "holdAt": ["gesto", "hold"]},
+    {"t": "cig", "x": 250, "y": 900, "s": 0.55, "rot": -15, "face": "sly", "exit": "gesto"},
+    {"t": "note", "text": "gesto nuevo", "x": 300, "y": 1320, "rot": -4, "size": 58, "at": "otro"}
+   ]},
+  {"say": "Ese gesto puede ser Valkyra: te marca la calada larga, sin humo.", "head": "Ese gesto puede ser *Valkyra:* la calada larga, sin humo.",
+   "els": [
+    {"t": "hand", "x": 560, "y": 1000, "s": 1.1, "face": "calm", "hold": "lips", "glow": true},
+    {"t": "big", "text": "Valkyra", "x": 520, "y": 1300, "size": 130, "color": "gold", "at": "Valkyra"}
+   ]},
+  {"say": "Síguenos y guárdalo para la próxima discusión.", "head": "Síguenos y *guárdalo* para la próxima discusión.",
+   "els": [
+    {"t": "cta", "x": 520, "y": 700, "items": [{"text": "+ Síguenos", "at": "Síguenos"}, {"text": "Guárdalo", "at": "guárdalo"}]},
+    {"t": "glass", "x": 330, "y": 1200, "s": 0.55, "face": "smile"},
+    {"t": "window", "x": 720, "y": 1180, "s": 0.45, "face": "smile"}
+   ]}
+ ],
+ "caption": "Discutes, das un portazo y sales a por un cigarro 🚪🚬 Y vuelves con el mismo enfado. Lo que te calmaba no era el humo: era soltar el aire largo, como en una calada. Hoy prueba esto: sal, abre una ventana, bebe un vaso de agua y, antes de volver, suelta el aire largo tres veces. Si la mano sigue buscando el cigarro, dale otro gesto. Ese gesto puede ser Valkyra: su orificio calibrado te marca esa calada larga, sin humo (lo tienes en el perfil). Guárdalo para la próxima discusión 💛 ¿Después de qué discusión te cuesta más no fumar? 👇",
+ "hashtags": ["#dejardefumar", "#sintabaco", "#ganasdefumar", "#ansiedad", "#calma", "#valkyra"],
+ "cover": {"title": ["El piti de", "después de", "*discutir*"], "t": 1.0},
+ "tiktok_title": "Después de discutir, el cigarro no te calma"
+}
