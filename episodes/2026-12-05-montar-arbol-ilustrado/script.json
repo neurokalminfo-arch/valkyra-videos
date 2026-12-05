@@ -1,0 +1,431 @@
+{
+ "account": "calma",
+ "target": "tiktok-calma.valkyra",
+ "slot": "pm",
+ "format": "A",
+ "style": "ilustrado",
+ "topic": "El cigarro de montar el árbol de Navidad (puente de diciembre): entre caja y caja siempre había un cigarro en el balcón; montarlo sin fumar no va de aguantar ganas; truco de hoy: antes de empezar, elige tu pausa (una canción, algo caliente y dos minutos en la ventana); si aprietan, lo que calmaba era la calada larga, no el humo: el colgante de Valkyra, con su orificio calibrado, marca ese ritmo; el árbol huele a pino, no a tabaco",
+ "pillar": "truco",
+ "hook": "contraintuitivo",
+ "cta": "compartir",
+ "scenes": [
+  {
+   "say": "Montar el árbol sin fumar no va de aguantar ganas.",
+   "caption": "Montar el árbol sin *fumar* no va de aguantar ganas.",
+   "bg": {
+    "type": "room",
+    "wall": "#22323E",
+    "stripe": "#2A3E4C",
+    "floor": "#4A3428",
+    "snow": true,
+    "winX": 600
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "cx": 520,
+    "cy": 1180
+   },
+   "els": [
+    {
+     "t": "xmastree",
+     "x": 255,
+     "y": 1600,
+     "s": 1.0
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 650,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#8E3B4A",
+     "hairC": "#6B3E24",
+     "face": "calm",
+     "faceAt": [
+      "aguantar",
+      "flat"
+     ]
+    },
+    {
+     "t": "thought",
+     "x": 880,
+     "y": 860,
+     "s": 0.85,
+     "at": "fumar"
+    },
+    {
+     "t": "boxes",
+     "x": 760,
+     "y": 1790,
+     "s": 1.0
+    }
+   ]
+  },
+  {
+   "say": "Entre caja y caja, siempre había un cigarro en el balcón.",
+   "caption": "Entre caja y caja, siempre había un *cigarro* en el balcón.",
+   "bg": {
+    "type": "room",
+    "wall": "#22323E",
+    "stripe": "#2A3E4C",
+    "floor": "#4A3428",
+    "snow": true,
+    "winX": 600
+   },
+   "cam": {
+    "z0": 1.35,
+    "z1": 1.45,
+    "cx0": 640,
+    "cx1": 720,
+    "cy": 1450
+   },
+   "els": [
+    {
+     "t": "xmastree",
+     "x": 255,
+     "y": 1600,
+     "s": 1.0
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 650,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#8E3B4A",
+     "hairC": "#6B3E24",
+     "face": "flat",
+     "faceAt": [
+      "cigarro",
+      "worry"
+     ],
+     "look": 1
+    },
+    {
+     "t": "thought",
+     "x": 900,
+     "y": 1080,
+     "s": 0.75,
+     "at": "cigarro"
+    },
+    {
+     "t": "boxes",
+     "x": 760,
+     "y": 1790,
+     "s": 1.0
+    }
+   ]
+  },
+  {
+   "say": "Truco de hoy: antes de empezar, elige tu pausa.",
+   "caption": "Truco de hoy: antes de empezar, *elige tu pausa.*",
+   "bg": {
+    "type": "room",
+    "wall": "#22323E",
+    "stripe": "#2A3E4C",
+    "floor": "#4A3428",
+    "snow": true,
+    "winX": 600
+   },
+   "cam": {
+    "z0": 1.1,
+    "z1": 1.16,
+    "cx": 540,
+    "cy": 1150
+   },
+   "els": [
+    {
+     "t": "xmastree",
+     "x": 255,
+     "y": 1600,
+     "s": 1.0
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 650,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#8E3B4A",
+     "hairC": "#6B3E24",
+     "face": "calm",
+     "faceAt": [
+      "elige",
+      "smile"
+     ]
+    },
+    {
+     "t": "boxes",
+     "x": 760,
+     "y": 1790,
+     "s": 1.0
+    },
+    {
+     "t": "text",
+     "text": "elige tu pausa",
+     "x": 540,
+     "y": 420,
+     "size": 90,
+     "a": 1,
+     "at": "elige"
+    }
+   ]
+  },
+  {
+   "say": "Una canción, algo caliente y dos minutos en la ventana.",
+   "caption": "Una *canción,* algo *caliente* y dos minutos en la ventana.",
+   "bg": {
+    "type": "room",
+    "wall": "#22323E",
+    "stripe": "#2A3E4C",
+    "floor": "#4A3428",
+    "snow": true,
+    "winX": 600
+   },
+   "cam": {
+    "z0": 1.2,
+    "z1": 1.28,
+    "cx": 700,
+    "cy": 1180
+   },
+   "els": [
+    {
+     "t": "xmastree",
+     "x": 255,
+     "y": 1600,
+     "s": 1.0
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 650,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#8E3B4A",
+     "hairC": "#6B3E24",
+     "face": "smile",
+     "look": 1,
+     "collar": true
+    },
+    {
+     "t": "notes",
+     "x": 880,
+     "y": 1000,
+     "at": "canción"
+    },
+    {
+     "t": "mug",
+     "x": 850,
+     "y": 1420,
+     "s": 1.1,
+     "color": "#C65A57",
+     "at": "caliente"
+    }
+   ]
+  },
+  {
+   "say": "Si aprietan, recuerda: te calmaba la calada larga, no el humo.",
+   "caption": "Si aprietan, recuerda: te calmaba la *calada larga,* no el humo.",
+   "bg": {
+    "type": "room",
+    "wall": "#22323E",
+    "stripe": "#2A3E4C",
+    "floor": "#4A3428",
+    "snow": true,
+    "winX": 600
+   },
+   "cam": {
+    "z0": 1.55,
+    "z1": 1.65,
+    "cx": 650,
+    "cy": 1230
+   },
+   "els": [
+    {
+     "t": "xmastree",
+     "x": 255,
+     "y": 1600,
+     "s": 1.0
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 650,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#8E3B4A",
+     "hairC": "#6B3E24",
+     "face": "worry",
+     "faceAt": [
+      "calada",
+      "calm"
+     ],
+     "collar": true
+    }
+   ]
+  },
+  {
+   "say": "Colgante a los labios: su orificio marca ese ritmo largo.",
+   "caption": "*Colgante* a los labios: su orificio marca ese ritmo largo.",
+   "bg": {
+    "type": "room",
+    "wall": "#22323E",
+    "stripe": "#2A3E4C",
+    "floor": "#4A3428",
+    "snow": true,
+    "winX": 600
+   },
+   "cam": {
+    "z0": 1.75,
+    "z1": 1.88,
+    "cx": 660,
+    "cy": 1200
+   },
+   "els": [
+    {
+     "t": "xmastree",
+     "x": 255,
+     "y": 1600,
+     "s": 1.0
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 650,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#8E3B4A",
+     "hairC": "#6B3E24",
+     "face": "calm",
+     "pose": "hold",
+     "poseAt": [
+      "labios",
+      "lips"
+     ],
+     "collar": true,
+     "glowAt": "Colgante"
+    },
+    {
+     "t": "breath",
+     "x": 715,
+     "y": 1235,
+     "at": "orificio"
+    }
+   ]
+  },
+  {
+   "say": "Este año, el árbol huele a pino. No a tabaco.",
+   "caption": "Este año, el árbol huele a *pino.* No a tabaco.",
+   "bg": {
+    "type": "room",
+    "wall": "#22323E",
+    "stripe": "#2A3E4C",
+    "floor": "#4A3428",
+    "snow": true,
+    "winX": 600
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "cx": 480,
+    "cy": 1120
+   },
+   "els": [
+    {
+     "t": "xmastree",
+     "x": 255,
+     "y": 1600,
+     "s": 1.0,
+     "starAt": "pino"
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 650,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#8E3B4A",
+     "hairC": "#6B3E24",
+     "face": "smile",
+     "collar": true,
+     "glow": 0.6
+    },
+    {
+     "t": "heart",
+     "x": 480,
+     "y": 880,
+     "s": 1.0,
+     "at": "pino"
+    },
+    {
+     "t": "boxes",
+     "x": 760,
+     "y": 1790,
+     "s": 1.0
+    }
+   ]
+  },
+  {
+   "say": "Valkyra. Síguenos y mándaselo a quien decore contigo.",
+   "caption": "Valkyra. Síguenos y *mándaselo* a quien decore contigo.",
+   "bg": {
+    "type": "end"
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.03,
+    "cx": 540,
+    "cy": 1000
+   },
+   "els": [
+    {
+     "t": "pendant",
+     "x": 540,
+     "y": 470,
+     "s": 1.0
+    },
+    {
+     "t": "text",
+     "text": "Valkyra",
+     "x": 540,
+     "y": 900,
+     "size": 130,
+     "color": "gold"
+    },
+    {
+     "t": "pill",
+     "text": "SÍGUENOS",
+     "x": 540,
+     "y": 1040,
+     "fill": "line",
+     "at": "Síguenos"
+    },
+    {
+     "t": "pill",
+     "text": "MÁNDASELO",
+     "x": 540,
+     "y": 1150,
+     "at": "mándaselo"
+    }
+   ]
+  }
+ ],
+ "caption": "Montar el árbol sin fumar no va de aguantar las ganas 🎄 Va de saber cuándo llegan: entre caja y caja, cuando antes salías al balcón a por un cigarro. Truco de hoy: antes de abrir la primera caja, elige tu pausa. Una canción, algo caliente y dos minutos en la ventana. Y si aprietan, recuerda que lo que te calmaba era la calada larga, no el humo: el colgante de Valkyra tiene un orificio calibrado que, al llevarlo a los labios, te marca ese ritmo largo sin humo. Este año, el árbol huele a pino ✨ Mándaselo a quien decore contigo. ¿Qué pones tú primero en el árbol?",
+ "hashtags": [
+  "#dejardefumar",
+  "#sintabaco",
+  "#navidad",
+  "#arboldenavidad",
+  "#calma",
+  "#valkyra"
+ ],
+ "cover": {
+  "title": [
+   "El árbol, sin",
+   "*un cigarro*"
+  ],
+  "t": 3.0
+ },
+ "tiktok_title": "Montar el árbol sin fumar"
+}
