@@ -1,0 +1,367 @@
+{
+ "account": "calma",
+ "target": "instagram-neurokalm",
+ "style": "libreta",
+ "topic": "El cigarro entre capítulo y capítulo de la serie (noche de sábado en el sofá): acaba el capítulo y, antes del siguiente, sales al balcón a fumar; no lo pide el cuerpo, lo pide la pausa; truco de hoy: deja una mandarina junto al mando y, en los créditos, pélala despacio sin levantarte (manos ocupadas y la pausa se queda en el sofá); lo que calmaba era la calada larga, no el humo; Valkyra (orificio calibrado) te marca esa calada larga sin humo",
+ "pillar": "truco",
+ "hook": "pregunta",
+ "cta": "comentar",
+ "scenes": [
+  {
+   "say": "¿Pausas la serie para salir a fumar?",
+   "head": "¿Pausas la serie para *salir a fumar?*",
+   "instant": true,
+   "els": [
+    {
+     "t": "tv",
+     "x": 400,
+     "y": 1080,
+     "s": 0.85,
+     "face": "o",
+     "pause": true
+    },
+    {
+     "t": "cig",
+     "x": 780,
+     "y": 1060,
+     "s": 0.85,
+     "rot": 10,
+     "lit": true,
+     "arms": "wave",
+     "face": "sly"
+    },
+    {
+     "t": "marks",
+     "text": "??",
+     "x": 780,
+     "y": 780,
+     "color": "red",
+     "size": 110,
+     "at": "fumar"
+    }
+   ]
+  },
+  {
+   "say": "Acaba el capítulo y antes del siguiente, al balcón.",
+   "head": "Acaba el capítulo y antes del siguiente, *al balcón.*",
+   "els": [
+    {
+     "t": "tv",
+     "x": 380,
+     "y": 1020,
+     "s": 0.8,
+     "face": "flat",
+     "next": true
+    },
+    {
+     "t": "note",
+     "text": "siguiente en 5...",
+     "x": 380,
+     "y": 1290,
+     "rot": -3,
+     "size": 56,
+     "at": "siguiente"
+    },
+    {
+     "t": "cig",
+     "x": 780,
+     "y": 1040,
+     "s": 0.8,
+     "rot": -8,
+     "lit": true,
+     "arms": true,
+     "face": "sly",
+     "at": "antes"
+    },
+    {
+     "t": "arrow",
+     "from": [
+      560,
+      820
+     ],
+     "to": [
+      760,
+      800
+     ],
+     "bend": -70,
+     "dash": true,
+     "at": "balcón"
+    },
+    {
+     "t": "note",
+     "text": "otra vez",
+     "x": 720,
+     "y": 1310,
+     "color": "red",
+     "rot": -5,
+     "size": 60,
+     "at": "balcón"
+    }
+   ]
+  },
+  {
+   "say": "Ese cigarro no lo pide el cuerpo: lo pide la pausa.",
+   "head": "Ese cigarro no lo pide el cuerpo: *lo pide la pausa.*",
+   "els": [
+    {
+     "t": "cig",
+     "x": 280,
+     "y": 1040,
+     "s": 0.8,
+     "rot": -10,
+     "lit": true,
+     "face": "flat"
+    },
+    {
+     "t": "cross",
+     "x": 280,
+     "y": 1040,
+     "s": 0.8,
+     "at": "cuerpo"
+    },
+    {
+     "t": "tv",
+     "x": 690,
+     "y": 1060,
+     "s": 0.6,
+     "face": "calm",
+     "pause": true,
+     "at": "pausa"
+    },
+    {
+     "t": "big",
+     "text": "PAUSA",
+     "x": 680,
+     "y": 740,
+     "size": 130,
+     "at": "pausa"
+    }
+   ]
+  },
+  {
+   "say": "Hoy prueba esto: deja una mandarina junto al mando.",
+   "head": "*Hoy* prueba esto: deja una mandarina *junto al mando.*",
+   "els": [
+    {
+     "t": "big",
+     "text": "HOY",
+     "x": 280,
+     "y": 700,
+     "size": 150,
+     "at": "Hoy"
+    },
+    {
+     "t": "sticky",
+     "text": "prueba\nesto:",
+     "x": 720,
+     "y": 710,
+     "w": 260,
+     "h": 180,
+     "size": 56,
+     "at": "prueba"
+    },
+    {
+     "t": "mandarin",
+     "x": 330,
+     "y": 1110,
+     "s": 0.95,
+     "face": "smile",
+     "at": "mandarina"
+    },
+    {
+     "t": "remote",
+     "x": 730,
+     "y": 1100,
+     "s": 0.85,
+     "rot": 12,
+     "face": "smile",
+     "at": "mando"
+    },
+    {
+     "t": "note",
+     "text": "a mano",
+     "x": 560,
+     "y": 1340,
+     "rot": -4,
+     "size": 70,
+     "at": "junto"
+    }
+   ]
+  },
+  {
+   "say": "En los créditos, pélala despacio, sin levantarte.",
+   "head": "En los créditos, *pélala despacio,* sin levantarte.",
+   "els": [
+    {
+     "t": "mandarin",
+     "x": 380,
+     "y": 1020,
+     "s": 1.05,
+     "face": "calm",
+     "peel": true
+    },
+    {
+     "t": "sticky",
+     "text": "manos\nocupadas",
+     "x": 740,
+     "y": 830,
+     "w": 290,
+     "h": 190,
+     "size": 54,
+     "rot": 4,
+     "at": "pélala"
+    },
+    {
+     "t": "note",
+     "text": "te quedas en el sofá",
+     "x": 520,
+     "y": 1330,
+     "rot": -3,
+     "size": 58,
+     "at": "despacio"
+    },
+    {
+     "t": "ring",
+     "x": 520,
+     "y": 1330,
+     "w": 520,
+     "h": 110,
+     "at": "sin",
+     "dur": 0.4
+    }
+   ]
+  },
+  {
+   "say": "Lo que te calmaba era la calada larga, no el humo.",
+   "head": "Lo que te calmaba era *la calada larga,* no ~el humo.~",
+   "els": [
+    {
+     "t": "pendant",
+     "x": 330,
+     "y": 1020,
+     "s": 1.1,
+     "rot": -12,
+     "face": "calm"
+    },
+    {
+     "t": "arrow",
+     "from": [
+      420,
+      820
+     ],
+     "to": [
+      800,
+      760
+     ],
+     "bend": -60,
+     "color": "gold",
+     "at": "calada"
+    },
+    {
+     "t": "note",
+     "text": "calada larga",
+     "x": 640,
+     "y": 690,
+     "color": "gold",
+     "rot": -4,
+     "size": 66,
+     "at": "larga"
+    },
+    {
+     "t": "cig",
+     "x": 720,
+     "y": 1080,
+     "s": 0.75,
+     "rot": 12,
+     "lit": true,
+     "face": "flat",
+     "at": "humo"
+    },
+    {
+     "t": "cross",
+     "x": 720,
+     "y": 1080,
+     "s": 0.75,
+     "at": "humo"
+    }
+   ]
+  },
+  {
+   "say": "Ese gesto puede ser Valkyra: te marca esa calada larga, sin humo.",
+   "head": "Ese gesto puede ser *Valkyra:* la calada larga, sin humo.",
+   "els": [
+    {
+     "t": "hand",
+     "x": 560,
+     "y": 1010,
+     "s": 1.1,
+     "face": "calm",
+     "hold": "lips",
+     "glow": true
+    },
+    {
+     "t": "big",
+     "text": "Valkyra",
+     "x": 520,
+     "y": 1300,
+     "size": 130,
+     "color": "gold",
+     "at": "Valkyra"
+    }
+   ]
+  },
+  {
+   "say": "Síguenos y comenta qué serie estás viendo.",
+   "head": "Síguenos y *comenta* qué serie estás viendo.",
+   "els": [
+    {
+     "t": "cta",
+     "x": 520,
+     "y": 700,
+     "items": [
+      {
+       "text": "+ Síguenos",
+       "at": "Síguenos"
+      },
+      {
+       "text": "¿Qué serie?",
+       "at": "comenta"
+      }
+     ]
+    },
+    {
+     "t": "mandarin",
+     "x": 320,
+     "y": 1210,
+     "s": 0.55,
+     "face": "smile"
+    },
+    {
+     "t": "tv",
+     "x": 720,
+     "y": 1220,
+     "s": 0.4,
+     "face": "smile"
+    }
+   ]
+  }
+ ],
+ "caption": "Acaba el capítulo, sale «siguiente episodio en 5 segundos»… y tú ya estás en el balcón con el cigarro 📺🚬 Ese cigarro no lo pide el cuerpo: lo pide la pausa. Hoy prueba esto: antes de darle al play, deja una mandarina junto al mando 🍊 y, cuando salgan los créditos, pélala despacio sin levantarte. Manos ocupadas y la pausa se queda en el sofá. Lo que te calmaba era la calada larga, no el humo: Valkyra, con su orificio calibrado, te marca esa calada larga sin humo (lo tienes en el perfil). ¿Qué serie estás viendo ahora? Cuéntanoslo 👇",
+ "hashtags": [
+  "#dejardefumar",
+  "#sintabaco",
+  "#ganasdefumar",
+  "#series",
+  "#calma",
+  "#valkyra"
+ ],
+ "cover": {
+  "title": [
+   "El piti entre",
+   "capítulo y",
+   "*capítulo*"
+  ],
+  "t": 1.0
+ },
+ "tiktok_title": "¿Pausas la serie para salir a fumar?"
+}
