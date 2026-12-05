@@ -1,0 +1,343 @@
+{
+ "type": "carrusel",
+ "style": "ilustrado",
+ "lang": "it",
+ "source": "2026-12-05-montar-arbol-ilustrado",
+ "topic": "[IT] Carosello: la sigaretta mentre si monta l'albero di Natale. Storia in prima persona: tra una scatola e l'altra la sigaretta sul balcone; non era voglia di fumare ma il tiro lungo che faceva fermare; trucco: scegliere la pausa prima (canzone, qualcosa di caldo, due minuti alla finestra); se stringe, ciondolo alle labbra (foro calibrato) e torna il respiro lungo senza fumo; l'albero profuma di pino; Valkyra nel link in bio",
+ "hook": "frase-identificacion",
+ "slides": [
+  {
+   "bg": {
+    "type": "room",
+    "wall": "#22323E",
+    "stripe": "#2A3E4C",
+    "floor": "#4A3428",
+    "snow": true,
+    "winX": 600
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.0,
+    "cx": 520,
+    "cy": 1180
+   },
+   "els": [
+    {
+     "t": "xmastree",
+     "x": 255,
+     "y": 1600,
+     "s": 1.0
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 650,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#8E3B4A",
+     "hairC": "#6B3E24",
+     "face": "calm"
+    },
+    {
+     "t": "thought",
+     "x": 800,
+     "y": 880,
+     "s": 0.85
+    },
+    {
+     "t": "boxes",
+     "x": 760,
+     "y": 1790,
+     "s": 1.0
+    },
+    {
+     "t": "text",
+     "text": "La sigaretta\ndell'albero",
+     "x": 520,
+     "y": 440,
+     "size": 104
+    }
+   ],
+   "caption": "Montare l'albero… e tra una scatola e l'altra, la *sigaretta* sul balcone."
+  },
+  {
+   "bg": {
+    "type": "room",
+    "wall": "#22323E",
+    "stripe": "#2A3E4C",
+    "floor": "#4A3428",
+    "snow": true,
+    "winX": 600
+   },
+   "cam": {
+    "z0": 1.4,
+    "z1": 1.4,
+    "cx": 660,
+    "cy": 1430
+   },
+   "els": [
+    {
+     "t": "xmastree",
+     "x": 255,
+     "y": 1600,
+     "s": 1.0
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 650,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#8E3B4A",
+     "hairC": "#6B3E24",
+     "face": "worry",
+     "look": 1
+    },
+    {
+     "t": "thought",
+     "x": 820,
+     "y": 1080,
+     "s": 0.75
+    },
+    {
+     "t": "boxes",
+     "x": 760,
+     "y": 1790,
+     "s": 1.0
+    }
+   ],
+   "caption": "Non era voglia di fumare: era il *tiro lungo* che mi faceva fermare."
+  },
+  {
+   "bg": {
+    "type": "room",
+    "wall": "#22323E",
+    "stripe": "#2A3E4C",
+    "floor": "#4A3428",
+    "snow": true,
+    "winX": 600
+   },
+   "cam": {
+    "z0": 1.12,
+    "z1": 1.12,
+    "cx": 540,
+    "cy": 1150
+   },
+   "els": [
+    {
+     "t": "xmastree",
+     "x": 255,
+     "y": 1600,
+     "s": 1.0
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 650,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#8E3B4A",
+     "hairC": "#6B3E24",
+     "face": "smile"
+    },
+    {
+     "t": "boxes",
+     "x": 760,
+     "y": 1790,
+     "s": 1.0
+    },
+    {
+     "t": "text",
+     "text": "scelgo la mia pausa",
+     "x": 520,
+     "y": 420,
+     "size": 84
+    }
+   ],
+   "caption": "Quest'anno la pausa me la *scelgo prima* di aprire le scatole."
+  },
+  {
+   "bg": {
+    "type": "room",
+    "wall": "#22323E",
+    "stripe": "#2A3E4C",
+    "floor": "#4A3428",
+    "snow": true,
+    "winX": 600
+   },
+   "cam": {
+    "z0": 1.22,
+    "z1": 1.22,
+    "cx": 660,
+    "cy": 1180
+   },
+   "els": [
+    {
+     "t": "xmastree",
+     "x": 255,
+     "y": 1600,
+     "s": 1.0
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 650,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#8E3B4A",
+     "hairC": "#6B3E24",
+     "face": "smile",
+     "look": 1,
+     "collar": true
+    },
+    {
+     "t": "notes",
+     "x": 830,
+     "y": 1000
+    },
+    {
+     "t": "mug",
+     "x": 820,
+     "y": 1420,
+     "s": 1.1,
+     "color": "#C65A57"
+    }
+   ],
+   "caption": "Una *canzone,* qualcosa di *caldo* e due minuti alla finestra."
+  },
+  {
+   "bg": {
+    "type": "room",
+    "wall": "#22323E",
+    "stripe": "#2A3E4C",
+    "floor": "#4A3428",
+    "snow": true,
+    "winX": 600
+   },
+   "cam": {
+    "z0": 1.8,
+    "z1": 1.8,
+    "cx": 660,
+    "cy": 1330
+   },
+   "els": [
+    {
+     "t": "xmastree",
+     "x": 255,
+     "y": 1600,
+     "s": 1.0
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 650,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#8E3B4A",
+     "hairC": "#6B3E24",
+     "face": "calm",
+     "pose": "lips",
+     "collar": true,
+     "glow": 1
+    },
+    {
+     "t": "breath",
+     "x": 715,
+     "y": 1235
+    }
+   ],
+   "caption": "Se stringe: *ciondolo* alle labbra. Il suo foro ridà quel respiro lungo."
+  },
+  {
+   "bg": {
+    "type": "room",
+    "wall": "#22323E",
+    "stripe": "#2A3E4C",
+    "floor": "#4A3428",
+    "snow": true,
+    "winX": 600
+   },
+   "cam": {
+    "z0": 1.03,
+    "z1": 1.03,
+    "cx": 480,
+    "cy": 1120
+   },
+   "els": [
+    {
+     "t": "xmastree",
+     "x": 255,
+     "y": 1600,
+     "s": 1.0
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 650,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#8E3B4A",
+     "hairC": "#6B3E24",
+     "face": "smile",
+     "collar": true,
+     "glow": 0.6
+    },
+    {
+     "t": "heart",
+     "x": 480,
+     "y": 880,
+     "s": 1.0
+    },
+    {
+     "t": "boxes",
+     "x": 760,
+     "y": 1790,
+     "s": 1.0
+    }
+   ],
+   "caption": "Quest'anno l'albero profuma di *pino.* Non di fumo."
+  },
+  {
+   "bg": {
+    "type": "end"
+   },
+   "cam": {
+    "z0": 1,
+    "z1": 1
+   },
+   "els": [
+    {
+     "t": "pendant",
+     "x": 540,
+     "y": 470,
+     "s": 1.0
+    },
+    {
+     "t": "text",
+     "text": "Valkyra",
+     "x": 540,
+     "y": 900,
+     "size": 130,
+     "color": "gold"
+    },
+    {
+     "t": "pill",
+     "text": "LINK IN BIO",
+     "x": 540,
+     "y": 1050
+    }
+   ],
+   "caption": "Se ti va di averla con te mentre addobbi, *Valkyra* è nel link in bio."
+  }
+ ],
+ "caption": "Ogni anno, montando l'albero, tra una scatola e l'altra finivo sul balcone con una sigaretta 🎄 Per anni ho pensato che fosse voglia di fumare. In realtà era il bisogno di fermarmi un attimo, e quel tiro lungo che mi faceva tirare il fiato. Quest'anno la pausa me la scelgo prima di aprire le scatole: una canzone, qualcosa di caldo e due minuti alla finestra. E se la voglia stringe, porto il ciondolo alle labbra: il suo foro calibrato ridà al respiro quel ritmo lungo di un tiro, senza fumo. Così ritrovo la calma con il mio respiro 💛 E l'albero, finalmente, profuma di pino. Se ti va di averla con te mentre addobbi, Valkyra è nel link in bio. E tu, cosa metti per primo sull'albero?",
+ "hashtags": [
+  "#smetteredifumare",
+  "#senzafumo",
+  "#vogliadifumare",
+  "#natale",
+  "#alberodinatale",
+  "#valkyra"
+ ],
+ "tiktok_title": "La sigaretta mentre monto l'albero"
+}
