@@ -1,0 +1,477 @@
+{
+ "account": "calma",
+ "target": "tiktok-7796202-it",
+ "slot": "pm",
+ "style": "ilustrado",
+ "lang": "it",
+ "voice_id": "litDcG1avVppv4R90BLu",
+ "voice_settings": {
+  "stability": 0.4,
+  "similarity_boost": 0.8,
+  "style": 0.25,
+  "use_speaker_boost": true,
+  "speed": 0.97
+ },
+ "type": "reel",
+ "source": "2026-12-06-ultimo-noche-ilustrado",
+ "topic": "L'ultima sigaretta della sera: non era sonno, era il modo di chiudere la giornata; rito serale (luce bassa, acqua, telefono giù); dato 12 ore monossido (American Cancer Society); ciondolo con foro calibrato per il respiro lungo",
+ "pillar": "truco",
+ "hook": "frase-identificacion",
+ "cta": "perfil",
+ "scenes": [
+  {
+   "say": "Per anni ho chiuso la giornata con l'ultima sigaretta.",
+   "caption": "Per anni ho chiuso la giornata con l'ultima *sigaretta.*",
+   "bg": {
+    "type": "bedroom",
+    "nightX": 200
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.07,
+    "cx": 540,
+    "cy": 1270
+   },
+   "els": [
+    {
+     "t": "phone",
+     "x": 290,
+     "y": 1190,
+     "s": 0.9
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 620,
+     "y": 1700,
+     "s": 1.0,
+     "top": "#D99A8A",
+     "hairC": "#2E2320",
+     "face": "flat",
+     "faceAt": [
+      "sigaretta",
+      "worry"
+     ],
+     "look": 1
+    },
+    {
+     "t": "bed",
+     "x": 620,
+     "y": 1440,
+     "w": 760,
+     "color": "#4F7A78"
+    },
+    {
+     "t": "thought",
+     "x": 830,
+     "y": 880,
+     "s": 0.8
+    }
+   ]
+  },
+  {
+   "say": "Saltandola, in 12 ore il monossido nel sangue torna normale.",
+   "caption": "Saltandola, in 12 ore il monossido nel sangue torna *normale.*",
+   "bg": {
+    "type": "bedroom",
+    "nightX": 200
+   },
+   "cam": {
+    "z0": 1.25,
+    "z1": 1.33,
+    "cx0": 580,
+    "cx1": 620,
+    "cy": 1320
+   },
+   "els": [
+    {
+     "t": "phone",
+     "x": 290,
+     "y": 1190,
+     "s": 0.9
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 620,
+     "y": 1700,
+     "s": 1.0,
+     "top": "#D99A8A",
+     "hairC": "#2E2320",
+     "face": "o",
+     "faceAt": [
+      "normale",
+      "smile"
+     ]
+    },
+    {
+     "t": "bed",
+     "x": 620,
+     "y": 1440,
+     "w": 760,
+     "color": "#4F7A78"
+    },
+    {
+     "t": "text",
+     "text": "12 ore",
+     "x": 540,
+     "y": 420,
+     "size": 110,
+     "color": "gold",
+     "at": "monossido"
+    }
+   ]
+  },
+  {
+   "say": "E non era sonno: era il mio modo di chiudere la giornata.",
+   "caption": "E non era sonno: era il mio modo di *chiudere la giornata.*",
+   "bg": {
+    "type": "bedroom",
+    "nightX": 200
+   },
+   "cam": {
+    "z0": 1.5,
+    "z1": 1.6,
+    "cx": 620,
+    "cy": 1350
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 620,
+     "y": 1700,
+     "s": 1.0,
+     "top": "#D99A8A",
+     "hairC": "#2E2320",
+     "face": "flat",
+     "faceAt": [
+      "chiudere",
+      "calm"
+     ],
+     "look": -1
+    },
+    {
+     "t": "bed",
+     "x": 620,
+     "y": 1440,
+     "w": 760,
+     "color": "#4F7A78"
+    }
+   ]
+  },
+  {
+   "say": "Il mio rito: luce bassa, acqua sul comodino, telefono giù.",
+   "caption": "Il mio rito: *luce bassa,* acqua sul comodino, *telefono giù.*",
+   "bg": {
+    "type": "bedroom",
+    "nightX": 200
+   },
+   "cam": {
+    "z0": 1.1,
+    "z1": 1.18,
+    "cx0": 480,
+    "cx1": 440,
+    "cy": 1290
+   },
+   "els": [
+    {
+     "t": "glass",
+     "x": 290,
+     "y": 1278,
+     "s": 1.0,
+     "at": "acqua"
+    },
+    {
+     "t": "phone",
+     "x": 170,
+     "y": 1268,
+     "down": true,
+     "at": "telefono"
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 620,
+     "y": 1700,
+     "s": 1.0,
+     "top": "#D99A8A",
+     "hairC": "#2E2320",
+     "face": "calm",
+     "faceAt": [
+      "acqua",
+      "smile"
+     ],
+     "look": -1,
+     "collar": true
+    },
+    {
+     "t": "bed",
+     "x": 620,
+     "y": 1440,
+     "w": 760,
+     "color": "#4F7A78"
+    },
+    {
+     "t": "text",
+     "text": "il mio rito",
+     "x": 540,
+     "y": 420,
+     "size": 90,
+     "a": 1,
+     "at": "rito"
+    }
+   ]
+  },
+  {
+   "say": "Se stringe, ricordo: mi calmava il tiro lungo, non il fumo.",
+   "caption": "Se stringe, ricordo: mi calmava il *tiro lungo,* non il fumo.",
+   "bg": {
+    "type": "bedroom",
+    "nightX": 200
+   },
+   "cam": {
+    "z0": 1.55,
+    "z1": 1.65,
+    "cx": 620,
+    "cy": 1355
+   },
+   "els": [
+    {
+     "t": "glass",
+     "x": 290,
+     "y": 1278
+    },
+    {
+     "t": "phone",
+     "x": 170,
+     "y": 1268,
+     "down": true
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 620,
+     "y": 1700,
+     "s": 1.0,
+     "top": "#D99A8A",
+     "hairC": "#2E2320",
+     "face": "worry",
+     "faceAt": [
+      "tiro",
+      "calm"
+     ],
+     "collar": true
+    },
+    {
+     "t": "bed",
+     "x": 620,
+     "y": 1440,
+     "w": 760,
+     "color": "#4F7A78"
+    }
+   ]
+  },
+  {
+   "say": "Porto il ciondolo alle labbra: il suo foro calibrato…",
+   "caption": "Porto il *ciondolo* alle labbra: il suo *foro calibrato…*",
+   "bg": {
+    "type": "bedroom",
+    "nightX": 200
+   },
+   "cam": {
+    "z0": 1.75,
+    "z1": 1.88,
+    "cx": 630,
+    "cy": 1375
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 620,
+     "y": 1700,
+     "s": 1.0,
+     "top": "#D99A8A",
+     "hairC": "#2E2320",
+     "face": "calm",
+     "pose": "hold",
+     "poseAt": [
+      "labbra",
+      "lips"
+     ],
+     "collar": true,
+     "glowAt": "ciondolo"
+    },
+    {
+     "t": "bed",
+     "x": 620,
+     "y": 1440,
+     "w": 760,
+     "color": "#4F7A78"
+    },
+    {
+     "t": "breath",
+     "x": 685,
+     "y": 1215,
+     "at": "foro"
+    }
+   ]
+  },
+  {
+   "say": "…e il respiro torna da solo lungo. Senza fumo.",
+   "caption": "…e il respiro torna da solo *lungo.* Senza fumo.",
+   "bg": {
+    "type": "bedroom",
+    "nightX": 200
+   },
+   "cam": {
+    "z0": 1.88,
+    "z1": 1.96,
+    "cx": 630,
+    "cy": 1375
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 620,
+     "y": 1700,
+     "s": 1.0,
+     "top": "#D99A8A",
+     "hairC": "#2E2320",
+     "face": "calm",
+     "pose": "lips",
+     "collar": true
+    },
+    {
+     "t": "bed",
+     "x": 620,
+     "y": 1440,
+     "w": 760,
+     "color": "#4F7A78"
+    },
+    {
+     "t": "breath",
+     "x": 685,
+     "y": 1215
+    }
+   ]
+  },
+  {
+   "say": "E mi addormento con l'odore di lenzuola pulite, non di fumo.",
+   "caption": "E mi addormento con l'odore di *lenzuola pulite,* non di fumo.",
+   "bg": {
+    "type": "bedroom",
+    "nightX": 200
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "cx": 540,
+    "cy": 1265
+   },
+   "els": [
+    {
+     "t": "glass",
+     "x": 290,
+     "y": 1278
+    },
+    {
+     "t": "phone",
+     "x": 170,
+     "y": 1268,
+     "down": true
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 620,
+     "y": 1700,
+     "s": 1.0,
+     "top": "#D99A8A",
+     "hairC": "#2E2320",
+     "face": "calm",
+     "collar": true,
+     "glow": 0.6
+    },
+    {
+     "t": "bed",
+     "x": 620,
+     "y": 1440,
+     "w": 760,
+     "color": "#4F7A78"
+    },
+    {
+     "t": "heart",
+     "x": 830,
+     "y": 900,
+     "s": 1.0,
+     "at": "lenzuola"
+    }
+   ]
+  },
+  {
+   "say": "Valkyra è nel link in bio, se ti va. Seguici, e buonanotte.",
+   "caption": "Valkyra è nel *link in bio,* se ti va. Seguici, e buonanotte.",
+   "bg": {
+    "type": "end"
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.03,
+    "cx": 540,
+    "cy": 1000
+   },
+   "els": [
+    {
+     "t": "pendant",
+     "x": 540,
+     "y": 440,
+     "s": 1.0
+    },
+    {
+     "t": "text",
+     "text": "Valkyra",
+     "x": 540,
+     "y": 860,
+     "size": 130,
+     "color": "gold"
+    },
+    {
+     "t": "pill",
+     "text": "LINK IN BIO",
+     "x": 540,
+     "y": 990,
+     "at": "link"
+    },
+    {
+     "t": "pill",
+     "text": "SEGUICI",
+     "x": 540,
+     "y": 1090,
+     "fill": "line",
+     "at": "Seguici"
+    }
+   ]
+  }
+ ],
+ "caption": "Per anni ho chiuso la giornata con l'ultima sigaretta della sera 🌙 Pensavo mi aiutasse a dormire. Poi ho capito che non era sonno: era il mio modo di dire \"basta, oggi è finita\". E se la salti, in 12 ore il monossido di carbonio nel sangue torna a livelli normali (fonte: American Cancer Society). Adesso ho un altro rito, sempre uguale: luce bassa, un bicchiere d'acqua sul comodino e il telefono a faccia in giù. Quando la voglia stringe, mi ricordo che a calmarmi era il tiro lungo, non il fumo. Porto il ciondolo alle labbra: il suo foro calibrato mi ridà quel respiro lungo, senza fumo. E mi addormento con l'odore di lenzuola pulite 💛 Valkyra è nel link in bio, se ti va. E tu, qual era la tua ultima sigaretta della giornata?",
+ "hashtags": [
+  "#smetteredifumare",
+  "#senzafumo",
+  "#vogliadifumare",
+  "#routineserale",
+  "#calma",
+  "#valkyra"
+ ],
+ "cover": {
+  "title": [
+   "L'ultima",
+   "*sigaretta*",
+   "della sera"
+  ],
+  "t": 1.6
+ },
+ "tiktok_title": "L'ultima sigaretta della sera"
+}
