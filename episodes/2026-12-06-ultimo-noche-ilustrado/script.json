@@ -1,0 +1,426 @@
+{
+ "account": "calma",
+ "target": "tiktok-calma.valkyra",
+ "slot": "pm",
+ "format": "A",
+ "style": "ilustrado",
+ "topic": "El último cigarro de la noche, antes de acostarte: sin él, en 12 horas el monóxido de carbono en sangre vuelve a su nivel normal (Sociedad Americana del Cáncer); ese cigarro no era sueño, era tu forma de cerrar el día; truco de hoy: un ritual de cierre (luz baja, vaso de agua en la mesilla, móvil boca abajo); si aprietan, lo que calmaba era la calada larga, no el humo: el colgante de Valkyra, con su orificio calibrado, marca ese ritmo; te duermes oliendo a sábanas limpias",
+ "pillar": "truco",
+ "hook": "dato",
+ "cta": "guardar",
+ "scenes": [
+  {
+   "say": "Sin el último cigarro de la noche, en 12 horas pasa algo.",
+   "caption": "Sin el último *cigarro* de la noche, en 12 horas pasa algo.",
+   "bg": {
+    "type": "bedroom",
+    "nightX": 200
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.07,
+    "cx": 540,
+    "cy": 1270
+   },
+   "els": [
+    {
+     "t": "phone",
+     "x": 290,
+     "y": 1190,
+     "s": 0.9
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 620,
+     "y": 1700,
+     "s": 1.0,
+     "top": "#D99A8A",
+     "hairC": "#2E2320",
+     "face": "flat",
+     "faceAt": [
+      "cigarro",
+      "worry"
+     ],
+     "look": 1
+    },
+    {
+     "t": "bed",
+     "x": 620,
+     "y": 1440,
+     "w": 760,
+     "color": "#4F7A78"
+    },
+    {
+     "t": "thought",
+     "x": 830,
+     "y": 880,
+     "s": 0.8
+    }
+   ]
+  },
+  {
+   "say": "El monóxido de carbono de tu sangre vuelve a su nivel normal.",
+   "caption": "El monóxido de carbono de tu sangre vuelve a su *nivel normal.*",
+   "bg": {
+    "type": "bedroom",
+    "nightX": 200
+   },
+   "cam": {
+    "z0": 1.25,
+    "z1": 1.33,
+    "cx0": 580,
+    "cx1": 620,
+    "cy": 1320
+   },
+   "els": [
+    {
+     "t": "phone",
+     "x": 290,
+     "y": 1190,
+     "s": 0.9
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 620,
+     "y": 1700,
+     "s": 1.0,
+     "top": "#D99A8A",
+     "hairC": "#2E2320",
+     "face": "o",
+     "faceAt": [
+      "normal",
+      "smile"
+     ]
+    },
+    {
+     "t": "bed",
+     "x": 620,
+     "y": 1440,
+     "w": 760,
+     "color": "#4F7A78"
+    },
+    {
+     "t": "text",
+     "text": "12 horas",
+     "x": 540,
+     "y": 420,
+     "size": 110,
+     "color": "gold",
+     "at": "monóxido"
+    }
+   ]
+  },
+  {
+   "say": "Y ese cigarro no era sueño: era tu forma de cerrar el día.",
+   "caption": "Y ese cigarro no era sueño: era tu forma de *cerrar el día.*",
+   "bg": {
+    "type": "bedroom",
+    "nightX": 200
+   },
+   "cam": {
+    "z0": 1.5,
+    "z1": 1.6,
+    "cx": 620,
+    "cy": 1350
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 620,
+     "y": 1700,
+     "s": 1.0,
+     "top": "#D99A8A",
+     "hairC": "#2E2320",
+     "face": "flat",
+     "faceAt": [
+      "cerrar",
+      "calm"
+     ],
+     "look": -1
+    },
+    {
+     "t": "bed",
+     "x": 620,
+     "y": 1440,
+     "w": 760,
+     "color": "#4F7A78"
+    }
+   ]
+  },
+  {
+   "say": "Truco de hoy: luz baja, agua en la mesilla y móvil boca abajo.",
+   "caption": "Truco de hoy: *luz baja,* agua en la mesilla y *móvil boca abajo.*",
+   "bg": {
+    "type": "bedroom",
+    "nightX": 200
+   },
+   "cam": {
+    "z0": 1.1,
+    "z1": 1.18,
+    "cx0": 480,
+    "cx1": 440,
+    "cy": 1290
+   },
+   "els": [
+    {
+     "t": "glass",
+     "x": 290,
+     "y": 1278,
+     "s": 1.0,
+     "at": "agua"
+    },
+    {
+     "t": "phone",
+     "x": 170,
+     "y": 1268,
+     "down": true,
+     "at": "móvil"
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 620,
+     "y": 1700,
+     "s": 1.0,
+     "top": "#D99A8A",
+     "hairC": "#2E2320",
+     "face": "calm",
+     "faceAt": [
+      "agua",
+      "smile"
+     ],
+     "look": -1,
+     "collar": true
+    },
+    {
+     "t": "bed",
+     "x": 620,
+     "y": 1440,
+     "w": 760,
+     "color": "#4F7A78"
+    },
+    {
+     "t": "text",
+     "text": "truco de hoy",
+     "x": 540,
+     "y": 420,
+     "size": 90,
+     "a": 1,
+     "at": "Truco"
+    }
+   ]
+  },
+  {
+   "say": "Si aprietan, recuerda: te calmaba la calada larga, no el humo.",
+   "caption": "Si aprietan, recuerda: te calmaba la *calada larga,* no el humo.",
+   "bg": {
+    "type": "bedroom",
+    "nightX": 200
+   },
+   "cam": {
+    "z0": 1.55,
+    "z1": 1.65,
+    "cx": 620,
+    "cy": 1355
+   },
+   "els": [
+    {
+     "t": "glass",
+     "x": 290,
+     "y": 1278
+    },
+    {
+     "t": "phone",
+     "x": 170,
+     "y": 1268,
+     "down": true
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 620,
+     "y": 1700,
+     "s": 1.0,
+     "top": "#D99A8A",
+     "hairC": "#2E2320",
+     "face": "worry",
+     "faceAt": [
+      "calada",
+      "calm"
+     ],
+     "collar": true
+    },
+    {
+     "t": "bed",
+     "x": 620,
+     "y": 1440,
+     "w": 760,
+     "color": "#4F7A78"
+    }
+   ]
+  },
+  {
+   "say": "Colgante a los labios: su orificio te marca ese ritmo largo.",
+   "caption": "*Colgante* a los labios: su orificio te marca ese ritmo largo.",
+   "bg": {
+    "type": "bedroom",
+    "nightX": 200
+   },
+   "cam": {
+    "z0": 1.75,
+    "z1": 1.88,
+    "cx": 630,
+    "cy": 1375
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 620,
+     "y": 1700,
+     "s": 1.0,
+     "top": "#D99A8A",
+     "hairC": "#2E2320",
+     "face": "calm",
+     "pose": "hold",
+     "poseAt": [
+      "labios",
+      "lips"
+     ],
+     "collar": true,
+     "glowAt": "Colgante"
+    },
+    {
+     "t": "bed",
+     "x": 620,
+     "y": 1440,
+     "w": 760,
+     "color": "#4F7A78"
+    },
+    {
+     "t": "breath",
+     "x": 685,
+     "y": 1215,
+     "at": "orificio"
+    }
+   ]
+  },
+  {
+   "say": "Y te duermes oliendo a sábanas limpias, no a tabaco.",
+   "caption": "Y te duermes oliendo a *sábanas limpias,* no a tabaco.",
+   "bg": {
+    "type": "bedroom",
+    "nightX": 200
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "cx": 540,
+    "cy": 1265
+   },
+   "els": [
+    {
+     "t": "glass",
+     "x": 290,
+     "y": 1278
+    },
+    {
+     "t": "phone",
+     "x": 170,
+     "y": 1268,
+     "down": true
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 620,
+     "y": 1700,
+     "s": 1.0,
+     "top": "#D99A8A",
+     "hairC": "#2E2320",
+     "face": "calm",
+     "collar": true,
+     "glow": 0.6
+    },
+    {
+     "t": "bed",
+     "x": 620,
+     "y": 1440,
+     "w": 760,
+     "color": "#4F7A78"
+    },
+    {
+     "t": "heart",
+     "x": 830,
+     "y": 900,
+     "s": 1.0,
+     "at": "sábanas"
+    }
+   ]
+  },
+  {
+   "say": "Valkyra. Síguenos y guárdalo para esta noche.",
+   "caption": "Valkyra. Síguenos y *guárdalo* para esta noche.",
+   "bg": {
+    "type": "end"
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.03,
+    "cx": 540,
+    "cy": 1000
+   },
+   "els": [
+    {
+     "t": "pendant",
+     "x": 540,
+     "y": 470,
+     "s": 1.0
+    },
+    {
+     "t": "text",
+     "text": "Valkyra",
+     "x": 540,
+     "y": 900,
+     "size": 130,
+     "color": "gold"
+    },
+    {
+     "t": "pill",
+     "text": "SÍGUENOS",
+     "x": 540,
+     "y": 1040,
+     "fill": "line",
+     "at": "Síguenos"
+    },
+    {
+     "t": "pill",
+     "text": "GUÁRDALO",
+     "x": 540,
+     "y": 1150,
+     "at": "guárdalo"
+    }
+   ]
+  }
+ ],
+ "caption": "El último cigarro de la noche parecía lo que te ayudaba a dormir 🌙 Pero no era sueño: era tu forma de cerrar el día. Y si te acuestas sin él, en 12 horas el monóxido de carbono de tu sangre vuelve a su nivel normal (según la Sociedad Americana del Cáncer). Truco de hoy: cierra el día con otro ritual, siempre el mismo. Luz baja, un vaso de agua en la mesilla y el móvil boca abajo. Si aprietan las ganas, recuerda que lo que te calmaba era la calada larga, no el humo: el colgante de Valkyra tiene un orificio calibrado que, al llevarlo a los labios, te marca ese ritmo largo sin humo. Y te duermes oliendo a sábanas limpias ✨ Guárdalo para esta noche. ¿Cuál era tu último cigarro del día?",
+ "hashtags": [
+  "#dejardefumar",
+  "#sintabaco",
+  "#dormirbien",
+  "#rutinadenoche",
+  "#calma",
+  "#valkyra"
+ ],
+ "cover": {
+  "title": [
+   "Sin el último",
+   "*cigarro*"
+  ],
+  "t": 1.6
+ },
+ "tiktok_title": "Sin el último cigarro de la noche"
+}

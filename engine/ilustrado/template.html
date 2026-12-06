@@ -221,7 +221,41 @@ function notes(ctx, e, t, ta) { if (t < ta) return; ctx.save(); ctx.translate(e.
   for (let k = 0; k < 3; k++) { const p = ((t - ta) * .45 + k / 3) % 1; ctx.save(); ctx.globalAlpha = Math.sin(p * Math.PI); ctx.translate(k * 60 - 60 + Math.sin(t * 2 + k) * 14, -p * 260); ctx.scale(1.3, 1.3);
     ctx.beginPath(); ctx.ellipse(0, 0, 16, 12, -.4, 0, 6.28); ctx.fill(); ctx.fillRect(11, -70, 6, 70); if (k !== 1) { ctx.beginPath(); ctx.moveTo(17, -70); ctx.quadraticCurveTo(40, -55, 32, -30); ctx.lineTo(28, -34); ctx.quadraticCurveTo(32, -52, 17, -58); ctx.fill(); } ctx.restore(); }
   ctx.restore(); }
-const BG = { room: bgRoom, city: bgCity, end: bgEnd, kitchen: bgKitchen, office: bgOffice, terrace: bgTerrace, street: bgStreet };
+function bgBedroom(ctx, t, o) { // dormitorio de noche (06-12-2026): pared malva con papel de ramitas, ventana con luna y cortinas mostaza, cabecero de madera con almohadas, mesilla con lámpara encendida
+  ctx.fillStyle = o.wall || '#5A3E4E'; ctx.fillRect(0, 0, W, H);
+  const rp = rng(23); ctx.fillStyle = o.dots || 'rgba(255,220,200,.07)'; for (let yy = 40; yy < 1560; yy += 110) for (let xx = (yy / 110 % 2) * 60; xx < W; xx += 120) { ctx.save(); ctx.translate(xx, yy); ctx.rotate(.5); ctx.beginPath(); ctx.ellipse(0, 0, 7, 16, 0, 0, 6.28); ctx.ellipse(14, 10, 6, 13, .8, 0, 6.28); ctx.fill(); ctx.restore(); }
+  const wx = o.winX ?? 90, wy = 430, ww = 330, wh = 470; ctx.fillStyle = '#3E2A36'; ctx.fillRect(wx - 16, wy - 16, ww + 32, wh + 32);
+  const sky = ctx.createLinearGradient(0, wy, 0, wy + wh); sky.addColorStop(0, '#101634'); sky.addColorStop(1, '#2B2E5A'); ctx.fillStyle = sky; ctx.fillRect(wx, wy, ww, wh);
+  for (let k = 0; k < 26; k++) { ctx.fillStyle = `rgba(255,255,255,${.35 + .55 * Math.abs(Math.sin(t * 1.1 + k * 1.7))})`; ctx.fillRect(wx + rp() * ww, wy + rp() * wh * .7, 3, 3); }
+  const mx = wx + ww * .66, my = wy + 130; glow(ctx, mx, my, 130, .3, '240,235,210'); ctx.fillStyle = '#EDE6CF'; ctx.beginPath(); ctx.arc(mx, my, 44, 0, 6.28); ctx.fill(); ctx.fillStyle = '#16193A'; ctx.beginPath(); ctx.arc(mx + 20, my - 12, 40, 0, 6.28); ctx.fill();
+  ctx.fillStyle = '#1C1F44'; for (let k = 0; k < 5; k++) { const bh = 70 + (k * 53) % 110; ctx.fillRect(wx + k * 68, wy + wh - bh, 60, bh); } ctx.fillStyle = 'rgba(255,210,140,.7)'; for (let k = 0; k < 6; k++) ctx.fillRect(wx + 20 + k * 52, wy + wh - 40 - (k % 3) * 22, 10, 14);
+  ctx.fillStyle = '#3E2A36'; ctx.fillRect(wx + ww / 2 - 7, wy, 14, wh); ctx.fillRect(wx, wy + wh * .5 - 7, ww, 14);
+  const cc = o.curtain || '#B9853E', sw = Math.sin(t * .9) * 8; ctx.fillStyle = '#6A4A34'; ctx.fillRect(wx - 70, wy - 40, ww + 140, 14);
+  [[wx - 60, 1], [wx + ww + 60, -1]].forEach(([cx, d]) => { ctx.fillStyle = cc; ctx.beginPath(); ctx.moveTo(cx, wy - 30); ctx.lineTo(cx + d * 110, wy - 30); ctx.quadraticCurveTo(cx + d * (60 + sw), wy + 300, cx + d * (100 + sw), wy + wh + 60); ctx.lineTo(cx, wy + wh + 60); ctx.closePath(); ctx.fill();
+    ctx.fillStyle = 'rgba(0,0,0,.12)'; ctx.fillRect(Math.min(cx, cx + d * 40), wy - 30, 18, wh + 90); });
+  const bx = o.bedX ?? 620; ctx.fillStyle = o.head || '#7A5236'; ctx.beginPath(); ctx.roundRect(bx - 330, 1060, 660, 520, [160, 160, 0, 0]); ctx.fill(); ctx.fillStyle = 'rgba(255,255,255,.07)'; ctx.beginPath(); ctx.roundRect(bx - 280, 1110, 560, 420, [130, 130, 0, 0]); ctx.fill();
+  ctx.fillStyle = '#F1E4D2'; rr(ctx, bx - 290, 1250, 270, 150, 60); ctx.fill(); rr(ctx, bx + 20, 1250, 270, 150, 60); ctx.fill(); ctx.fillStyle = 'rgba(0,0,0,.06)'; rr(ctx, bx - 270, 1350, 230, 30, 14); ctx.fill(); rr(ctx, bx + 40, 1350, 230, 30, 14); ctx.fill();
+  ctx.fillStyle = o.floor || '#3A2A30'; ctx.fillRect(0, 1560, W, H - 1560); ctx.fillStyle = 'rgba(255,255,255,.04)'; for (let y = 1610; y < H; y += 70) ctx.fillRect(0, y, W, 4);
+  const nx = o.nightX ?? 150; ctx.fillStyle = 'rgba(0,0,0,.2)'; ctx.beginPath(); ctx.ellipse(nx, 1572, 150, 16, 0, 0, 6.28); ctx.fill();
+  ctx.fillStyle = o.night || '#C98F6A'; rr(ctx, nx - 135, 1290, 270, 280, 14); ctx.fill(); ctx.fillStyle = 'rgba(0,0,0,.12)'; rr(ctx, nx - 115, 1380, 230, 70, 8); ctx.fill(); ctx.fillStyle = '#E9B949'; ctx.beginPath(); ctx.arc(nx, 1415, 9, 0, 6.28); ctx.fill(); ctx.fillStyle = '#B07A58'; rr(ctx, nx - 150, 1276, 300, 26, 10); ctx.fill();
+  if (o.lamp !== false) { const lx = nx - 50, on = o.lampOn === false ? .25 : 1; glow(ctx, lx, 1150, 380, .4 * on, '255,190,120'); ctx.fillStyle = '#6E5A4E'; rr(ctx, lx - 40, 1250, 80, 26, 8); ctx.fill(); ctx.fillRect(lx - 7, 1150, 14, 110);
+    ctx.fillStyle = on > .5 ? '#F6D39A' : '#B79A78'; ctx.beginPath(); ctx.moveTo(lx - 55, 1060); ctx.lineTo(lx + 55, 1060); ctx.lineTo(lx + 85, 1170); ctx.lineTo(lx - 85, 1170); ctx.closePath(); ctx.fill(); if (on > .5) { ctx.fillStyle = 'rgba(255,240,200,.6)'; ctx.beginPath(); ctx.ellipse(lx, 1170, 85, 12, 0, 0, 6.28); ctx.fill(); } }
+  const v = ctx.createRadialGradient(W * .5, 1150, 300, W * .5, 1150, 1200); v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, 'rgba(15,8,25,.35)'); ctx.fillStyle = v; ctx.fillRect(0, 0, W, H); }
+function bed(ctx, e, t) { // edredón en primer plano (tapa a la persona sentada en la cama de cintura para abajo; ponla DESPUÉS de la persona): x = centro, y = borde de arriba, w, color, sheet
+  ctx.save(); ctx.translate(e.x, e.y); const w = e.w || 720, c = e.color || '#6F8F9A'; ctx.fillStyle = e.sheet || '#F1E4D2'; rr(ctx, -w / 2 - 10, -30, w + 20, 90, 40); ctx.fill();
+  ctx.fillStyle = c; ctx.beginPath(); ctx.moveTo(-w / 2 - 30, 40); for (let k = 0; k <= 8; k++) { const xx = -w / 2 - 30 + k * (w + 60) / 8; ctx.quadraticCurveTo(xx - (w + 60) / 16, 20 + Math.sin(t * 1.2 + k) * 3, xx, 40); } ctx.lineTo(w / 2 + 60, 600); ctx.lineTo(-w / 2 - 60, 600); ctx.closePath(); ctx.fill();
+  ctx.fillStyle = 'rgba(255,255,255,.13)'; for (let k = -3; k <= 3; k++) { ctx.beginPath(); ctx.ellipse(k * 100, 170 + (k % 2) * 60, 16, 16, 0, 0, 6.28); ctx.fill(); }
+  ctx.fillStyle = 'rgba(0,0,0,.12)'; ctx.beginPath(); ctx.moveTo(-w / 2 + 60, 120); ctx.quadraticCurveTo(-60, 200, 40, 600); ctx.lineTo(-20, 600); ctx.quadraticCurveTo(-110, 220, -w / 2 + 60, 120); ctx.fill(); ctx.restore(); }
+function glass(ctx, e, t, ta) { const p = clamp((t - ta) / .35); if (p <= 0) return; ctx.save(); ctx.translate(e.x, e.y); const s = (e.s || 1) * eBack(p); ctx.scale(s, s); // vaso de agua (x, y = base)
+  ctx.fillStyle = 'rgba(220,235,245,.35)'; ctx.beginPath(); ctx.moveTo(-34, -120); ctx.lineTo(34, -120); ctx.lineTo(28, 0); ctx.lineTo(-28, 0); ctx.closePath(); ctx.fill();
+  ctx.fillStyle = 'rgba(130,180,220,.65)'; ctx.beginPath(); ctx.moveTo(-31, -78 + Math.sin(t * 2) * 2); ctx.lineTo(31, -78 - Math.sin(t * 2) * 2); ctx.lineTo(28, 0); ctx.lineTo(-28, 0); ctx.closePath(); ctx.fill();
+  ctx.fillStyle = 'rgba(255,255,255,.55)'; ctx.fillRect(-22, -110, 7, 95); ctx.restore(); }
+function phone(ctx, e, t, ta) { const p = clamp((t - ta) / .35); if (p <= 0) return; ctx.save(); ctx.translate(e.x, e.y); const s = (e.s || 1); ctx.scale(s, s); // móvil: x, y = centro; down: true = boca abajo (sin luz); downAt = palabra en la que se gira
+  const down = e.down || (e.downAt !== undefined && t >= e.downT); ctx.globalAlpha = eOut(p);
+  if (down) { ctx.fillStyle = '#2A2632'; rr(ctx, -70, -16, 140, 26, 10); ctx.fill(); ctx.fillStyle = '#4A4456'; ctx.beginPath(); ctx.arc(-45, -4, 6, 0, 6.28); ctx.fill(); }
+  else { glow(ctx, 0, 0, 170, .35, '170,200,255'); ctx.fillStyle = '#22202A'; rr(ctx, -44, -84, 88, 168, 16); ctx.fill(); ctx.fillStyle = '#BFD3F2'; rr(ctx, -36, -74, 72, 148, 10); ctx.fill(); ctx.fillStyle = 'rgba(40,60,110,.5)'; for (let k = 0; k < 4; k++) rr(ctx, -26, -60 + k * 32, 52 - (k % 2) * 14, 16, 6), ctx.fill(); }
+  ctx.restore(); }
+const BG = { bedroom: bgBedroom, room: bgRoom, city: bgCity, end: bgEnd, kitchen: bgKitchen, office: bgOffice, terrace: bgTerrace, street: bgStreet };
 
 // ---------- personaje ----------
 // p: {x, y (base), s, who:'ella'|'el', top, face:'smile'|'calm'|'sad'|'worry'|'o'|'flat', pose:'rest'|'hold'|'lips', collar, look}
@@ -322,6 +356,9 @@ function drawScene(ctx, i, t) { const sc = SC[i], bg = sc.bg || { type: 'room' }
     else if (e.t === 'xmastree') xmasTree(ctx, e, t, i);
     else if (e.t === 'boxes') boxes(ctx, e, t);
     else if (e.t === 'notes') notes(ctx, e, t, ta);
+    else if (e.t === 'bed') bed(ctx, e, t);
+    else if (e.t === 'glass') glass(ctx, e, t, ta);
+    else if (e.t === 'phone') phone(ctx, e, t, ta, e.downT = e.downAt !== undefined ? wordT(i, e.downAt) : 0);
   });
   ctx.restore();
   els.forEach(e => { const ta = e.at !== undefined ? wordT(i, e.at) : (i === 0 ? -99 : T.scenes[i].start); if (e.t === 'text') { if (!document.body.classList.contains('cover')) textEl(ctx, e, t, ta); } else if (e.t === 'pill') pill(ctx, e, t, ta); });
