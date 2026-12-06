@@ -1,0 +1,352 @@
+{
+ "account": "calma",
+ "target": "instagram-neurokalm",
+ "style": "libreta",
+ "topic": "El cigarro del balcón con el frío de diciembre (tarde de domingo en casa): sales tiritando solo para parar un rato; no es el tabaco, buscas una pausa y algo caliente; truco de hoy: cuando lleguen las ganas, pon agua a calentar y hazte una infusión (mientras hierve, esa es tu pausa) y sopla la taza largo, como una calada; lo que calmaba del cigarro era soltar el aire largo, no el humo; Valkyra (orificio calibrado) te marca esa calada larga sin humo",
+ "pillar": "truco",
+ "hook": "contraintuitivo",
+ "cta": "guardar",
+ "scenes": [
+  {
+   "say": "Con este frío, el cigarro del balcón no es por el tabaco.",
+   "head": "Con este frío, el cigarro del balcón *no es por el tabaco.*",
+   "instant": true,
+   "els": [
+    {
+     "t": "door",
+     "x": 300,
+     "y": 1030,
+     "s": 0.8,
+     "face": "flat"
+    },
+    {
+     "t": "cig",
+     "x": 720,
+     "y": 1050,
+     "s": 0.85,
+     "rot": 6,
+     "lit": true,
+     "shiver": true,
+     "face": "worry"
+    },
+    {
+     "t": "note",
+     "text": "brrr...",
+     "x": 720,
+     "y": 720,
+     "color": "blue",
+     "rot": -6,
+     "size": 72,
+     "at": "frío"
+    }
+   ]
+  },
+  {
+   "say": "Sales tiritando solo para parar un rato.",
+   "head": "Sales tiritando *solo para parar un rato.*",
+   "els": [
+    {
+     "t": "cig",
+     "x": 330,
+     "y": 1040,
+     "s": 0.85,
+     "rot": -6,
+     "lit": true,
+     "shiver": true,
+     "arms": true,
+     "face": "worry"
+    },
+    {
+     "t": "moon",
+     "x": 760,
+     "y": 760,
+     "s": 0.55,
+     "face": "calm",
+     "at": "tiritando"
+    },
+    {
+     "t": "arrow",
+     "from": [
+      480,
+      1180
+     ],
+     "to": [
+      700,
+      1230
+     ],
+     "bend": 50,
+     "dash": true,
+     "at": "parar"
+    },
+    {
+     "t": "note",
+     "text": "parar un rato",
+     "x": 700,
+     "y": 1300,
+     "color": "red",
+     "rot": -4,
+     "size": 62,
+     "at": "parar"
+    }
+   ]
+  },
+  {
+   "say": "Buscas una pausa y algo caliente, no el humo.",
+   "head": "Buscas *una pausa y algo caliente,* no ~el humo.~",
+   "els": [
+    {
+     "t": "mug",
+     "x": 330,
+     "y": 1060,
+     "s": 0.95,
+     "face": "smile",
+     "tea": true,
+     "at": "pausa"
+    },
+    {
+     "t": "big",
+     "text": "PAUSA",
+     "x": 330,
+     "y": 720,
+     "size": 120,
+     "at": "pausa"
+    },
+    {
+     "t": "cig",
+     "x": 740,
+     "y": 1060,
+     "s": 0.75,
+     "rot": 12,
+     "lit": true,
+     "face": "flat",
+     "at": "humo"
+    },
+    {
+     "t": "cross",
+     "x": 740,
+     "y": 1060,
+     "s": 0.75,
+     "at": "humo"
+    }
+   ]
+  },
+  {
+   "say": "Hoy prueba esto: pon agua a calentar.",
+   "head": "*Hoy* prueba esto: *pon agua a calentar.*",
+   "els": [
+    {
+     "t": "big",
+     "text": "HOY",
+     "x": 280,
+     "y": 700,
+     "size": 150,
+     "at": "Hoy"
+    },
+    {
+     "t": "sticky",
+     "text": "prueba\nesto:",
+     "x": 720,
+     "y": 710,
+     "w": 260,
+     "h": 180,
+     "size": 56,
+     "at": "prueba"
+    },
+    {
+     "t": "kettle",
+     "x": 560,
+     "y": 1100,
+     "s": 0.95,
+     "face": "smile",
+     "at": "agua",
+     "faceAt": [
+      "calentar",
+      "o"
+     ],
+     "boil": true
+    }
+   ]
+  },
+  {
+   "say": "Mientras hierve, esa es tu pausa. Luego sopla la taza, largo.",
+   "head": "Mientras hierve, *tu pausa.* Luego sopla la taza, *largo.*",
+   "els": [
+    {
+     "t": "kettle",
+     "x": 300,
+     "y": 1060,
+     "s": 0.7,
+     "face": "calm",
+     "boil": true
+    },
+    {
+     "t": "note",
+     "text": "tu pausa",
+     "x": 300,
+     "y": 1300,
+     "rot": -4,
+     "size": 62,
+     "at": "pausa"
+    },
+    {
+     "t": "mug",
+     "x": 720,
+     "y": 1080,
+     "s": 0.8,
+     "face": "calm",
+     "tea": true,
+     "at": "sopla"
+    },
+    {
+     "t": "arrow",
+     "from": [
+      560,
+      780
+     ],
+     "to": [
+      760,
+      860
+     ],
+     "bend": -50,
+     "color": "blue",
+     "at": "largo"
+    },
+    {
+     "t": "note",
+     "text": "aire largo",
+     "x": 700,
+     "y": 740,
+     "color": "blue",
+     "rot": -5,
+     "size": 64,
+     "at": "largo"
+    }
+   ]
+  },
+  {
+   "say": "Lo que calmaba del cigarro era soltar el aire largo.",
+   "head": "Lo que calmaba del cigarro era *soltar el aire largo.*",
+   "els": [
+    {
+     "t": "pendant",
+     "x": 330,
+     "y": 1020,
+     "s": 1.1,
+     "rot": -12,
+     "face": "calm"
+    },
+    {
+     "t": "arrow",
+     "from": [
+      420,
+      820
+     ],
+     "to": [
+      780,
+      780
+     ],
+     "bend": -60,
+     "color": "gold",
+     "at": "soltar"
+    },
+    {
+     "t": "note",
+     "text": "aire largo",
+     "x": 660,
+     "y": 700,
+     "color": "gold",
+     "rot": -4,
+     "size": 66,
+     "at": "aire"
+    },
+    {
+     "t": "ring",
+     "x": 660,
+     "y": 700,
+     "w": 380,
+     "h": 110,
+     "at": "largo",
+     "dur": 0.35
+    }
+   ]
+  },
+  {
+   "say": "Ese gesto puede ser Valkyra: la calada larga, sin humo.",
+   "head": "Ese gesto puede ser *Valkyra:* la calada larga, sin humo.",
+   "els": [
+    {
+     "t": "hand",
+     "x": 560,
+     "y": 1010,
+     "s": 1.1,
+     "face": "calm",
+     "hold": "lips",
+     "glow": true
+    },
+    {
+     "t": "big",
+     "text": "Valkyra",
+     "x": 520,
+     "y": 1300,
+     "size": 130,
+     "color": "gold",
+     "at": "Valkyra"
+    }
+   ]
+  },
+  {
+   "say": "Síguenos y guárdalo para la próxima tarde de frío.",
+   "head": "Síguenos y *guárdalo* para la próxima tarde de frío.",
+   "els": [
+    {
+     "t": "cta",
+     "x": 520,
+     "y": 700,
+     "items": [
+      {
+       "text": "+ Síguenos",
+       "at": "Síguenos"
+      },
+      {
+       "text": "Guárdalo",
+       "at": "guárdalo"
+      }
+     ]
+    },
+    {
+     "t": "kettle",
+     "x": 320,
+     "y": 1210,
+     "s": 0.45,
+     "face": "smile"
+    },
+    {
+     "t": "mug",
+     "x": 720,
+     "y": 1230,
+     "s": 0.5,
+     "face": "smile",
+     "tea": true
+    }
+   ]
+  }
+ ],
+ "caption": "Hace un frío que pela y aun así sales al balcón, tiritando, a fumarte un cigarro 🥶🚬 No es por el tabaco: lo que buscas es parar un rato y algo caliente. Hoy prueba esto: cuando lleguen las ganas, pon agua a calentar y hazte una infusión ☕ Mientras hierve, esa es tu pausa. Y cuando la tengas, sopla la taza largo, como una calada. Porque lo que te calmaba del cigarro era soltar el aire largo, no el humo. Valkyra, con su orificio calibrado, te marca esa calada larga sin humo (lo tienes en el perfil). Guárdalo para la próxima tarde de frío. ¿Cuál es tu infusión de invierno? 👇",
+ "hashtags": [
+  "#dejardefumar",
+  "#sintabaco",
+  "#ganasdefumar",
+  "#invierno",
+  "#calma",
+  "#valkyra"
+ ],
+ "cover": {
+  "title": [
+   "El cigarro",
+   "del balcón",
+   "*con este frío*"
+  ],
+  "t": 1.0
+ },
+ "tiktok_title": "El cigarro del balcón con este frío"
+}
