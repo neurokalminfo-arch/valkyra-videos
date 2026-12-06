@@ -1,0 +1,75 @@
+{
+ "account": "oficial",
+ "target": "tiktok-valkyra.oficial",
+ "style": "mudo",
+ "topic": "El piti de sacar al perro el domingo por la mañana: bajas con la correa en una mano y el cigarro en la otra; no lo pide el cuerpo, lo pide la calle vacía y el aire de la mañana; truco de hoy: sal solo con llaves, correa y bolsitas (el tabaco se queda en casa) y alarga el paseo cinco minutos, la pausa sigue siendo tuya; lo que calmaba era soltar el aire largo, no el humo: Valkyra, con su orificio calibrado, te marca esa calada larga sin humo",
+ "pillar": "truco",
+ "hook": "error",
+ "cta": "compartir",
+ "scenes": [
+  {"say": "El error del domingo: sacar al perro con el tabaco en el bolsillo.",
+   "caption": "El *error* del domingo: sacar al *perro* con el *tabaco* en el bolsillo.",
+   "instant": true, "bg": {"spotX": 540}, "cam": {"z0": 1.0, "z1": 1.06, "cy": 1180},
+   "els": [
+    {"t": "mime", "x": 330, "y": 1620, "s": 1.1, "who": "el", "moustache": true, "face": "neutral", "faceAt": ["tabaco", "o"], "pose": "point"},
+    {"t": "dog", "x": 760, "y": 1560, "s": 0.85, "leash": [-156, -356]},
+    {"t": "cig", "x": 160, "y": 1600, "s": 0.6, "face": "sly", "at": "tabaco"}
+   ]},
+  {"say": "No lo pide el cuerpo: lo pide la calle vacía y el aire de la mañana.",
+   "caption": "No lo pide el *cuerpo:* lo pide la *calle vacía* y el *aire de la mañana.*",
+   "bg": {"spotX": 580, "dark": 0.15},
+   "els": [
+    {"t": "card", "text": "el cuerpo", "x": 540, "y": 620, "w": 460, "h": 130, "size": 60, "strike": "calle", "at": "cuerpo"},
+    {"t": "card", "text": "la calle vacía de la mañana", "x": 540, "y": 800, "w": 840, "h": 140, "size": 54, "color": "gold", "at": "calle"},
+    {"t": "dog", "x": 290, "y": 1560, "s": 0.75, "flip": true},
+    {"t": "mime", "x": 600, "y": 1620, "s": 1.1, "who": "el", "moustache": true, "face": "sad", "faceAt": ["aire", "calm"], "pose": "rest", "poseAt": ["aire", "wave"]},
+    {"t": "cig", "x": 860, "y": 1600, "s": 0.65, "face": "happy", "faceAt": ["calle", "grumpy"]}
+   ]},
+  {"say": "Truco: sal solo con llaves, correa y bolsitas. El tabaco, en casa.",
+   "caption": "Truco: sal solo con *llaves, correa y bolsitas.* El tabaco, *en casa.*",
+   "bg": {"spotX": 460}, "cam": {"z0": 1.0, "z1": 1.05},
+   "els": [
+    {"t": "card", "text": "1. Llaves, correa y bolsitas", "x": 540, "y": 620, "w": 820, "h": 140, "size": 54, "font": "serif", "at": "llaves"},
+    {"t": "card", "text": "el tabaco, en casa", "x": 540, "y": 790, "w": 640, "h": 130, "size": 58, "font": "serif", "color": "gold", "at": "casa"},
+    {"t": "mime", "x": 300, "y": 1620, "s": 1.1, "who": "el", "moustache": true, "face": "smile", "pose": "up"},
+    {"t": "dog", "x": 620, "y": 1560, "s": 0.8},
+    {"t": "cig", "x": 880, "y": 1600, "s": 0.6, "face": "angry", "exit": "casa"}
+   ]},
+  {"say": "Y alarga el paseo cinco minutos: la pausa sigue siendo tuya.",
+   "caption": "Y *alarga el paseo* cinco minutos: la pausa *sigue siendo tuya.*",
+   "bg": {"spotX": 600, "dark": 0.1},
+   "els": [
+    {"t": "card", "text": "2. Cinco minutos más", "x": 540, "y": 620, "w": 700, "h": 130, "size": 58, "font": "serif", "at": "alarga"},
+    {"t": "card", "text": "la pausa sigue siendo tuya", "x": 540, "y": 790, "w": 820, "h": 140, "size": 54, "color": "gold", "at": "pausa"},
+    {"t": "mime", "x": 300, "y": 1620, "s": 1.1, "who": "ella", "face": "smile", "faceAt": ["tuya", "calm"], "pose": "point"},
+    {"t": "dog", "x": 780, "y": 1560, "s": 0.85, "leash": [-215, -356]}
+   ]},
+  {"say": "Lo que te calmaba era soltar el aire largo, no el humo.",
+   "caption": "Lo que te calmaba era soltar el *aire largo,* no el humo.",
+   "bg": {"spotX": 540, "warm": 1}, "cam": {"z0": 1.0, "z1": 1.08, "cy": 1250},
+   "els": [
+    {"t": "box", "x": 620, "y": 1600, "s": 0.85, "openAt": "largo"},
+    {"t": "mime", "x": 230, "y": 1640, "s": 1.0, "who": "el", "moustache": true, "face": "serious", "faceAt": ["largo", "smile"], "pose": "rest", "poseAt": ["largo", "hold"]},
+    {"t": "dog", "x": 900, "y": 1560, "s": 0.55, "flip": true}
+   ]},
+  {"say": "Valkyra: su orificio calibrado te marca esa calada larga, sin humo.",
+   "caption": "*Valkyra:* su orificio calibrado te marca esa *calada larga,* sin humo.",
+   "bg": {"spotX": 540, "warm": 1}, "cam": {"z0": 1.25, "z1": 1.35, "cy": 1180},
+   "els": [
+    {"t": "mime", "x": 460, "y": 1640, "s": 1.25, "who": "el", "moustache": true, "face": "calm", "pose": "lips", "glow": 1},
+    {"t": "dog", "x": 760, "y": 1560, "s": 0.6, "flip": true}
+   ]},
+  {"say": "Síguenos y mándaselo a quien saca al perro con el piti.",
+   "caption": "Síguenos y *mándaselo* a quien saca al perro con el piti.",
+   "bg": {"spotX": 540, "warm": 1, "dark": 0.35},
+   "els": [
+    {"t": "pendant", "x": 540, "y": 600, "s": 1.0},
+    {"t": "big", "text": "Valkyra", "x": 540, "y": 1000, "size": 150},
+    {"t": "cta", "x": 540, "y": 1170, "items": [{"text": "Síguenos", "at": "Síguenos"}, {"text": "Compártelo", "at": "mándaselo"}]}
+   ]}
+ ],
+ "caption": "Domingo por la mañana: bajas a sacar al perro con la correa en una mano y el piti en la otra 🐕🚬 No lo pide el cuerpo: lo pide la calle vacía y el aire de la mañana. Truco de hoy: sal solo con llaves, correa y bolsitas; el tabaco se queda en casa. Y alarga el paseo cinco minutos: la pausa sigue siendo tuya. Lo que te calmaba era soltar el aire largo de la calada, no el humo. Valkyra tiene un orificio calibrado que te marca ese ritmo largo, sin humo, para encontrar la calma con tu propia respiración (en el perfil). ¿Tu perro también te ha visto fumar en cada paseo? Cuéntalo aquí y mándaselo a quien lo esté dejando 👇",
+ "hashtags": ["#dejardefumar", "#sintabaco", "#ganasdefumar", "#domingo", "#perros", "#valkyra"],
+ "cover": {"title": ["El piti", "de sacar", "al *perro*"], "t": 1.0},
+ "tiktok_title": "El piti de sacar al perro: el error del domingo"
+}

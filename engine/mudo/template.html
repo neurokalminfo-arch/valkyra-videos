@@ -144,6 +144,17 @@ function bag(ctx, e, t) { ctx.save(); ctx.translate(e.x, e.y); ctx.scale(e.s || 
   ctx.fillStyle = '#6e6e6e'; ctx.beginPath(); ctx.arc(-40, -250, 36, 0, 6.28); ctx.fill();
   ctx.fillStyle = '#8c8880'; ctx.beginPath(); ctx.moveTo(-110, -240); ctx.lineTo(110, -240); ctx.lineTo(120, 0); ctx.lineTo(-120, 0); ctx.closePath(); ctx.fill(); ctx.fillStyle = '#76726b'; ctx.fillRect(-110, -240, 220, 22);
   ctx.strokeStyle = '#4a4740'; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(-60, -200); ctx.lineTo(-64, -20); ctx.moveTo(60, -200); ctx.lineTo(64, -20); ctx.stroke(); ctx.restore(); }
+function dog(ctx, e, t) { ctx.save(); ctx.translate(e.x, e.y); ctx.scale(e.s || 1, e.s || 1); if (e.flip) ctx.scale(-1, 1); const wag = Math.sin(t * 9) * .45, bob = Math.abs(Math.sin(t * 3)) * 3;
+  if (e.leash) { ctx.strokeStyle = '#bdbdbd'; ctx.lineWidth = 6; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(90, -250); ctx.quadraticCurveTo((90 + e.leash[0]) / 2, Math.max(-250, e.leash[1]) + 80, e.leash[0], e.leash[1]); ctx.stroke(); }
+  ctx.save(); ctx.translate(-150, -190); ctx.rotate(-.6 + wag); ctx.strokeStyle = '#7a7a7a'; ctx.lineWidth = 22; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(0, 0); ctx.quadraticCurveTo(-30, -50, -10, -100); ctx.stroke(); ctx.restore();
+  ctx.fillStyle = '#5e5e5e'; for (const [x, k] of [[-110, 0], [-60, 1], [60, 1], [110, 0]]) { ctx.fillStyle = k ? '#4a4a4a' : '#6a6a6a'; ctx.fillRect(x - 16, -150, 32, 150); ctx.beginPath(); ctx.ellipse(x + 8, -6, 26, 12, 0, 0, 6.28); ctx.fill(); }
+  ctx.fillStyle = '#7a7a7a'; ctx.beginPath(); ctx.ellipse(0, -190 - bob, 170, 80, 0, 0, 6.28); ctx.fill(); ctx.fillStyle = '#d8d6d0'; ctx.beginPath(); ctx.ellipse(-30, -230 - bob, 60, 30, -.1, 0, 6.28); ctx.fill();
+  ctx.save(); ctx.translate(140, -270 - bob); ctx.fillStyle = '#7a7a7a'; ctx.beginPath(); ctx.ellipse(-10, 40, 50, 70, .5, 0, 6.28); ctx.fill(); ctx.beginPath(); ctx.arc(10, -20, 66, 0, 6.28); ctx.fill(); ctx.beginPath(); ctx.ellipse(70, 0, 50, 34, .1, 0, 6.28); ctx.fill();
+  ctx.fillStyle = '#d8d6d0'; ctx.beginPath(); ctx.ellipse(76, 12, 36, 20, .1, 0, 6.28); ctx.fill(); ctx.fillStyle = '#111'; ctx.beginPath(); ctx.arc(116, -4, 13, 0, 6.28); ctx.fill(); ctx.beginPath(); ctx.arc(32, -36, 9, 0, 6.28); ctx.fill();
+  ctx.fillStyle = '#3e3e3e'; ctx.save(); ctx.translate(-30, -50); ctx.rotate(.35 + Math.sin(t * 2) * .06); ctx.beginPath(); ctx.ellipse(0, 40, 26, 58, 0, 0, 6.28); ctx.fill(); ctx.restore();
+  ctx.fillStyle = '#c94a3a'; ctx.beginPath(); ctx.ellipse(70, 40, 12, 18 + Math.sin(t * 6) * 3, 0, 0, 6.28); ctx.fill();
+  ctx.strokeStyle = '#1a1a1a'; ctx.lineWidth = 14; ctx.beginPath(); ctx.arc(-14, 30, 52, .9, 2.4); ctx.stroke(); ctx.restore();
+  ctx.restore(); }
 // ---------- carteles ----------
 function frameBox(ctx, x, y, w, h, a = 1) { ctx.save(); ctx.globalAlpha *= a; ctx.fillStyle = 'rgba(8,8,8,.94)'; ctx.fillRect(x, y, w, h); ctx.strokeStyle = 'rgba(230,226,216,.85)'; ctx.lineWidth = 3; ctx.strokeRect(x + 10, y + 10, w - 20, h - 20); ctx.lineWidth = 1.5; ctx.strokeRect(x + 18, y + 18, w - 36, h - 36);
   ctx.beginPath(); for (const [cx, cy, dx, dy] of [[x + 18, y + 18, 1, 1], [x + w - 18, y + 18, -1, 1], [x + 18, y + h - 18, 1, -1], [x + w - 18, y + h - 18, -1, -1]]) { ctx.moveTo(cx, cy + dy * 40); ctx.lineTo(cx + dx * 40, cy); } ctx.stroke(); ctx.restore(); }
@@ -174,7 +185,7 @@ function drawEls(ctx, i, t) { const sc = SC[i]; const cdy = cardShift(sc); (sc.e
   if (e.moveTo && e.moveAt !== undefined) { const m = eIO(clamp((t - wordT(i, e.moveAt)) / .7)); pe.x = lerp(e.x, e.moveTo[0], m); pe.y = lerp(e.y, e.moveTo[1], m); }
   ctx.save(); ctx.globalAlpha = e.at !== undefined && ['card', 'big', 'cta', 'pendant'].indexOf(e.t) < 0 ? eOut(q) : 1;
   if (e.t === 'mime') { const g = e.glowAt !== undefined ? clamp((t - wordT(i, e.glowAt)) / .6) : (e.glow ?? 0); mime(ctx, pe, t, g); }
-  else if (e.t === 'cig') cig(ctx, pe, t); else if (e.t === 'box') box(ctx, pe, t, i); else if (e.t === 'cup') cup(ctx, pe, t); else if (e.t === 'clock') clock(ctx, pe, t, i); else if (e.t === 'glass') glass(ctx, pe, t); else if (e.t === 'busstop') busstop(ctx, pe, t); else if (e.t === 'door') door(ctx, pe, t); else if (e.t === 'desk') desk(ctx, pe, t, i); else if (e.t === 'stairs') stairs(ctx, pe, t); else if (e.t === 'cart') cart(ctx, pe, t); else if (e.t === 'bag') bag(ctx, pe, t);
+  else if (e.t === 'cig') cig(ctx, pe, t); else if (e.t === 'box') box(ctx, pe, t, i); else if (e.t === 'cup') cup(ctx, pe, t); else if (e.t === 'clock') clock(ctx, pe, t, i); else if (e.t === 'glass') glass(ctx, pe, t); else if (e.t === 'busstop') busstop(ctx, pe, t); else if (e.t === 'door') door(ctx, pe, t); else if (e.t === 'desk') desk(ctx, pe, t, i); else if (e.t === 'stairs') stairs(ctx, pe, t); else if (e.t === 'cart') cart(ctx, pe, t); else if (e.t === 'bag') bag(ctx, pe, t); else if (e.t === 'dog') dog(ctx, pe, t);
   else if (e.t === 'pendant') pendantBig(ctx, e, t, i); else if (e.t === 'card') card(ctx, e, t, i); else if (e.t === 'big') bigText(ctx, e, t, i); else if (e.t === 'cta') ctaEl(ctx, e, t, i);
   ctx.restore(); }); }
 function drawScene(ctx, i, t) { const sc = SC[i], bg = sc.bg || {}; const st = T.scenes[i].start, en = T.scenes[i].end, c = sc.cam || {}; const p = eIO(clamp((t - st) / Math.max(.1, en - st)));
