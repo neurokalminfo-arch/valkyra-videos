@@ -1,0 +1,404 @@
+{
+ "account": "calma",
+ "target": "instagram-neurokalm",
+ "style": "libreta",
+ "topic": "Variación 1 del ganador (estructura «Tu cigarro más difícil no es el de X: es el de Y»): el cigarro de después de cenar en casa, con el plato vacío; no es el tabaco, es que la cena no tiene final; plan de 3 pasos: 1) recoge la mesa nada más acabar, 2) lávate los dientes ya, aunque sea pronto, 3) si aprietan, lo que calmaba era la calada larga, no el humo; Valkyra (orificio calibrado) marca esa calada larga sin humo",
+ "pillar": "truco",
+ "hook": "contraintuitivo",
+ "cta": "guardar",
+ "scenes": [
+  {
+   "say": "Tu cigarro más difícil no es el del café.",
+   "head": "Tu cigarro más difícil no es el del ~café.~",
+   "instant": true,
+   "els": [
+    {
+     "t": "mug",
+     "x": 330,
+     "y": 1000,
+     "s": 1.0,
+     "face": "sly",
+     "faceAt": [
+      "café",
+      "o"
+     ]
+    },
+    {
+     "t": "cross",
+     "x": 330,
+     "y": 1000,
+     "s": 1.1,
+     "at": "café"
+    },
+    {
+     "t": "cig",
+     "x": 720,
+     "y": 1060,
+     "s": 0.95,
+     "rot": 8,
+     "lit": true,
+     "arms": "wave",
+     "face": "sly"
+    },
+    {
+     "t": "note",
+     "text": "el del café",
+     "x": 330,
+     "y": 700,
+     "rot": -5,
+     "size": 64,
+     "at": "café"
+    }
+   ]
+  },
+  {
+   "say": "Es el de después de cenar, con el plato vacío.",
+   "head": "Es el de *después de cenar,* con el plato vacío.",
+   "els": [
+    {
+     "t": "moon",
+     "x": 740,
+     "y": 720,
+     "s": 0.55,
+     "face": "calm"
+    },
+    {
+     "t": "table",
+     "x": 500,
+     "y": 1250,
+     "w": 780
+    },
+    {
+     "t": "plate",
+     "x": 420,
+     "y": 1170,
+     "s": 1.15,
+     "face": "flat",
+     "at": "plato",
+     "faceAt": [
+      "vacío",
+      "sad"
+     ]
+    },
+    {
+     "t": "cig",
+     "x": 780,
+     "y": 1130,
+     "s": 0.55,
+     "lying": true,
+     "face": "sly",
+     "at": "cenar"
+    },
+    {
+     "t": "arrow",
+     "from": [
+      300,
+      760
+     ],
+     "to": [
+      380,
+      1000
+     ],
+     "bend": -40,
+     "dash": true,
+     "at": "cenar"
+    },
+    {
+     "t": "note",
+     "text": "22:00",
+     "x": 290,
+     "y": 720,
+     "color": "red",
+     "rot": -6,
+     "size": 70,
+     "at": "cenar"
+    }
+   ]
+  },
+  {
+   "say": "No es el tabaco: es que la cena no tiene final.",
+   "head": "No es ~el tabaco:~ es que la cena *no tiene final.*",
+   "els": [
+    {
+     "t": "table",
+     "x": 480,
+     "y": 1250,
+     "w": 760
+    },
+    {
+     "t": "plate",
+     "x": 330,
+     "y": 1170,
+     "s": 0.9,
+     "face": "worry"
+    },
+    {
+     "t": "glass",
+     "x": 640,
+     "y": 1110,
+     "s": 0.75,
+     "face": "flat"
+    },
+    {
+     "t": "marks",
+     "text": "??",
+     "x": 470,
+     "y": 900,
+     "at": "final"
+    },
+    {
+     "t": "big",
+     "text": "¿FIN?",
+     "x": 480,
+     "y": 720,
+     "size": 130,
+     "at": "final"
+    }
+   ]
+  },
+  {
+   "say": "Hoy prueba esto. Uno: recoge la mesa nada más acabar.",
+   "head": "*Hoy* prueba esto. *Uno:* recoge la mesa nada más acabar.",
+   "els": [
+    {
+     "t": "sticky",
+     "text": "prueba\nesto:",
+     "x": 280,
+     "y": 720,
+     "w": 260,
+     "h": 180,
+     "size": 56,
+     "at": "prueba"
+    },
+    {
+     "t": "big",
+     "text": "1",
+     "x": 700,
+     "y": 730,
+     "size": 170,
+     "at": "Uno"
+    },
+    {
+     "t": "table",
+     "x": 420,
+     "y": 1200,
+     "w": 560
+    },
+    {
+     "t": "plate",
+     "x": 400,
+     "y": 1120,
+     "s": 1.0,
+     "face": "smile",
+     "at": "recoge",
+     "exit": "más"
+    },
+    {
+     "t": "arrow",
+     "from": [
+      560,
+      1060
+     ],
+     "to": [
+      860,
+      1010
+     ],
+     "bend": -40,
+     "color": "blue",
+     "at": "mesa"
+    },
+    {
+     "t": "note",
+     "text": "¡fuera de la mesa!",
+     "x": 620,
+     "y": 900,
+     "color": "blue",
+     "rot": -3,
+     "size": 60,
+     "at": "recoge"
+    }
+   ]
+  },
+  {
+   "say": "Dos: lávate los dientes ya, aunque sea pronto.",
+   "head": "*Dos:* lávate los dientes *ya,* aunque sea pronto.",
+   "els": [
+    {
+     "t": "big",
+     "text": "2",
+     "x": 260,
+     "y": 730,
+     "size": 170,
+     "at": "Dos"
+    },
+    {
+     "t": "brush",
+     "x": 520,
+     "y": 1100,
+     "s": 0.95,
+     "rot": 10,
+     "face": "smile",
+     "foam": true,
+     "scrub": true,
+     "at": "dientes"
+    },
+    {
+     "t": "note",
+     "text": "la cena, cerrada",
+     "x": 600,
+     "y": 740,
+     "color": "blue",
+     "rot": -5,
+     "size": 60,
+     "at": "ya"
+    },
+    {
+     "t": "ring",
+     "x": 600,
+     "y": 740,
+     "w": 420,
+     "h": 100,
+     "at": "pronto",
+     "dur": 0.35
+    }
+   ]
+  },
+  {
+   "say": "Tres: si aprietan, lo que calmaba era la calada larga.",
+   "head": "*Tres:* si aprietan, lo que calmaba era *la calada larga.*",
+   "els": [
+    {
+     "t": "big",
+     "text": "3",
+     "x": 260,
+     "y": 730,
+     "size": 170,
+     "at": "Tres"
+    },
+    {
+     "t": "pendant",
+     "x": 300,
+     "y": 1100,
+     "s": 1.0,
+     "rot": -12,
+     "face": "calm",
+     "at": "calmaba"
+    },
+    {
+     "t": "sticky",
+     "text": "1 recoge la mesa\n2 dientes ya\n3 calada larga",
+     "x": 650,
+     "y": 1080,
+     "w": 440,
+     "h": 300,
+     "size": 56,
+     "rot": 3,
+     "at": "aprietan"
+    },
+    {
+     "t": "arrow",
+     "from": [
+      400,
+      900
+     ],
+     "to": [
+      560,
+      850
+     ],
+     "bend": -40,
+     "color": "gold",
+     "at": "larga"
+    },
+    {
+     "t": "note",
+     "text": "aire largo",
+     "x": 640,
+     "y": 760,
+     "color": "gold",
+     "rot": -4,
+     "size": 62,
+     "at": "larga"
+    }
+   ]
+  },
+  {
+   "say": "Ese gesto puede ser Valkyra: la calada larga, sin humo.",
+   "head": "Ese gesto puede ser *Valkyra:* la calada larga, sin humo.",
+   "els": [
+    {
+     "t": "hand",
+     "x": 540,
+     "y": 1000,
+     "s": 1.1,
+     "face": "calm",
+     "hold": "lips",
+     "glow": true
+    },
+    {
+     "t": "big",
+     "text": "Valkyra",
+     "x": 500,
+     "y": 1300,
+     "size": 130,
+     "color": "gold",
+     "at": "Valkyra"
+    }
+   ]
+  },
+  {
+   "say": "Síguenos y guárdalo para esta noche, después de cenar.",
+   "head": "Síguenos y *guárdalo* para esta noche, después de cenar.",
+   "els": [
+    {
+     "t": "cta",
+     "x": 500,
+     "y": 700,
+     "items": [
+      {
+       "text": "+ Síguenos",
+       "at": "Síguenos"
+      },
+      {
+       "text": "Guárdalo",
+       "at": "guárdalo"
+      }
+     ]
+    },
+    {
+     "t": "plate",
+     "x": 300,
+     "y": 1220,
+     "s": 0.55,
+     "face": "smile"
+    },
+    {
+     "t": "brush",
+     "x": 700,
+     "y": 1200,
+     "s": 0.5,
+     "rot": 12,
+     "face": "smile"
+    }
+   ]
+  }
+ ],
+ "caption": "Te has hecho a la idea de que el cigarro difícil es el del café… y luego llega la cena 🍽️🚬 Plato vacío, la tele de fondo y la mano que se va sola al tabaco. No es el tabaco: es que la cena no tiene final. Hoy prueba este plan de 3 pasos: 1️⃣ recoge la mesa nada más acabar, 2️⃣ lávate los dientes ya, aunque sea pronto (la cena queda cerrada), 3️⃣ si aprietan las ganas, recuerda que lo que te calmaba era la calada larga, no el humo. Valkyra, con su orificio calibrado, te marca esa calada larga sin humo (lo tienes en el perfil). Guárdalo para esta noche. ¿Cuál es tu cigarro más difícil del día? 👇",
+ "hashtags": [
+  "#dejardefumar",
+  "#sintabaco",
+  "#ganasdefumar",
+  "#despuesdecenar",
+  "#calma",
+  "#valkyra"
+ ],
+ "cover": {
+  "title": [
+   "Tu cigarro",
+   "más difícil:",
+   "*después*",
+   "*de cenar*"
+  ],
+  "t": 4.8
+ },
+ "tiktok_title": "Tu cigarro más difícil: después de cenar"
+}
