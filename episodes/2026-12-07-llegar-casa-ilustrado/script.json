@@ -1,0 +1,420 @@
+{
+ "account": "calma",
+ "target": "tiktok-calma.valkyra",
+ "slot": "pm",
+ "format": "A",
+ "style": "ilustrado",
+ "topic": "El cigarro de llegar a casa después del trabajo (lunes por la tarde, en el recibidor): no lo pide el cuerpo, lo pide la cabeza que aún va a mil y necesita aterrizar; plan de 3 pasos: 1) zapatos fuera y abrigo colgado, 2) un vaso de agua, 3) cinco minutos sentada sin móvil; si aprietan, lo que calmaba era soltar el aire largo, no el humo: el colgante de Valkyra, con su orificio calibrado, marca esa calada larga sin humo; hueles a casa, no a tabaco",
+ "pillar": "truco",
+ "hook": "contraintuitivo",
+ "cta": "compartir",
+ "scenes": [
+  {
+   "say": "Llegas a casa y no es el cuerpo el que te pide un cigarro.",
+   "caption": "Llegas a casa y no es el cuerpo el que te pide un *cigarro.*",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "cx": 540,
+    "cy": 1200
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 520,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#5B6FA8",
+     "hairC": "#6A3A22",
+     "face": "flat",
+     "faceAt": [
+      "cigarro",
+      "worry"
+     ],
+     "look": 1
+    },
+    {
+     "t": "thought",
+     "x": 800,
+     "y": 860,
+     "s": 0.85
+    }
+   ],
+   "bg": {
+    "type": "hall"
+   }
+  },
+  {
+   "say": "Es tu cabeza, que aún va a mil y necesita aterrizar.",
+   "caption": "Es tu cabeza, que aún va *a mil* y necesita *aterrizar.*",
+   "cam": {
+    "z0": 1.35,
+    "z1": 1.45,
+    "cx0": 500,
+    "cx1": 540,
+    "cy": 1230
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 520,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#5B6FA8",
+     "hairC": "#6A3A22",
+     "face": "worry",
+     "faceAt": [
+      "aterrizar",
+      "calm"
+     ],
+     "look": -1
+    }
+   ],
+   "bg": {
+    "type": "hall"
+   }
+  },
+  {
+   "say": "Plan de hoy, en tres pasos. Uno: zapatos fuera y abrigo colgado.",
+   "caption": "Plan de hoy, en tres pasos. Uno: *zapatos fuera* y *abrigo colgado.*",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "cx0": 520,
+    "cx1": 580,
+    "cy": 1150
+   },
+   "els": [
+    {
+     "t": "coat",
+     "x": 813,
+     "y": 690,
+     "s": 0.8,
+     "color": "#C99A3E",
+     "scarf": "#B04A44",
+     "at": "abrigo"
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 520,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#5B6FA8",
+     "hairC": "#6A3A22",
+     "face": "calm",
+     "faceAt": [
+      "zapatos",
+      "smile"
+     ]
+    },
+    {
+     "t": "shoes",
+     "x": 330,
+     "y": 1700,
+     "s": 0.9,
+     "color": "#2C2230",
+     "at": "zapatos"
+    },
+    {
+     "t": "text",
+     "text": "plan de hoy",
+     "x": 540,
+     "y": 420,
+     "size": 90,
+     "at": "Plan"
+    }
+   ],
+   "bg": {
+    "type": "hall"
+   }
+  },
+  {
+   "say": "Dos: un vaso de agua. Tres: cinco minutos sentada, sin móvil.",
+   "caption": "Dos: un *vaso de agua.* Tres: cinco minutos sentada, *sin móvil.*",
+   "cam": {
+    "z0": 1.12,
+    "z1": 1.18,
+    "cx0": 560,
+    "cx1": 620,
+    "cy": 1250
+   },
+   "els": [
+    {
+     "t": "coat",
+     "x": 813,
+     "y": 690,
+     "s": 0.8,
+     "color": "#C99A3E",
+     "scarf": "#B04A44"
+    },
+    {
+     "t": "shoes",
+     "x": 330,
+     "y": 1700,
+     "s": 0.9,
+     "color": "#2C2230"
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 520,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#5B6FA8",
+     "hairC": "#6A3A22",
+     "face": "smile",
+     "faceAt": [
+      "sentada",
+      "calm"
+     ],
+     "collar": true
+    },
+    {
+     "t": "bench",
+     "x": 520,
+     "y": 1560,
+     "w": 600,
+     "color": "#5E7F6E"
+    },
+    {
+     "t": "glass",
+     "x": 760,
+     "y": 1218,
+     "s": 1.0,
+     "at": "vaso"
+    },
+    {
+     "t": "phone",
+     "x": 920,
+     "y": 1206,
+     "down": true,
+     "at": "móvil"
+    }
+   ],
+   "bg": {
+    "type": "hall"
+   }
+  },
+  {
+   "say": "Y si aun así aprietan: lo que calmaba era soltar el aire largo.",
+   "caption": "Y si aun así aprietan: lo que calmaba era *soltar el aire largo.*",
+   "cam": {
+    "z0": 1.55,
+    "z1": 1.65,
+    "cx": 520,
+    "cy": 1260
+   },
+   "els": [
+    {
+     "t": "coat",
+     "x": 813,
+     "y": 690,
+     "s": 0.8,
+     "color": "#C99A3E",
+     "scarf": "#B04A44"
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 520,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#5B6FA8",
+     "hairC": "#6A3A22",
+     "face": "worry",
+     "faceAt": [
+      "calmaba",
+      "calm"
+     ],
+     "collar": true
+    },
+    {
+     "t": "bench",
+     "x": 520,
+     "y": 1560,
+     "w": 600,
+     "color": "#5E7F6E"
+    }
+   ],
+   "bg": {
+    "type": "hall"
+   }
+  },
+  {
+   "say": "Colgante a los labios: su orificio marca esa calada, sin humo.",
+   "caption": "*Colgante* a los labios: su orificio marca esa calada, *sin humo.*",
+   "cam": {
+    "z0": 1.75,
+    "z1": 1.88,
+    "cx": 530,
+    "cy": 1260
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 520,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#5B6FA8",
+     "hairC": "#6A3A22",
+     "face": "calm",
+     "pose": "hold",
+     "poseAt": [
+      "labios",
+      "lips"
+     ],
+     "collar": true,
+     "glowAt": "Colgante"
+    },
+    {
+     "t": "bench",
+     "x": 520,
+     "y": 1560,
+     "w": 600,
+     "color": "#5E7F6E"
+    },
+    {
+     "t": "breath",
+     "x": 585,
+     "y": 1235,
+     "at": "orificio"
+    }
+   ],
+   "bg": {
+    "type": "hall"
+   }
+  },
+  {
+   "say": "Ya estás en casa. Y hueles a casa, no a tabaco.",
+   "caption": "Ya estás en casa. Y hueles *a casa,* no a tabaco.",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "cx": 540,
+    "cy": 1160
+   },
+   "els": [
+    {
+     "t": "coat",
+     "x": 813,
+     "y": 690,
+     "s": 0.8,
+     "color": "#C99A3E",
+     "scarf": "#B04A44"
+    },
+    {
+     "t": "shoes",
+     "x": 330,
+     "y": 1700,
+     "s": 0.9,
+     "color": "#2C2230"
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 520,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#5B6FA8",
+     "hairC": "#6A3A22",
+     "face": "calm",
+     "collar": true,
+     "glow": 0.6
+    },
+    {
+     "t": "bench",
+     "x": 520,
+     "y": 1560,
+     "w": 600,
+     "color": "#5E7F6E"
+    },
+    {
+     "t": "glass",
+     "x": 760,
+     "y": 1218
+    },
+    {
+     "t": "phone",
+     "x": 920,
+     "y": 1206,
+     "down": true
+    },
+    {
+     "t": "heart",
+     "x": 760,
+     "y": 900,
+     "s": 1.0,
+     "at": "hueles"
+    }
+   ],
+   "bg": {
+    "type": "hall"
+   }
+  },
+  {
+   "say": "Valkyra. Síguenos y mándaselo a quien llega a casa a mil.",
+   "caption": "Valkyra. Síguenos y *mándaselo* a quien llega a casa a mil.",
+   "bg": {
+    "type": "end"
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.03,
+    "cx": 540,
+    "cy": 1000
+   },
+   "els": [
+    {
+     "t": "pendant",
+     "x": 540,
+     "y": 470,
+     "s": 1.0
+    },
+    {
+     "t": "text",
+     "text": "Valkyra",
+     "x": 540,
+     "y": 900,
+     "size": 130,
+     "color": "gold"
+    },
+    {
+     "t": "pill",
+     "text": "SÍGUENOS",
+     "x": 540,
+     "y": 1040,
+     "fill": "line",
+     "at": "Síguenos"
+    },
+    {
+     "t": "pill",
+     "text": "COMPÁRTELO",
+     "x": 540,
+     "y": 1150,
+     "at": "mándaselo"
+    }
+   ]
+  }
+ ],
+ "caption": "Llegas a casa, sueltas el bolso y lo primero que busca la mano es un cigarro 🏠 Pero no es el cuerpo el que te lo pide: es tu cabeza, que todavía va a mil y necesita aterrizar. Plan de hoy, en tres pasos: 1) zapatos fuera y abrigo colgado, 2) un vaso de agua, 3) cinco minutos sentada, sin móvil. Si aun así aprietan las ganas, recuerda que lo que te calmaba era soltar el aire largo, no el humo: el colgante de Valkyra tiene un orificio calibrado que, al llevarlo a los labios, te marca esa calada larga sin humo. Ya estás en casa ✨ Mándaselo a quien llega a casa a mil. ¿Qué es lo primero que haces tú al llegar?",
+ "hashtags": [
+  "#dejardefumar",
+  "#sintabaco",
+  "#llegaracasa",
+  "#despuesdeltrabajo",
+  "#calma",
+  "#valkyra"
+ ],
+ "cover": {
+  "title": [
+   "Al llegar a casa,",
+   "¿un *cigarro?*"
+  ],
+  "t": 1.6
+ },
+ "tiktok_title": "El cigarro de llegar a casa"
+}
