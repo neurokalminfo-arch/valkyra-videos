@@ -1,0 +1,74 @@
+{
+ "account": "oficial",
+ "target": "tiktok-valkyra.oficial",
+ "style": "mudo",
+ "topic": "El piti de las doce, antes de comer: no son ganas de fumar, es hambre (llevas desde el café sin comer y el humo no llena); al dejarlo es normal tener más hambre; plan de tres pasos: 1) a las once y media algo sano para picar, 2) un vaso de agua, 3) si aprietan las ganas, recuerda que te calmaba la calada larga, no el humo: Valkyra, con su orificio calibrado, te marca esa calada larga sin humo",
+ "pillar": "truco",
+ "hook": "contraintuitivo",
+ "cta": "guardar",
+ "scenes": [
+  {"say": "El piti de las doce no es ganas de fumar: es hambre.",
+   "caption": "El *piti* de las doce no es ganas de fumar: es *hambre.*",
+   "instant": true, "bg": {"spotX": 520}, "cam": {"z0": 1.0, "z1": 1.07, "cy": 1180},
+   "els": [
+    {"t": "clock", "x": 800, "y": 1560, "s": 0.95, "ringAt": "doce", "ringFor": 1.4},
+    {"t": "mime", "x": 420, "y": 1620, "s": 1.1, "who": "el", "moustache": true, "face": "o", "faceAt": ["hambre", "serious"], "pose": "rest", "poseAt": ["hambre", "up"]},
+    {"t": "cig", "x": 150, "y": 1600, "s": 0.6, "face": "sly", "at": "piti"}
+   ]},
+  {"say": "Llevas desde el café sin comer nada, y el humo no te llena.",
+   "caption": "Llevas desde el *café* sin comer nada, y el *humo* no te llena.",
+   "bg": {"spotX": 600, "dark": 0.15},
+   "els": [
+    {"t": "card", "text": "desde el café: nada", "x": 540, "y": 620, "w": 640, "h": 130, "size": 58, "at": "café"},
+    {"t": "card", "text": "el humo no llena", "x": 540, "y": 790, "w": 600, "h": 130, "size": 58, "color": "gold", "at": "humo"},
+    {"t": "cup", "x": 230, "y": 1560, "s": 0.8},
+    {"t": "mime", "x": 560, "y": 1620, "s": 1.1, "who": "ella", "face": "sad", "pose": "rest"},
+    {"t": "cig", "x": 860, "y": 1600, "s": 0.65, "face": "happy", "faceAt": ["humo", "scared"]}
+   ]},
+  {"say": "Al dejarlo, es normal tener más hambre. Plan de tres pasos:",
+   "caption": "Al dejarlo, es *normal* tener más hambre. Plan de *tres pasos:*",
+   "bg": {"spotX": 480}, "cam": {"z0": 1.0, "z1": 1.05},
+   "els": [
+    {"t": "card", "text": "más hambre = normal", "x": 540, "y": 640, "w": 680, "h": 140, "size": 60, "font": "serif", "at": "normal"},
+    {"t": "mime", "x": 330, "y": 1620, "s": 1.1, "who": "el", "moustache": true, "face": "calm", "faceAt": ["plan", "smile"], "pose": "rest", "poseAt": ["plan", "wave"]},
+    {"t": "snack", "x": 760, "y": 1560, "s": 0.9, "at": "plan"}
+   ]},
+  {"say": "Uno: a las once y media, algo sano para picar. Dos: un vaso de agua.",
+   "caption": "*Uno:* a las once y media, algo sano para picar. *Dos:* un vaso de agua.",
+   "bg": {"spotX": 560, "dark": 0.1},
+   "els": [
+    {"t": "card", "text": "1. A las 11:30, algo sano", "x": 540, "y": 620, "w": 800, "h": 140, "size": 56, "font": "serif", "at": "Uno"},
+    {"t": "card", "text": "2. Un vaso de agua", "x": 540, "y": 790, "w": 640, "h": 130, "size": 58, "font": "serif", "color": "gold", "at": "Dos"},
+    {"t": "snack", "x": 330, "y": 1560, "s": 0.9},
+    {"t": "mime", "x": 700, "y": 1620, "s": 1.1, "who": "ella", "face": "smile", "pose": "point", "poseAt": ["Dos", "up"]},
+    {"t": "cig", "x": 920, "y": 1600, "s": 0.55, "face": "angry", "exit": "agua"}
+   ]},
+  {"say": "Tres: si aprietan las ganas, te calmaba la calada larga, no el humo.",
+   "caption": "*Tres:* si aprietan las ganas, te calmaba la *calada larga,* no el humo.",
+   "bg": {"spotX": 540, "warm": 1}, "cam": {"z0": 1.0, "z1": 1.04},
+   "els": [
+    {"t": "card", "text": "3. La calada larga", "x": 540, "y": 640, "w": 640, "h": 130, "size": 58, "font": "serif", "color": "gold", "at": "Tres"},
+    {"t": "box", "x": 640, "y": 1600, "s": 0.85, "openAt": "calada"},
+    {"t": "mime", "x": 290, "y": 1640, "s": 1.0, "who": "el", "moustache": true, "face": "serious", "faceAt": ["calada", "smile"], "pose": "rest", "poseAt": ["calada", "hold"]}
+   ]},
+  {"say": "Valkyra: su orificio calibrado te marca esa calada larga, sin humo.",
+   "caption": "*Valkyra:* su orificio calibrado te marca esa *calada larga,* sin humo.",
+   "bg": {"spotX": 540, "warm": 1}, "cam": {"z0": 1.25, "z1": 1.35, "cy": 1180},
+   "els": [
+    {"t": "mime", "x": 420, "y": 1640, "s": 1.25, "who": "ella", "face": "calm", "pose": "lips", "glow": 1},
+    {"t": "snack", "x": 800, "y": 1560, "s": 0.7}
+   ]},
+  {"say": "Síguenos y guárdalo para mañana a las doce.",
+   "caption": "Síguenos y *guárdalo* para mañana a las doce.",
+   "bg": {"spotX": 540, "warm": 1, "dark": 0.35},
+   "els": [
+    {"t": "pendant", "x": 540, "y": 600, "s": 1.0},
+    {"t": "big", "text": "Valkyra", "x": 540, "y": 1000, "size": 150},
+    {"t": "cta", "x": 540, "y": 1170, "items": [{"text": "Síguenos", "at": "Síguenos"}, {"text": "Guárdalo", "at": "guárdalo"}]}
+   ]}
+ ],
+ "caption": "Son las doce, llevas desde el café sin comer nada y la mano ya busca el piti 🕛🚬 No son ganas de fumar: es hambre, y el humo no te llena. Al dejarlo es normal tener más hambre, así que hoy, plan de tres pasos: 1) a las once y media, algo sano para picar; 2) un vaso de agua; 3) si aun así aprietan las ganas, recuerda que lo que te calmaba era la calada larga, no el humo. Valkyra tiene un orificio calibrado que te marca ese ritmo largo, sin humo, para encontrar la calma con tu propia respiración (en el perfil). ¿Cuál es tu piti de media mañana? Guárdalo para mañana 👇",
+ "hashtags": ["#dejardefumar", "#sintabaco", "#ganasdefumar", "#lunes", "#trucos", "#valkyra"],
+ "cover": {"title": ["El piti de", "las doce", "es *hambre*"], "t": 1.0},
+ "tiktok_title": "El piti de las doce no es ganas de fumar: es hambre"
+}
