@@ -1,0 +1,325 @@
+{
+ "type": "carrusel",
+ "style": "ilustrado",
+ "lang": "it",
+ "source": "2026-12-07-llegar-casa-ilustrado",
+ "topic": "[IT] Carosello: la sigaretta di quando torni a casa dal lavoro. Storia in prima persona: non era il corpo, era la testa ancora a mille che doveva atterrare; trucco in tre passi: scarpe via e cappotto appeso, un bicchiere d'acqua, cinque minuti seduta senza telefono; se stringe, ciondolo alle labbra (foro calibrato) e torna il fiato lungo del tiro senza fumo; sapere di casa, non di sigarette; Valkyra nel link in bio",
+ "hook": "frase-identificacion",
+ "slides": [
+  {
+   "bg": {
+    "type": "hall"
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.0,
+    "cx": 540,
+    "cy": 1200
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 520,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#5B6FA8",
+     "hairC": "#6A3A22",
+     "face": "worry",
+     "look": 1
+    },
+    {
+     "t": "thought",
+     "x": 800,
+     "y": 860,
+     "s": 0.85
+    },
+    {
+     "t": "text",
+     "text": "La sigaretta\ndi quando torno",
+     "x": 520,
+     "y": 440,
+     "size": 96
+    }
+   ],
+   "caption": "Rientro a casa, poso la borsa… e la mano cerca subito una *sigaretta.*"
+  },
+  {
+   "bg": {
+    "type": "hall"
+   },
+   "cam": {
+    "z0": 1.4,
+    "z1": 1.4,
+    "cx": 520,
+    "cy": 1230
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 520,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#5B6FA8",
+     "hairC": "#6A3A22",
+     "face": "worry",
+     "look": -1
+    }
+   ],
+   "caption": "Non era il corpo a chiederla. Era la *testa,* ancora a mille."
+  },
+  {
+   "bg": {
+    "type": "hall"
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.0,
+    "cx": 550,
+    "cy": 1150
+   },
+   "els": [
+    {
+     "t": "coat",
+     "x": 813,
+     "y": 690,
+     "s": 0.8,
+     "color": "#C99A3E",
+     "scarf": "#B04A44"
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 520,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#5B6FA8",
+     "hairC": "#6A3A22",
+     "face": "smile"
+    },
+    {
+     "t": "shoes",
+     "x": 330,
+     "y": 1700,
+     "s": 0.9,
+     "color": "#2C2230"
+    },
+    {
+     "t": "text",
+     "text": "prima di tutto",
+     "x": 540,
+     "y": 420,
+     "size": 90
+    }
+   ],
+   "caption": "Ora appena entro: *scarpe via* e cappotto appeso. Sono a casa."
+  },
+  {
+   "bg": {
+    "type": "hall"
+   },
+   "cam": {
+    "z0": 1.15,
+    "z1": 1.15,
+    "cx": 590,
+    "cy": 1250
+   },
+   "els": [
+    {
+     "t": "coat",
+     "x": 813,
+     "y": 690,
+     "s": 0.8,
+     "color": "#C99A3E",
+     "scarf": "#B04A44"
+    },
+    {
+     "t": "shoes",
+     "x": 330,
+     "y": 1700,
+     "s": 0.9,
+     "color": "#2C2230"
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 520,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#5B6FA8",
+     "hairC": "#6A3A22",
+     "face": "calm",
+     "collar": true
+    },
+    {
+     "t": "bench",
+     "x": 520,
+     "y": 1560,
+     "w": 600,
+     "color": "#5E7F6E"
+    },
+    {
+     "t": "glass",
+     "x": 760,
+     "y": 1218,
+     "s": 1.0
+    },
+    {
+     "t": "phone",
+     "x": 920,
+     "y": 1206,
+     "down": true
+    }
+   ],
+   "caption": "Poi un *bicchiere d'acqua* e cinque minuti seduta, *senza telefono.*"
+  },
+  {
+   "bg": {
+    "type": "hall"
+   },
+   "cam": {
+    "z0": 1.8,
+    "z1": 1.8,
+    "cx": 530,
+    "cy": 1260
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 520,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#5B6FA8",
+     "hairC": "#6A3A22",
+     "face": "calm",
+     "pose": "lips",
+     "collar": true,
+     "glow": 1
+    },
+    {
+     "t": "bench",
+     "x": 520,
+     "y": 1560,
+     "w": 600,
+     "color": "#5E7F6E"
+    },
+    {
+     "t": "breath",
+     "x": 585,
+     "y": 1235
+    }
+   ],
+   "caption": "Se stringe: *ciondolo* alle labbra. Il suo foro ridà il fiato lungo di un tiro."
+  },
+  {
+   "bg": {
+    "type": "hall"
+   },
+   "cam": {
+    "z0": 1.03,
+    "z1": 1.03,
+    "cx": 540,
+    "cy": 1160
+   },
+   "els": [
+    {
+     "t": "coat",
+     "x": 813,
+     "y": 690,
+     "s": 0.8,
+     "color": "#C99A3E",
+     "scarf": "#B04A44"
+    },
+    {
+     "t": "shoes",
+     "x": 330,
+     "y": 1700,
+     "s": 0.9,
+     "color": "#2C2230"
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 520,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#5B6FA8",
+     "hairC": "#6A3A22",
+     "face": "smile",
+     "collar": true,
+     "glow": 0.6
+    },
+    {
+     "t": "bench",
+     "x": 520,
+     "y": 1560,
+     "w": 600,
+     "color": "#5E7F6E"
+    },
+    {
+     "t": "glass",
+     "x": 760,
+     "y": 1218,
+     "s": 1.0
+    },
+    {
+     "t": "phone",
+     "x": 920,
+     "y": 1206,
+     "down": true
+    },
+    {
+     "t": "heart",
+     "x": 760,
+     "y": 900,
+     "s": 1.0
+    }
+   ],
+   "caption": "Era quel fiato a calmarmi, non il fumo. E ora so di *casa,* non di sigarette."
+  },
+  {
+   "bg": {
+    "type": "end"
+   },
+   "cam": {
+    "z0": 1,
+    "z1": 1
+   },
+   "els": [
+    {
+     "t": "pendant",
+     "x": 540,
+     "y": 470,
+     "s": 1.0
+    },
+    {
+     "t": "text",
+     "text": "Valkyra",
+     "x": 540,
+     "y": 900,
+     "size": 130,
+     "color": "gold"
+    },
+    {
+     "t": "pill",
+     "text": "LINK IN BIO",
+     "x": 540,
+     "y": 1050
+    }
+   ],
+   "caption": "Se ti va di averla con te quando rientri, *Valkyra* è nel link in bio."
+  }
+ ],
+ "caption": "Per anni, appena rientravo dal lavoro, posavo la borsa e la mano cercava subito una sigaretta 🏠 Pensavo fosse il corpo a chiederla. In realtà era la testa: ancora a mille, aveva bisogno di atterrare. Ora, appena entro, faccio tre cose: scarpe via e cappotto appeso, un bicchiere d'acqua, cinque minuti seduta senza telefono. E se la voglia stringe lo stesso, porto il ciondolo alle labbra: il suo foro calibrato ridà al respiro il ritmo lungo di un tiro, senza fumo. Perché a calmarmi era quel fiato lungo, non il fumo 💛 E adesso, quando mi abbracciano, so di casa e non di sigarette. Se ti va di averla con te quando rientri, Valkyra è nel link in bio. E tu, qual è la prima cosa che fai quando torni a casa?",
+ "hashtags": [
+  "#smetteredifumare",
+  "#senzafumo",
+  "#vogliadifumare",
+  "#tornareacasa",
+  "#calma",
+  "#valkyra"
+ ],
+ "tiktok_title": "La sigaretta di quando torno a casa"
+}
