@@ -1,0 +1,349 @@
+{
+ "account": "calma",
+ "target": "instagram-neurokalm",
+ "style": "libreta",
+ "topic": "El cigarro de cuando te atascas con una tarea en casa (tarde, teletrabajo, estudio o papeleo en el portátil): la tarea no avanza y la mano va sola al tabaco; no te pide nicotina, te pide salir del atasco; truco de hoy: levántate y abre la ventana un minuto y, al volver, apunta en un pósit solo el siguiente paso (uno, pequeño); si aprietan, lo que calmaba era la calada larga, no el humo; Valkyra (orificio calibrado) te marca esa calada larga sin humo",
+ "pillar": "truco",
+ "hook": "pregunta",
+ "cta": "compartir",
+ "scenes": [
+  {
+   "say": "¿Te atascas con algo y sales a fumar un cigarro?",
+   "head": "¿Te atascas con algo y sales a *fumar un cigarro?*",
+   "instant": true,
+   "els": [
+    {
+     "t": "laptop",
+     "x": 400,
+     "y": 1220,
+     "s": 0.95,
+     "face": "worry",
+     "stuck": true
+    },
+    {
+     "t": "cig",
+     "x": 800,
+     "y": 1000,
+     "s": 0.8,
+     "rot": 10,
+     "lit": true,
+     "arms": "wave",
+     "face": "sly"
+    },
+    {
+     "t": "note",
+     "text": "atascada...",
+     "x": 360,
+     "y": 720,
+     "color": "blue",
+     "rot": -5,
+     "size": 64,
+     "at": "atascas"
+    },
+    {
+     "t": "arrow",
+     "from": [
+      560,
+      760
+     ],
+     "to": [
+      720,
+      830
+     ],
+     "bend": -30,
+     "dash": true,
+     "at": "fumar"
+    }
+   ]
+  },
+  {
+   "say": "La tarea no avanza y la mano va sola al tabaco.",
+   "head": "La tarea *no avanza* y la mano va sola al tabaco.",
+   "els": [
+    {
+     "t": "laptop",
+     "x": 380,
+     "y": 1240,
+     "s": 0.85,
+     "face": "sad",
+     "stuck": true
+    },
+    {
+     "t": "note",
+     "text": "16:40",
+     "x": 300,
+     "y": 720,
+     "color": "red",
+     "rot": -6,
+     "size": 72,
+     "at": "tarea"
+    },
+    {
+     "t": "marks",
+     "text": "??",
+     "x": 560,
+     "y": 760,
+     "at": "avanza"
+    },
+    {
+     "t": "cig",
+     "x": 790,
+     "y": 1060,
+     "s": 0.7,
+     "rot": -8,
+     "face": "sly",
+     "at": "mano"
+    },
+    {
+     "t": "arrow",
+     "from": [
+      600,
+      1000
+     ],
+     "to": [
+      720,
+      960
+     ],
+     "bend": -30,
+     "color": "red",
+     "at": "sola"
+    }
+   ]
+  },
+  {
+   "say": "No te pide nicotina: te pide salir del atasco.",
+   "head": "No te pide ~nicotina:~ te pide *salir del atasco.*",
+   "els": [
+    {
+     "t": "cig",
+     "x": 280,
+     "y": 1060,
+     "s": 0.65,
+     "rot": -6,
+     "face": "o"
+    },
+    {
+     "t": "cross",
+     "x": 280,
+     "y": 1060,
+     "s": 1.0,
+     "at": "nicotina"
+    },
+    {
+     "t": "laptop",
+     "x": 640,
+     "y": 1260,
+     "s": 0.7,
+     "face": "worry",
+     "stuck": true
+    },
+    {
+     "t": "big",
+     "text": "pausa",
+     "x": 620,
+     "y": 760,
+     "size": 130,
+     "at": "salir"
+    }
+   ]
+  },
+  {
+   "say": "Hoy prueba esto: levántate y abre la ventana un minuto.",
+   "head": "*Hoy prueba esto:* levántate y abre la ventana un minuto.",
+   "els": [
+    {
+     "t": "sticky",
+     "text": "prueba\nesto:",
+     "x": 270,
+     "y": 730,
+     "w": 260,
+     "h": 180,
+     "size": 56,
+     "at": "prueba"
+    },
+    {
+     "t": "window",
+     "x": 560,
+     "y": 1110,
+     "s": 0.85,
+     "face": "smile",
+     "at": "ventana"
+    },
+    {
+     "t": "note",
+     "text": "1 minuto",
+     "x": 690,
+     "y": 720,
+     "color": "blue",
+     "rot": -4,
+     "size": 64,
+     "at": "minuto"
+    }
+   ]
+  },
+  {
+   "say": "Al volver, apunta en un pósit solo el siguiente paso.",
+   "head": "Al volver, apunta en un pósit *solo el siguiente paso.*",
+   "els": [
+    {
+     "t": "laptop",
+     "x": 400,
+     "y": 1250,
+     "s": 0.8,
+     "face": "smile",
+     "done": true,
+     "at": "volver"
+    },
+    {
+     "t": "sticky",
+     "text": "siguiente\npaso:\nsolo uno",
+     "x": 720,
+     "y": 820,
+     "w": 300,
+     "h": 250,
+     "size": 54,
+     "rot": 4,
+     "at": "pósit"
+    },
+    {
+     "t": "note",
+     "text": "pequeño",
+     "x": 300,
+     "y": 740,
+     "color": "blue",
+     "rot": -6,
+     "size": 62,
+     "at": "siguiente"
+    }
+   ]
+  },
+  {
+   "say": "Y si aprietan, lo que calmaba era la calada larga.",
+   "head": "Y si aprietan, lo que calmaba era *la calada larga.*",
+   "els": [
+    {
+     "t": "pendant",
+     "x": 320,
+     "y": 1100,
+     "s": 1.0,
+     "rot": -12,
+     "face": "calm",
+     "at": "calmaba"
+    },
+    {
+     "t": "arrow",
+     "from": [
+      420,
+      900
+     ],
+     "to": [
+      580,
+      840
+     ],
+     "bend": -40,
+     "color": "gold",
+     "at": "larga"
+    },
+    {
+     "t": "note",
+     "text": "aire largo",
+     "x": 660,
+     "y": 760,
+     "color": "gold",
+     "rot": -4,
+     "size": 64,
+     "at": "larga"
+    },
+    {
+     "t": "note",
+     "text": "no el humo",
+     "x": 680,
+     "y": 1150,
+     "color": "red",
+     "rot": 3,
+     "size": 60,
+     "at": "larga"
+    }
+   ]
+  },
+  {
+   "say": "Ese gesto puede ser Valkyra: la calada larga, sin humo.",
+   "head": "Ese gesto puede ser *Valkyra:* la calada larga, sin humo.",
+   "els": [
+    {
+     "t": "hand",
+     "x": 540,
+     "y": 1000,
+     "s": 1.1,
+     "face": "calm",
+     "hold": "lips",
+     "glow": true
+    },
+    {
+     "t": "big",
+     "text": "Valkyra",
+     "x": 500,
+     "y": 1300,
+     "size": 130,
+     "color": "gold",
+     "at": "Valkyra"
+    }
+   ]
+  },
+  {
+   "say": "Síguenos y mándaselo a quien se atasca y sale a fumar.",
+   "head": "Síguenos y *mándaselo* a quien se atasca y sale a fumar.",
+   "els": [
+    {
+     "t": "cta",
+     "x": 500,
+     "y": 700,
+     "items": [
+      {
+       "text": "+ Síguenos",
+       "at": "Síguenos"
+      },
+      {
+       "text": "Compártelo",
+       "at": "mándaselo"
+      }
+     ]
+    },
+    {
+     "t": "laptop",
+     "x": 330,
+     "y": 1290,
+     "s": 0.5,
+     "face": "smile",
+     "done": true
+    },
+    {
+     "t": "pendant",
+     "x": 740,
+     "y": 1220,
+     "s": 0.6,
+     "rot": 10,
+     "face": "smile"
+    }
+   ]
+  }
+ ],
+ "caption": "Estás con algo que no sale (un informe, papeleo, estudiar…) y lo primero que pide la mano es salir a fumar 💻🚬 No te pide nicotina: te pide salir del atasco. Hoy prueba esto: levántate y abre la ventana un minuto y, al volver, apunta en un pósit solo el siguiente paso, uno y pequeño. Y si aprietan las ganas, recuerda que lo que te calmaba era la calada larga, no el humo. Valkyra, con su orificio calibrado, te marca esa calada larga sin humo cuando vas a mil (lo tienes en el perfil). Mándaselo a quien se atasca y sale a fumar. ¿Qué tarea te hace buscar el tabaco? 👇",
+ "hashtags": [
+  "#dejardefumar",
+  "#sintabaco",
+  "#ganasdefumar",
+  "#teletrabajo",
+  "#calma",
+  "#valkyra"
+ ],
+ "cover": {
+  "title": [
+   "¿Te atascas",
+   "y sales a",
+   "*fumar?*"
+  ],
+  "t": 2.6
+ },
+ "tiktok_title": "¿Te atascas y sales a fumar?"
+}

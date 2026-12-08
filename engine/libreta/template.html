@@ -211,7 +211,17 @@ function brush(ctx, e, t) { ctx.save(); ctx.translate(e.x, e.y + Math.sin(t * 2.
   const paste = () => { ctx.beginPath(); ctx.moveTo(-34, -262); ctx.bezierCurveTo(-30, -300, 0, -285, 5, -305); ctx.bezierCurveTo(15, -285, 40, -300, 36, -262); ctx.closePath(); }; fillPath(ctx, paste, '#BFE6D2'); ctx.strokeStyle = '#E0553A'; ctx.lineWidth = 5; ctx.beginPath(); ctx.moveTo(-20, -272); ctx.quadraticCurveTo(0, -282, 22, -272); ctx.stroke(); inkStroke(ctx, paste, 3.5);
   if (e.foam) { ctx.fillStyle = 'rgba(255,255,255,.95)'; ctx.strokeStyle = 'rgba(70,120,190,.7)'; ctx.lineWidth = 3; const r = rng(7); for (let k = 0; k < 7; k++) { const a = r() * 6.28, ph = (t * .6 + k / 7) % 1; const bx = Math.cos(a) * 70 + (r() - .5) * 40, by = -230 - ph * 160, rr = 10 + r() * 14; ctx.globalAlpha = 1 - ph; ctx.beginPath(); ctx.arc(bx, by, rr, 0, 6.28); ctx.fill(); ctx.stroke(); } ctx.globalAlpha = 1; }
   ctx.fillStyle = C.white; ctx.beginPath(); ctx.ellipse(0, 170, 46, 52, 0, 0, 6.28); ctx.fill(); face(ctx, 0, 168, .95, e.face || 'smile', t); ctx.restore(); }
-const DRAW = { cig, mug, plate, hand, pendant, moon, door, shoes, phone, clock, car, light, glass, window: window_, tv, mandarin, remote, kettle, brush };
+function laptop(ctx, e, t) { ctx.save(); ctx.translate(e.x, e.y); ctx.rotate((e.rot || 0) * Math.PI / 180); ctx.scale(e.s || 1, e.s || 1);
+  const lid = () => { ctx.beginPath(); ctx.roundRect(-230, -330, 460, 300, 22); }; fillPath(ctx, lid, C.white); hatch(ctx, lid, -230, -330, 230, -30, 16, 'rgba(42,42,44,.22)'); inkStroke(ctx, lid, 6);
+  const scr = () => { ctx.beginPath(); ctx.roundRect(-205, -308, 410, 254, 12); }; fillPath(ctx, scr, '#DCE8F5'); inkStroke(ctx, scr, 3.5);
+  ctx.strokeStyle = 'rgba(42,42,44,.28)'; ctx.lineWidth = 5; ctx.lineCap = 'round'; for (const [yy, ww] of [[-280, 300], [-262, 240], [-244, 280]]) { ctx.beginPath(); ctx.moveTo(-180, yy); ctx.lineTo(-180 + ww, yy); ctx.stroke(); }
+  if ((t % 1) < .5) { ctx.fillStyle = C.ink; ctx.fillRect(110, -254, 5, 22); }
+  if (e.stuck) { ctx.save(); ctx.translate(150, -110); ctx.rotate(t * 5); for (let k = 0; k < 8; k++) { ctx.globalAlpha = .15 + k * .1; ctx.fillStyle = C.blue; ctx.beginPath(); ctx.arc(Math.cos(k * .785) * 24, Math.sin(k * .785) * 24, 6, 0, 6.28); ctx.fill(); } ctx.restore(); ctx.globalAlpha = 1; }
+  if (e.done) { ctx.strokeStyle = '#3E9A5A'; ctx.lineWidth = 9; ctx.beginPath(); ctx.moveTo(128, -112); ctx.lineTo(146, -92); ctx.lineTo(178, -132); ctx.stroke(); }
+  const base = () => { ctx.beginPath(); ctx.moveTo(-250, -30); ctx.lineTo(250, -30); ctx.lineTo(290, 40); ctx.quadraticCurveTo(0, 56, -290, 40); ctx.closePath(); }; fillPath(ctx, base, C.white); inkStroke(ctx, base, 5);
+  ctx.strokeStyle = 'rgba(42,42,44,.4)'; ctx.lineWidth = 2.5; for (let r = 0; r < 3; r++) for (let k = -6; k <= 6; k++) { const yy = -20 + r * 15, xx = k * (32 + r * 2); ctx.strokeRect(xx - 11, yy, 22, 9); }
+  face(ctx, -40, -150, 1.3, e.face || 'smile', t); ctx.restore(); }
+const DRAW = { cig, mug, plate, hand, pendant, moon, door, shoes, phone, clock, car, light, glass, window: window_, tv, mandarin, remote, kettle, brush, laptop };
 function drawEls(ctx, i, t) { const sc = SC[i]; (sc.els || []).forEach(e => {
   if (DRAW[e.t]) { const ta = e.at !== undefined ? wordT(i, e.at) : -99; const p = clamp((t - ta) / .3); if (p <= 0) return; const pe = { ...e }; if (e.faceAt && t >= wordT(i, e.faceAt[0])) pe.face = e.faceAt[1]; if (e.holdAt && t >= wordT(i, e.holdAt[0])) pe.hold = e.holdAt[1]; if (e.onAt && t >= wordT(i, e.onAt[0])) pe.on = e.onAt[1];
     if (e.exit !== undefined) { const q = clamp((t - wordT(i, e.exit)) / .5); pe.x = e.x + eIO(q) * 900; pe.rot = (e.rot || 0) + q * 60; }
