@@ -1,0 +1,74 @@
+{
+ "account": "oficial",
+ "target": "tiktok-valkyra.oficial",
+ "style": "mudo",
+ "topic": "El piti del correo que te agobia a media mañana (las diez, en el curro): lo lees y la mano ya busca el tabaco; no te pide un piti, te pide tiempo antes de contestar; las ganas fuertes duran como mucho unos 15 minutos (NHS); plan de tres pasos: 1) cierra el correo, no contestes en caliente, 2) levántate de la mesa, 3) busca la calada larga (lo que te calmaba, no el humo): Valkyra, con su orificio calibrado, te marca esa calada sin humo; luego contestas con la cabeza fría",
+ "pillar": "kit",
+ "hook": "contraintuitivo",
+ "cta": "guardar",
+ "scenes": [
+  {"say": "Ese correo de las diez no te pide un piti: te pide tiempo.",
+   "caption": "Ese *correo* de las diez no te pide un *piti:* te pide *tiempo.*",
+   "instant": true, "bg": {"spotX": 560}, "cam": {"z0": 1.0, "z1": 1.07, "cy": 1180},
+   "els": [
+    {"t": "phone", "x": 790, "y": 1560, "s": 0.95, "buzzAt": "correo", "buzzFor": 1.8},
+    {"t": "mime", "x": 400, "y": 1620, "s": 1.1, "who": "el", "moustache": true, "face": "o", "faceAt": ["tiempo", "serious"], "pose": "rest", "poseAt": ["tiempo", "point"]},
+    {"t": "cig", "x": 140, "y": 1600, "s": 0.6, "face": "sly", "at": "piti"}
+   ]},
+  {"say": "Lo lees, te agobia, y la mano ya busca el tabaco.",
+   "caption": "Lo lees, te *agobia,* y la mano ya busca el *tabaco.*",
+   "bg": {"spotX": 480, "dark": 0.15},
+   "els": [
+    {"t": "card", "text": "te agobia", "x": 540, "y": 620, "w": 480, "h": 130, "size": 60, "at": "agobia"},
+    {"t": "card", "text": "la mano: al tabaco", "x": 540, "y": 790, "w": 640, "h": 130, "size": 58, "color": "gold", "at": "tabaco"},
+    {"t": "desk", "x": 330, "y": 1560, "s": 0.85},
+    {"t": "mime", "x": 640, "y": 1620, "s": 1.1, "who": "ella", "face": "sad", "pose": "rest", "poseAt": ["agobia", "up"]},
+    {"t": "cig", "x": 880, "y": 1600, "s": 0.6, "face": "happy", "at": "tabaco"}
+   ]},
+  {"say": "Las ganas fuertes duran como mucho unos quince minutos, según el NHS.",
+   "caption": "Las ganas fuertes duran como mucho unos *quince minutos,* según el NHS.",
+   "bg": {"spotX": 540}, "cam": {"z0": 1.0, "z1": 1.05},
+   "els": [
+    {"t": "card", "text": "15 minutos", "x": 540, "y": 640, "w": 520, "h": 150, "size": 76, "font": "serif", "color": "gold", "at": "quince"},
+    {"t": "card", "text": "como mucho · NHS", "x": 540, "y": 810, "w": 560, "h": 110, "size": 50, "at": "NHS"},
+    {"t": "mime", "x": 340, "y": 1620, "s": 1.1, "who": "el", "moustache": true, "face": "calm", "faceAt": ["minutos", "smile"], "pose": "rest", "poseAt": ["quince", "wave"]},
+    {"t": "cig", "x": 760, "y": 1600, "s": 0.65, "face": "grumpy", "faceAt": ["minutos", "scared"], "exit": "NHS"}
+   ]},
+  {"say": "Uno: cierra el correo. Dos: levántate de la mesa.",
+   "caption": "*Uno:* cierra el correo. *Dos:* levántate de la mesa.",
+   "bg": {"spotX": 600, "dark": 0.1},
+   "els": [
+    {"t": "card", "text": "1. Cierra el correo", "x": 540, "y": 620, "w": 680, "h": 140, "size": 58, "font": "serif", "at": "Uno"},
+    {"t": "card", "text": "2. Levántate de la mesa", "x": 540, "y": 790, "w": 780, "h": 130, "size": 56, "font": "serif", "color": "gold", "at": "Dos"},
+    {"t": "desk", "x": 300, "y": 1560, "s": 0.85, "tickAt": "cierra"},
+    {"t": "mime", "x": 620, "y": 1620, "s": 1.1, "who": "ella", "face": "serious", "faceAt": ["levántate", "smile"], "pose": "point", "poseAt": ["levántate", "wave"], "moveTo": [800, 1620], "moveAt": "levántate"}
+   ]},
+  {"say": "Tres: busca la calada larga, que era lo que te calmaba, no el humo.",
+   "caption": "*Tres:* busca la *calada larga,* que era lo que te calmaba, no el humo.",
+   "bg": {"spotX": 540, "warm": 1}, "cam": {"z0": 1.0, "z1": 1.04},
+   "els": [
+    {"t": "card", "text": "3. La calada larga", "x": 540, "y": 640, "w": 640, "h": 130, "size": 58, "font": "serif", "color": "gold", "at": "Tres"},
+    {"t": "box", "x": 480, "y": 1600, "s": 0.85, "openAt": "calada"},
+    {"t": "mime", "x": 780, "y": 1640, "s": 1.0, "who": "el", "moustache": true, "face": "o", "faceAt": ["calada", "smile"], "pose": "rest", "poseAt": ["calada", "up"]}
+   ]},
+  {"say": "Con Valkyra, su orificio calibrado te marca esa calada, sin humo.",
+   "caption": "Con *Valkyra,* su orificio calibrado te marca esa *calada,* sin humo.",
+   "bg": {"spotX": 540, "warm": 1}, "cam": {"z0": 1.25, "z1": 1.35, "cy": 1180},
+   "els": [
+    {"t": "mime", "x": 460, "y": 1640, "s": 1.25, "who": "el", "moustache": true, "face": "calm", "pose": "lips", "glow": 1},
+    {"t": "phone", "x": 820, "y": 1560, "s": 0.6}
+   ]},
+  {"say": "Luego contestas, con la cabeza fría. Síguenos y guárdalo.",
+   "caption": "Luego contestas, con la *cabeza fría.* Síguenos y *guárdalo.*",
+   "bg": {"spotX": 540, "warm": 1, "dark": 0.35},
+   "els": [
+    {"t": "pendant", "x": 540, "y": 600, "s": 1.0},
+    {"t": "big", "text": "Valkyra", "x": 540, "y": 1000, "size": 150},
+    {"t": "cta", "x": 540, "y": 1170, "items": [{"text": "Síguenos", "at": "Síguenos"}, {"text": "Guárdalo", "at": "guárdalo"}]}
+   ]}
+ ],
+ "caption": "Las diez de la mañana, abres el correo, algo te agobia y la mano ya va al bolsillo a por el piti 📩🚬 Ese correo no te pide un cigarro: te pide tiempo antes de contestar. Las ganas fuertes de fumar duran como mucho unos 15 minutos (según el NHS), así que hoy, plan de tres pasos: 1) cierra el correo y no contestes en caliente; 2) levántate de la mesa; 3) busca la calada larga, que era lo que de verdad te calmaba, no el humo. Valkyra tiene un orificio calibrado que te marca ese ritmo largo, sin humo, para encontrar la calma con tu propia respiración (en el perfil). Luego contestas con la cabeza fría. ¿Qué correo te hace buscar el piti? Guárdalo para el próximo 👇",
+ "hashtags": ["#dejardefumar", "#sintabaco", "#ganasdefumar", "#trabajo", "#trucos", "#valkyra"],
+ "cover": {"title": ["Ese correo", "no te pide", "un *piti*"], "t": 1.2},
+ "tiktok_title": "Ese correo de las diez no te pide un piti: te pide tiempo"
+}
