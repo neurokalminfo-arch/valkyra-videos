@@ -1,0 +1,800 @@
+{
+ "account": "calma",
+ "target": "tiktok-7796202-it",
+ "slot": "pm",
+ "style": "ilustrado",
+ "lang": "it",
+ "voice_id": "litDcG1avVppv4R90BLu",
+ "voice_settings": {
+  "stability": 0.4,
+  "similarity_boost": 0.8,
+  "style": 0.25,
+  "use_speaker_boost": true,
+  "speed": 0.97
+ },
+ "type": "reel",
+ "source": "2026-12-08-cena-empresa-ilustrado",
+ "topic": "[IT] Storia in prima persona: la cena di Natale con i colleghi, il primo anno senza fumare; tra un piatto e l'altro tutti fuori a fumare e io sola al tavolo; tre cose: frase pronta da casa («No, grazie»), un bicchiere d'acqua in mano, parlare con chi resta; se stringe, mi calmava il tiro lungo, non il fumo: ciondolo alle labbra, foro calibrato che ridà il respiro lungo senza fumo; tornare a casa senza odore di fumo; Valkyra nel link in bio",
+ "pillar": "kit",
+ "hook": "frase-identificacion",
+ "cta": "perfil",
+ "scenes": [
+  {
+   "say": "La cena di Natale con i colleghi, il primo anno senza fumare.",
+   "caption": "La *cena di Natale* con i colleghi, il primo anno senza *fumare.*",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "cx": 540,
+    "cy": 1150
+   },
+   "bg": {
+    "type": "dinner"
+   },
+   "els": [
+    {
+     "t": "chair",
+     "x": 190,
+     "y": 1500,
+     "s": 0.85,
+     "color": "#6B4632"
+    },
+    {
+     "t": "chair",
+     "x": 900,
+     "y": 1500,
+     "s": 0.85,
+     "color": "#6B4632"
+    },
+    {
+     "t": "chair",
+     "x": 540,
+     "y": 1520,
+     "s": 1.0,
+     "color": "#6B4632"
+    },
+    {
+     "t": "person",
+     "who": "el",
+     "x": 190,
+     "y": 1690,
+     "s": 0.85,
+     "top": "#3F5F8A",
+     "face": "smile",
+     "look": 1
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 900,
+     "y": 1690,
+     "s": 0.85,
+     "top": "#8A6BA8",
+     "hairC": "#8A4A2A",
+     "face": "smile",
+     "look": -1
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 540,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#C0603E",
+     "hairC": "#2E2320",
+     "face": "smile",
+     "faceAt": [
+      "fumare",
+      "worry"
+     ]
+    },
+    {
+     "t": "dinnertable",
+     "x": 540,
+     "y": 1480,
+     "w": 1300,
+     "cloth": "#7A2C34",
+     "clothD": "#66232B",
+     "runner": "#E2C98E",
+     "plates": [
+      190,
+      540,
+      900
+     ],
+     "candles": [
+      365,
+      715
+     ]
+    },
+    {
+     "t": "thought",
+     "x": 790,
+     "y": 880,
+     "s": 0.75,
+     "at": "fumare"
+    },
+    {
+     "t": "text",
+     "text": "La cena di Natale\nsenza fumare",
+     "x": 540,
+     "y": 400,
+     "size": 84,
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "say": "Tra un piatto e l'altro, tutti fuori a fumare. E io, sola.",
+   "caption": "Tra un piatto e l'altro, tutti *fuori a fumare.* E io, *sola.*",
+   "cam": {
+    "z0": 1.08,
+    "z1": 1.14,
+    "cx": 540,
+    "cy": 1120
+   },
+   "bg": {
+    "type": "dinner"
+   },
+   "els": [
+    {
+     "t": "chair",
+     "x": 190,
+     "y": 1500,
+     "s": 0.85,
+     "color": "#6B4632"
+    },
+    {
+     "t": "chair",
+     "x": 900,
+     "y": 1500,
+     "s": 0.85,
+     "color": "#6B4632"
+    },
+    {
+     "t": "chair",
+     "x": 540,
+     "y": 1520,
+     "s": 1.0,
+     "color": "#6B4632"
+    },
+    {
+     "t": "person",
+     "who": "el",
+     "x": 190,
+     "y": 1690,
+     "s": 0.85,
+     "top": "#3F5F8A",
+     "face": "smile",
+     "look": 1,
+     "outAt": "fuori"
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 900,
+     "y": 1690,
+     "s": 0.85,
+     "top": "#8A6BA8",
+     "hairC": "#8A4A2A",
+     "face": "smile",
+     "look": -1,
+     "outAt": "fuori"
+    },
+    {
+     "t": "smokers",
+     "x": 430,
+     "y": 1040,
+     "s": 0.9,
+     "at": "fumare"
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 540,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#C0603E",
+     "hairC": "#2E2320",
+     "face": "worry",
+     "faceAt": [
+      "sola",
+      "sad"
+     ],
+     "look": -1
+    },
+    {
+     "t": "dinnertable",
+     "x": 540,
+     "y": 1480,
+     "w": 1300,
+     "cloth": "#7A2C34",
+     "clothD": "#66232B",
+     "runner": "#E2C98E",
+     "plates": [
+      190,
+      540,
+      900
+     ],
+     "candles": [
+      365,
+      715
+     ],
+     "napkins": [
+      190,
+      900
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Così mi sono preparata la frase da casa: «No, grazie».",
+   "caption": "Così mi sono preparata *la frase* da casa: «No, *grazie*».",
+   "cam": {
+    "z0": 1.42,
+    "z1": 1.5,
+    "cx": 540,
+    "cy": 1240
+   },
+   "bg": {
+    "type": "dinner"
+   },
+   "els": [
+    {
+     "t": "chair",
+     "x": 190,
+     "y": 1500,
+     "s": 0.85,
+     "color": "#6B4632"
+    },
+    {
+     "t": "chair",
+     "x": 900,
+     "y": 1500,
+     "s": 0.85,
+     "color": "#6B4632"
+    },
+    {
+     "t": "chair",
+     "x": 540,
+     "y": 1520,
+     "s": 1.0,
+     "color": "#6B4632"
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 540,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#C0603E",
+     "hairC": "#2E2320",
+     "face": "calm",
+     "faceAt": [
+      "grazie",
+      "smile"
+     ]
+    },
+    {
+     "t": "dinnertable",
+     "x": 540,
+     "y": 1480,
+     "w": 1300,
+     "cloth": "#7A2C34",
+     "clothD": "#66232B",
+     "runner": "#E2C98E",
+     "plates": [
+      190,
+      540,
+      900
+     ],
+     "candles": [
+      365,
+      715
+     ],
+     "napkins": [
+      190,
+      900
+     ]
+    },
+    {
+     "t": "text",
+     "text": "1 · la mia frase",
+     "x": 540,
+     "y": 400,
+     "size": 84,
+     "color": "gold",
+     "at": "frase"
+    },
+    {
+     "t": "pill",
+     "text": "NO, GRAZIE",
+     "x": 540,
+     "y": 540,
+     "at": "grazie"
+    }
+   ]
+  },
+  {
+   "say": "Un bicchiere d'acqua in mano. E parlavo con chi restava.",
+   "caption": "Un bicchiere d'acqua *in mano.* E parlavo con *chi restava.*",
+   "cam": {
+    "z0": 1.12,
+    "z1": 1.18,
+    "cx0": 560,
+    "cx1": 620,
+    "cy": 1200
+   },
+   "bg": {
+    "type": "dinner"
+   },
+   "els": [
+    {
+     "t": "chair",
+     "x": 190,
+     "y": 1500,
+     "s": 0.85,
+     "color": "#6B4632"
+    },
+    {
+     "t": "chair",
+     "x": 900,
+     "y": 1500,
+     "s": 0.85,
+     "color": "#6B4632"
+    },
+    {
+     "t": "chair",
+     "x": 540,
+     "y": 1520,
+     "s": 1.0,
+     "color": "#6B4632"
+    },
+    {
+     "t": "person",
+     "who": "el",
+     "x": 900,
+     "y": 1690,
+     "s": 0.85,
+     "top": "#4F7A86",
+     "face": "smile",
+     "look": -1,
+     "at": "parlavo"
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 540,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#C0603E",
+     "hairC": "#2E2320",
+     "face": "smile",
+     "faceAt": [
+      "parlavo",
+      "calm"
+     ],
+     "look": 1
+    },
+    {
+     "t": "dinnertable",
+     "x": 540,
+     "y": 1480,
+     "w": 1300,
+     "cloth": "#7A2C34",
+     "clothD": "#66232B",
+     "runner": "#E2C98E",
+     "plates": [
+      190,
+      540,
+      900
+     ],
+     "candles": [
+      365,
+      715
+     ],
+     "napkins": [
+      190
+     ]
+    },
+    {
+     "t": "glass",
+     "x": 700,
+     "y": 1630,
+     "s": 0.85,
+     "at": "mano"
+    },
+    {
+     "t": "text",
+     "text": "2 · qualcosa in mano",
+     "x": 540,
+     "y": 400,
+     "size": 72,
+     "color": "gold",
+     "at": "bicchiere"
+    },
+    {
+     "t": "text",
+     "text": "3 · chi resta",
+     "x": 540,
+     "y": 500,
+     "size": 72,
+     "color": "gold",
+     "at": "chi"
+    }
+   ]
+  },
+  {
+   "say": "Se stringeva, ricordavo: mi calmava il tiro lungo, non il fumo.",
+   "caption": "Se stringeva, ricordavo: mi calmava il *tiro lungo,* non il fumo.",
+   "cam": {
+    "z0": 1.6,
+    "z1": 1.7,
+    "cx": 540,
+    "cy": 1250
+   },
+   "bg": {
+    "type": "dinner"
+   },
+   "els": [
+    {
+     "t": "chair",
+     "x": 540,
+     "y": 1520,
+     "s": 1.0,
+     "color": "#6B4632"
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 540,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#C0603E",
+     "hairC": "#2E2320",
+     "face": "worry",
+     "faceAt": [
+      "tiro",
+      "calm"
+     ],
+     "collar": true
+    },
+    {
+     "t": "dinnertable",
+     "x": 540,
+     "y": 1480,
+     "w": 1300,
+     "cloth": "#7A2C34",
+     "clothD": "#66232B",
+     "runner": "#E2C98E",
+     "plates": [
+      190,
+      540,
+      900
+     ],
+     "candles": [
+      365,
+      715
+     ],
+     "napkins": [
+      190
+     ]
+    },
+    {
+     "t": "glass",
+     "x": 700,
+     "y": 1630,
+     "s": 0.85
+    },
+    {
+     "t": "thought",
+     "x": 770,
+     "y": 1010,
+     "s": 0.55,
+     "at": "stringeva"
+    }
+   ]
+  },
+  {
+   "say": "Il ciondolo alle labbra: il suo foro calibrato…",
+   "caption": "Il *ciondolo* alle labbra: il suo *foro calibrato…*",
+   "cam": {
+    "z0": 1.8,
+    "z1": 1.92,
+    "cx": 550,
+    "cy": 1255
+   },
+   "bg": {
+    "type": "dinner"
+   },
+   "els": [
+    {
+     "t": "chair",
+     "x": 540,
+     "y": 1520,
+     "s": 1.0,
+     "color": "#6B4632"
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 540,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#C0603E",
+     "hairC": "#2E2320",
+     "face": "calm",
+     "pose": "hold",
+     "poseAt": [
+      "labbra",
+      "lips"
+     ],
+     "collar": true,
+     "glowAt": "ciondolo"
+    },
+    {
+     "t": "dinnertable",
+     "x": 540,
+     "y": 1480,
+     "w": 1300,
+     "cloth": "#7A2C34",
+     "clothD": "#66232B",
+     "runner": "#E2C98E",
+     "plates": [
+      190,
+      540,
+      900
+     ],
+     "candles": [
+      365,
+      715
+     ],
+     "napkins": [
+      190
+     ]
+    },
+    {
+     "t": "glass",
+     "x": 700,
+     "y": 1630,
+     "s": 0.85
+    },
+    {
+     "t": "breath",
+     "x": 605,
+     "y": 1235,
+     "at": "foro"
+    }
+   ]
+  },
+  {
+   "say": "…e il respiro tornava lungo da solo. Senza fumo.",
+   "caption": "…e il respiro tornava *lungo* da solo. *Senza fumo.*",
+   "cam": {
+    "z0": 1.92,
+    "z1": 2.0,
+    "cx": 550,
+    "cy": 1255
+   },
+   "bg": {
+    "type": "dinner"
+   },
+   "els": [
+    {
+     "t": "chair",
+     "x": 540,
+     "y": 1520,
+     "s": 1.0,
+     "color": "#6B4632"
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 540,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#C0603E",
+     "hairC": "#2E2320",
+     "face": "calm",
+     "pose": "lips",
+     "collar": true
+    },
+    {
+     "t": "dinnertable",
+     "x": 540,
+     "y": 1480,
+     "w": 1300,
+     "cloth": "#7A2C34",
+     "clothD": "#66232B",
+     "runner": "#E2C98E",
+     "plates": [
+      190,
+      540,
+      900
+     ],
+     "candles": [
+      365,
+      715
+     ],
+     "napkins": [
+      190
+     ]
+    },
+    {
+     "t": "glass",
+     "x": 700,
+     "y": 1630,
+     "s": 0.85
+    },
+    {
+     "t": "breath",
+     "x": 605,
+     "y": 1235
+    }
+   ]
+  },
+  {
+   "say": "Mi sono goduta tutta la cena. E a casa, niente odore di fumo.",
+   "caption": "Mi sono goduta *tutta la cena.* E a casa, niente odore *di fumo.*",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "cx": 540,
+    "cy": 1150
+   },
+   "bg": {
+    "type": "dinner"
+   },
+   "els": [
+    {
+     "t": "chair",
+     "x": 190,
+     "y": 1500,
+     "s": 0.85,
+     "color": "#6B4632"
+    },
+    {
+     "t": "chair",
+     "x": 900,
+     "y": 1500,
+     "s": 0.85,
+     "color": "#6B4632"
+    },
+    {
+     "t": "chair",
+     "x": 540,
+     "y": 1520,
+     "s": 1.0,
+     "color": "#6B4632"
+    },
+    {
+     "t": "person",
+     "who": "el",
+     "x": 190,
+     "y": 1690,
+     "s": 0.85,
+     "top": "#3F5F8A",
+     "face": "smile",
+     "look": 1
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 900,
+     "y": 1690,
+     "s": 0.85,
+     "top": "#8A6BA8",
+     "hairC": "#8A4A2A",
+     "face": "smile",
+     "look": -1
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 540,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#C0603E",
+     "hairC": "#2E2320",
+     "face": "smile",
+     "collar": true,
+     "glow": 0.6
+    },
+    {
+     "t": "dinnertable",
+     "x": 540,
+     "y": 1480,
+     "w": 1300,
+     "cloth": "#7A2C34",
+     "clothD": "#66232B",
+     "runner": "#E2C98E",
+     "plates": [
+      190,
+      540,
+      900
+     ],
+     "candles": [
+      365,
+      715
+     ],
+     "holly": [
+      540
+     ]
+    },
+    {
+     "t": "glass",
+     "x": 700,
+     "y": 1630,
+     "s": 0.85
+    },
+    {
+     "t": "heart",
+     "x": 540,
+     "y": 880,
+     "s": 1.0,
+     "at": "casa"
+    }
+   ]
+  },
+  {
+   "say": "Se ti va di conoscerla, Valkyra è nel link in bio. Seguici.",
+   "caption": "Se ti va di conoscerla, Valkyra è nel *link in bio.* Seguici.",
+   "bg": {
+    "type": "end"
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.03,
+    "cx": 540,
+    "cy": 1000
+   },
+   "els": [
+    {
+     "t": "pendant",
+     "x": 540,
+     "y": 440,
+     "s": 1.0
+    },
+    {
+     "t": "text",
+     "text": "Valkyra",
+     "x": 540,
+     "y": 860,
+     "size": 130,
+     "color": "gold"
+    },
+    {
+     "t": "pill",
+     "text": "LINK IN BIO",
+     "x": 540,
+     "y": 990,
+     "at": "link"
+    },
+    {
+     "t": "pill",
+     "text": "SEGUICI",
+     "x": 540,
+     "y": 1090,
+     "fill": "line",
+     "at": "Seguici"
+    }
+   ]
+  }
+ ],
+ "caption": "La cena di Natale con i colleghi, il mio primo anno senza fumare 🎄 Tra un piatto e l'altro uscivano tutti a fumare e io restavo sola al tavolo con la voglia. Quello che mi ha aiutata: la frase pronta già da casa («No, grazie», così non devi pensarci lì), sempre qualcosa in mano, anche solo un bicchiere d'acqua, e quando escono, sedermi vicino a chi resta e chiacchierare. E quando stringeva, mi ricordavo che a calmarmi non era il fumo ma il tiro lungo. Il ciondolo di Valkyra ha un foro calibrato: lo porti alle labbra e il respiro ritrova quel ritmo lungo, senza fumo. Mi sono goduta la cena intera e sono tornata a casa senza odore di fumo ✨ Salvalo per la tua cena. Tu quando ce l'hai?",
+ "hashtags": [
+  "#smetteredifumare",
+  "#senzafumo",
+  "#vogliadifumare",
+  "#cenaaziendale",
+  "#natale",
+  "#valkyra"
+ ],
+ "cover": {
+  "title": [
+   "Cena di Natale",
+   "*senza fumare*"
+  ],
+  "t": 1.2
+ },
+ "tiktok_title": "La cena di Natale senza fumare"
+}
