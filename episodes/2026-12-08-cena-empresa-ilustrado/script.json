@@ -1,0 +1,724 @@
+{
+ "account": "calma",
+ "target": "tiktok-calma.valkyra",
+ "slot": "pm",
+ "style": "ilustrado",
+ "type": "video",
+ "topic": "La cena de empresa de Navidad sin fumar (diciembre, restaurante de noche): entre plato y plato todos salen a fumar y te quedas sola en la mesa; plan de 3 pasos: 1) decide en casa tu frase («Hoy no, gracias»), 2) algo en la mano (agua o un refresco), 3) cuando salgan, habla con quien se queda; si aprietan, lo que calmaba era la calada larga, no el humo: el colgante de Valkyra, con su orificio calibrado, marca ese ritmo sin humo; disfrutas la cena entera y vuelves sin oler a tabaco",
+ "pillar": "kit",
+ "hook": "lista",
+ "cta": "guardar",
+ "scenes": [
+  {
+   "say": "Tres cosas para la cena de empresa si estás dejando de fumar.",
+   "caption": "Tres cosas para la *cena de empresa* si estás dejando de *fumar.*",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "cx": 540,
+    "cy": 1150
+   },
+   "bg": {
+    "type": "dinner"
+   },
+   "els": [
+    {
+     "t": "chair",
+     "x": 190,
+     "y": 1500,
+     "s": 0.85,
+     "color": "#6B4632"
+    },
+    {
+     "t": "chair",
+     "x": 900,
+     "y": 1500,
+     "s": 0.85,
+     "color": "#6B4632"
+    },
+    {
+     "t": "chair",
+     "x": 540,
+     "y": 1520,
+     "s": 1.0,
+     "color": "#6B4632"
+    },
+    {
+     "t": "person",
+     "who": "el",
+     "x": 190,
+     "y": 1690,
+     "s": 0.85,
+     "top": "#3F5F8A",
+     "face": "smile",
+     "look": 1
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 900,
+     "y": 1690,
+     "s": 0.85,
+     "top": "#8A6BA8",
+     "hairC": "#8A4A2A",
+     "face": "smile",
+     "look": -1
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 540,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#C0603E",
+     "hairC": "#2E2320",
+     "face": "smile",
+     "faceAt": [
+      "fumar",
+      "worry"
+     ]
+    },
+    {
+     "t": "dinnertable",
+     "x": 540,
+     "y": 1480,
+     "w": 1300,
+     "cloth": "#7A2C34",
+     "clothD": "#66232B",
+     "runner": "#E2C98E",
+     "plates": [
+      190,
+      540,
+      900
+     ],
+     "candles": [
+      365,
+      715
+     ]
+    },
+    {
+     "t": "thought",
+     "x": 790,
+     "y": 880,
+     "s": 0.75,
+     "at": "fumar"
+    },
+    {
+     "t": "text",
+     "text": "3 cosas para\nla cena de empresa",
+     "x": 540,
+     "y": 400,
+     "size": 84,
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "say": "Entre plato y plato, todos salen a fumar y tú te quedas sola.",
+   "caption": "Entre plato y plato, todos salen *a fumar* y tú te quedas *sola.*",
+   "cam": {
+    "z0": 1.08,
+    "z1": 1.14,
+    "cx": 540,
+    "cy": 1120
+   },
+   "bg": {
+    "type": "dinner"
+   },
+   "els": [
+    {
+     "t": "chair",
+     "x": 190,
+     "y": 1500,
+     "s": 0.85,
+     "color": "#6B4632"
+    },
+    {
+     "t": "chair",
+     "x": 900,
+     "y": 1500,
+     "s": 0.85,
+     "color": "#6B4632"
+    },
+    {
+     "t": "chair",
+     "x": 540,
+     "y": 1520,
+     "s": 1.0,
+     "color": "#6B4632"
+    },
+    {
+     "t": "person",
+     "who": "el",
+     "x": 190,
+     "y": 1690,
+     "s": 0.85,
+     "top": "#3F5F8A",
+     "face": "smile",
+     "look": 1,
+     "outAt": "salen"
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 900,
+     "y": 1690,
+     "s": 0.85,
+     "top": "#8A6BA8",
+     "hairC": "#8A4A2A",
+     "face": "smile",
+     "look": -1,
+     "outAt": "salen"
+    },
+    {
+     "t": "smokers",
+     "x": 430,
+     "y": 1040,
+     "s": 0.9,
+     "at": "fumar"
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 540,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#C0603E",
+     "hairC": "#2E2320",
+     "face": "worry",
+     "faceAt": [
+      "sola",
+      "sad"
+     ],
+     "look": -1
+    },
+    {
+     "t": "dinnertable",
+     "x": 540,
+     "y": 1480,
+     "w": 1300,
+     "cloth": "#7A2C34",
+     "clothD": "#66232B",
+     "runner": "#E2C98E",
+     "plates": [
+      190,
+      540,
+      900
+     ],
+     "candles": [
+      365,
+      715
+     ],
+     "napkins": [
+      190,
+      900
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Uno: decide en casa tu frase. «Hoy no, gracias».",
+   "caption": "Uno: decide en casa *tu frase.* «Hoy no, *gracias*».",
+   "cam": {
+    "z0": 1.42,
+    "z1": 1.5,
+    "cx": 540,
+    "cy": 1240
+   },
+   "bg": {
+    "type": "dinner"
+   },
+   "els": [
+    {
+     "t": "chair",
+     "x": 190,
+     "y": 1500,
+     "s": 0.85,
+     "color": "#6B4632"
+    },
+    {
+     "t": "chair",
+     "x": 900,
+     "y": 1500,
+     "s": 0.85,
+     "color": "#6B4632"
+    },
+    {
+     "t": "chair",
+     "x": 540,
+     "y": 1520,
+     "s": 1.0,
+     "color": "#6B4632"
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 540,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#C0603E",
+     "hairC": "#2E2320",
+     "face": "calm",
+     "faceAt": [
+      "Hoy",
+      "smile"
+     ]
+    },
+    {
+     "t": "dinnertable",
+     "x": 540,
+     "y": 1480,
+     "w": 1300,
+     "cloth": "#7A2C34",
+     "clothD": "#66232B",
+     "runner": "#E2C98E",
+     "plates": [
+      190,
+      540,
+      900
+     ],
+     "candles": [
+      365,
+      715
+     ],
+     "napkins": [
+      190,
+      900
+     ]
+    },
+    {
+     "t": "text",
+     "text": "1 · tu frase",
+     "x": 540,
+     "y": 400,
+     "size": 84,
+     "color": "gold",
+     "at": "Uno"
+    },
+    {
+     "t": "pill",
+     "text": "HOY NO, GRACIAS",
+     "x": 540,
+     "y": 540,
+     "at": "Hoy"
+    }
+   ]
+  },
+  {
+   "say": "Dos: algo en la mano, agua o un refresco. Tres: habla con quien se queda.",
+   "caption": "Dos: algo *en la mano,* agua o un refresco. Tres: habla con *quien se queda.*",
+   "cam": {
+    "z0": 1.12,
+    "z1": 1.18,
+    "cx0": 560,
+    "cx1": 620,
+    "cy": 1200
+   },
+   "bg": {
+    "type": "dinner"
+   },
+   "els": [
+    {
+     "t": "chair",
+     "x": 190,
+     "y": 1500,
+     "s": 0.85,
+     "color": "#6B4632"
+    },
+    {
+     "t": "chair",
+     "x": 900,
+     "y": 1500,
+     "s": 0.85,
+     "color": "#6B4632"
+    },
+    {
+     "t": "chair",
+     "x": 540,
+     "y": 1520,
+     "s": 1.0,
+     "color": "#6B4632"
+    },
+    {
+     "t": "person",
+     "who": "el",
+     "x": 900,
+     "y": 1690,
+     "s": 0.85,
+     "top": "#4F7A86",
+     "face": "smile",
+     "look": -1,
+     "at": "habla"
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 540,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#C0603E",
+     "hairC": "#2E2320",
+     "face": "smile",
+     "faceAt": [
+      "habla",
+      "calm"
+     ],
+     "look": 1
+    },
+    {
+     "t": "dinnertable",
+     "x": 540,
+     "y": 1480,
+     "w": 1300,
+     "cloth": "#7A2C34",
+     "clothD": "#66232B",
+     "runner": "#E2C98E",
+     "plates": [
+      190,
+      540,
+      900
+     ],
+     "candles": [
+      365,
+      715
+     ],
+     "napkins": [
+      190
+     ]
+    },
+    {
+     "t": "glass",
+     "x": 700,
+     "y": 1630,
+     "s": 0.85,
+     "at": "agua"
+    },
+    {
+     "t": "text",
+     "text": "2 · algo en la mano",
+     "x": 540,
+     "y": 400,
+     "size": 72,
+     "color": "gold",
+     "at": "Dos"
+    },
+    {
+     "t": "text",
+     "text": "3 · quien se queda",
+     "x": 540,
+     "y": 500,
+     "size": 72,
+     "color": "gold",
+     "at": "Tres"
+    }
+   ]
+  },
+  {
+   "say": "Y si aprietan: lo que calmaba era la calada larga, no el humo.",
+   "caption": "Y si aprietan: lo que calmaba era *la calada larga,* no el humo.",
+   "cam": {
+    "z0": 1.6,
+    "z1": 1.7,
+    "cx": 540,
+    "cy": 1250
+   },
+   "bg": {
+    "type": "dinner"
+   },
+   "els": [
+    {
+     "t": "chair",
+     "x": 540,
+     "y": 1520,
+     "s": 1.0,
+     "color": "#6B4632"
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 540,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#C0603E",
+     "hairC": "#2E2320",
+     "face": "worry",
+     "faceAt": [
+      "calada",
+      "calm"
+     ],
+     "collar": true
+    },
+    {
+     "t": "dinnertable",
+     "x": 540,
+     "y": 1480,
+     "w": 1300,
+     "cloth": "#7A2C34",
+     "clothD": "#66232B",
+     "runner": "#E2C98E",
+     "plates": [
+      190,
+      540,
+      900
+     ],
+     "candles": [
+      365,
+      715
+     ],
+     "napkins": [
+      190
+     ]
+    },
+    {
+     "t": "glass",
+     "x": 700,
+     "y": 1630,
+     "s": 0.85
+    },
+    {
+     "t": "thought",
+     "x": 770,
+     "y": 1010,
+     "s": 0.55,
+     "at": "aprietan"
+    }
+   ]
+  },
+  {
+   "say": "Colgante a los labios: su orificio marca ese ritmo, sin humo.",
+   "caption": "*Colgante* a los labios: su orificio marca ese ritmo, *sin humo.*",
+   "cam": {
+    "z0": 1.8,
+    "z1": 1.92,
+    "cx": 550,
+    "cy": 1255
+   },
+   "bg": {
+    "type": "dinner"
+   },
+   "els": [
+    {
+     "t": "chair",
+     "x": 540,
+     "y": 1520,
+     "s": 1.0,
+     "color": "#6B4632"
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 540,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#C0603E",
+     "hairC": "#2E2320",
+     "face": "calm",
+     "pose": "hold",
+     "poseAt": [
+      "labios",
+      "lips"
+     ],
+     "collar": true,
+     "glowAt": "Colgante"
+    },
+    {
+     "t": "dinnertable",
+     "x": 540,
+     "y": 1480,
+     "w": 1300,
+     "cloth": "#7A2C34",
+     "clothD": "#66232B",
+     "runner": "#E2C98E",
+     "plates": [
+      190,
+      540,
+      900
+     ],
+     "candles": [
+      365,
+      715
+     ],
+     "napkins": [
+      190
+     ]
+    },
+    {
+     "t": "glass",
+     "x": 700,
+     "y": 1630,
+     "s": 0.85
+    },
+    {
+     "t": "breath",
+     "x": 605,
+     "y": 1235,
+     "at": "orificio"
+    }
+   ]
+  },
+  {
+   "say": "Disfrutas la cena entera, y vuelves a casa sin oler a tabaco.",
+   "caption": "Disfrutas la *cena entera,* y vuelves a casa sin oler *a tabaco.*",
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "cx": 540,
+    "cy": 1150
+   },
+   "bg": {
+    "type": "dinner"
+   },
+   "els": [
+    {
+     "t": "chair",
+     "x": 190,
+     "y": 1500,
+     "s": 0.85,
+     "color": "#6B4632"
+    },
+    {
+     "t": "chair",
+     "x": 900,
+     "y": 1500,
+     "s": 0.85,
+     "color": "#6B4632"
+    },
+    {
+     "t": "chair",
+     "x": 540,
+     "y": 1520,
+     "s": 1.0,
+     "color": "#6B4632"
+    },
+    {
+     "t": "person",
+     "who": "el",
+     "x": 190,
+     "y": 1690,
+     "s": 0.85,
+     "top": "#3F5F8A",
+     "face": "smile",
+     "look": 1
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 900,
+     "y": 1690,
+     "s": 0.85,
+     "top": "#8A6BA8",
+     "hairC": "#8A4A2A",
+     "face": "smile",
+     "look": -1
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 540,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#C0603E",
+     "hairC": "#2E2320",
+     "face": "smile",
+     "collar": true,
+     "glow": 0.6
+    },
+    {
+     "t": "dinnertable",
+     "x": 540,
+     "y": 1480,
+     "w": 1300,
+     "cloth": "#7A2C34",
+     "clothD": "#66232B",
+     "runner": "#E2C98E",
+     "plates": [
+      190,
+      540,
+      900
+     ],
+     "candles": [
+      365,
+      715
+     ],
+     "holly": [
+      540
+     ]
+    },
+    {
+     "t": "glass",
+     "x": 700,
+     "y": 1630,
+     "s": 0.85
+    },
+    {
+     "t": "heart",
+     "x": 540,
+     "y": 880,
+     "s": 1.0,
+     "at": "vuelves"
+    }
+   ]
+  },
+  {
+   "say": "Valkyra. Síguenos y guárdalo para tu cena de empresa.",
+   "caption": "Valkyra. Síguenos y *guárdalo* para tu cena de empresa.",
+   "bg": {
+    "type": "end"
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.03,
+    "cx": 540,
+    "cy": 1000
+   },
+   "els": [
+    {
+     "t": "pendant",
+     "x": 540,
+     "y": 470,
+     "s": 1.0
+    },
+    {
+     "t": "text",
+     "text": "Valkyra",
+     "x": 540,
+     "y": 900,
+     "size": 130,
+     "color": "gold"
+    },
+    {
+     "t": "pill",
+     "text": "SÍGUENOS",
+     "x": 540,
+     "y": 1040,
+     "fill": "line",
+     "at": "Síguenos"
+    },
+    {
+     "t": "pill",
+     "text": "GUÁRDALO",
+     "x": 540,
+     "y": 1150,
+     "at": "guárdalo"
+    }
+   ]
+  }
+ ],
+ "caption": "La cena de empresa de Navidad: entre plato y plato todos salen a fumar y tú te quedas sola en la mesa con las ganas 🎄 Tres cosas para esa noche: 1) decide en casa tu frase, «Hoy no, gracias», y no tendrás que pensarla allí; 2) ten siempre algo en la mano, agua o un refresco; 3) cuando salgan, cambia de sitio y habla con quien se queda. Si aun así aprietan las ganas, recuerda que lo que te calmaba era la calada larga, no el humo: el colgante de Valkyra tiene un orificio calibrado que, al llevarlo a los labios, te marca ese ritmo sin humo. Disfrutas la cena entera y vuelves a casa sin oler a tabaco ✨ Guárdalo para tu cena de empresa. ¿Cuándo es la tuya?",
+ "hashtags": [
+  "#dejardefumar",
+  "#sintabaco",
+  "#cenadeempresa",
+  "#navidad",
+  "#calma",
+  "#valkyra"
+ ],
+ "cover": {
+  "title": [
+   "Cena de empresa",
+   "*sin fumar*"
+  ],
+  "t": 1.2
+ },
+ "tiktok_title": "Cena de empresa sin fumar"
+}
