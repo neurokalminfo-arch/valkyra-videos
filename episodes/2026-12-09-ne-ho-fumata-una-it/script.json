@@ -1,0 +1,390 @@
+{
+ "type": "carrusel",
+ "style": "ilustrado",
+ "lang": "it",
+ "source": "2026-12-09-si-has-fumado-ilustrado",
+ "topic": "[IT] Carosello: se oggi hai fumato una sigaretta dopo giorni senza. Storia in prima persona: non si torna al giorno 1, è un inciampo e pesa la colpa; tre passi per stasera: contare i giorni già fatti invece del «tanto ormai», buttare il pacchetto senza tenerlo «non si sa mai», scrivere ora, posto e come stavo e avere un piano per quell'ora; a calmare era il tiro lungo, non il fumo: il foro calibrato del ciondolo ridà quel ritmo; domani non riparti da zero; Valkyra nel link in bio",
+ "hook": "contraintuitivo",
+ "pillar": "emocion",
+ "cta": "comentar",
+ "slides": [
+  {
+   "bg": {
+    "type": "park"
+   },
+   "cam": {
+    "z0": 1.25,
+    "z1": 1.25,
+    "cx": 540,
+    "cy": 1250
+   },
+   "els": [
+    {
+     "t": "parkbench",
+     "part": "back",
+     "x": 540,
+     "y": 1560,
+     "w": 760
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 540,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#2F6F6A",
+     "hairC": "#5A3A2A",
+     "face": "worry",
+     "look": -1
+    },
+    {
+     "t": "parkbench",
+     "part": "front",
+     "x": 540,
+     "y": 1560,
+     "w": 760,
+     "legs": "#3A3550"
+    },
+    {
+     "t": "text",
+     "text": "Ne ho fumata una.",
+     "x": 540,
+     "y": 400,
+     "size": 86
+    },
+    {
+     "t": "text",
+     "text": "Non ero al giorno 1.",
+     "x": 540,
+     "y": 510,
+     "size": 96,
+     "color": "gold"
+    }
+   ],
+   "caption": "Se oggi hai fumato una *sigaretta* dopo giorni senza, leggi qui."
+  },
+  {
+   "bg": {
+    "type": "park"
+   },
+   "cam": {
+    "z0": 1.4,
+    "z1": 1.4,
+    "cx": 580,
+    "cy": 1250
+   },
+   "els": [
+    {
+     "t": "parkbench",
+     "part": "back",
+     "x": 540,
+     "y": 1560,
+     "w": 760
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 540,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#2F6F6A",
+     "hairC": "#5A3A2A",
+     "face": "sad",
+     "look": 1
+    },
+    {
+     "t": "parkbench",
+     "part": "front",
+     "x": 540,
+     "y": 1560,
+     "w": 760,
+     "legs": "#3A3550"
+    },
+    {
+     "t": "thought",
+     "x": 770,
+     "y": 1010,
+     "s": 0.75
+    },
+    {
+     "t": "text",
+     "text": "Non è un fallimento:\nè un inciampo",
+     "x": 540,
+     "y": 400,
+     "size": 84,
+     "color": "gold"
+    }
+   ],
+   "caption": "Una sigaretta non cancella i giorni senza *fumo.* Pesa di più la *colpa.*"
+  },
+  {
+   "bg": {
+    "type": "park"
+   },
+   "cam": {
+    "z0": 1.25,
+    "z1": 1.25,
+    "cx": 540,
+    "cy": 1250
+   },
+   "els": [
+    {
+     "t": "parkbench",
+     "part": "back",
+     "x": 540,
+     "y": 1560,
+     "w": 760
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 540,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#2F6F6A",
+     "hairC": "#5A3A2A",
+     "face": "flat"
+    },
+    {
+     "t": "parkbench",
+     "part": "front",
+     "x": 540,
+     "y": 1560,
+     "w": 760,
+     "legs": "#3A3550"
+    },
+    {
+     "t": "calendar",
+     "x": 540,
+     "y": 922,
+     "s": 0.55,
+     "done": 8,
+     "slip": 9,
+     "month": "DICEMBRE"
+    },
+    {
+     "t": "text",
+     "text": "1 · Conta i giorni",
+     "x": 540,
+     "y": 350,
+     "size": 78,
+     "color": "gold"
+    }
+   ],
+   "caption": "Mi dicevo *«tanto ormai…».* Invece ho contato i giorni già fatti."
+  },
+  {
+   "bg": {
+    "type": "park",
+    "lampX": 1010
+   },
+   "cam": {
+    "z0": 1.2,
+    "z1": 1.2,
+    "cx": 600,
+    "cy": 1260
+   },
+   "els": [
+    {
+     "t": "parkbench",
+     "part": "back",
+     "x": 420,
+     "y": 1560,
+     "w": 600
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 420,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#2F6F6A",
+     "hairC": "#5A3A2A",
+     "face": "calm",
+     "look": 1
+    },
+    {
+     "t": "parkbench",
+     "part": "front",
+     "x": 420,
+     "y": 1560,
+     "w": 600,
+     "legs": "#3A3550"
+    },
+    {
+     "t": "parkbin",
+     "x": 810,
+     "y": 1760,
+     "s": 1.15,
+     "pack": true
+    },
+    {
+     "t": "text",
+     "text": "2 · Butta il pacchetto",
+     "x": 540,
+     "y": 360,
+     "size": 78,
+     "color": "gold"
+    }
+   ],
+   "caption": "Poi ho buttato quel che restava del *pacchetto.* Niente «non si sa mai»."
+  },
+  {
+   "bg": {
+    "type": "park"
+   },
+   "cam": {
+    "z0": 1.35,
+    "z1": 1.35,
+    "cx": 560,
+    "cy": 1260
+   },
+   "els": [
+    {
+     "t": "parkbench",
+     "part": "back",
+     "x": 540,
+     "y": 1560,
+     "w": 760
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 540,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#2F6F6A",
+     "hairC": "#5A3A2A",
+     "face": "calm"
+    },
+    {
+     "t": "parkbench",
+     "part": "front",
+     "x": 540,
+     "y": 1560,
+     "w": 760,
+     "legs": "#3A3550"
+    },
+    {
+     "t": "phone",
+     "x": 760,
+     "y": 1180,
+     "s": 0.85
+    },
+    {
+     "t": "text",
+     "text": "3 · Scrivi cos'è successo",
+     "x": 540,
+     "y": 360,
+     "size": 78,
+     "color": "gold"
+    },
+    {
+     "t": "pill",
+     "text": "ORA · POSTO · COME STAVO",
+     "x": 540,
+     "y": 500,
+     "fill": "line"
+    }
+   ],
+   "caption": "Ora, posto, come stavo. Il giorno dopo, a quell'ora, *avevo un piano.*"
+  },
+  {
+   "bg": {
+    "type": "park"
+   },
+   "cam": {
+    "z0": 1.65,
+    "z1": 1.65,
+    "cx": 560,
+    "cy": 1270
+   },
+   "els": [
+    {
+     "t": "parkbench",
+     "part": "back",
+     "x": 540,
+     "y": 1560,
+     "w": 760
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 540,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#2F6F6A",
+     "hairC": "#5A3A2A",
+     "face": "calm",
+     "pose": "lips",
+     "collar": true,
+     "glow": 1
+    },
+    {
+     "t": "parkbench",
+     "part": "front",
+     "x": 540,
+     "y": 1560,
+     "w": 760,
+     "legs": "#3A3550"
+    },
+    {
+     "t": "breath",
+     "x": 600,
+     "y": 1170
+    },
+    {
+     "t": "text",
+     "text": "Mi calmava\nil tiro lungo",
+     "x": 540,
+     "y": 390,
+     "size": 80,
+     "color": "gold"
+    }
+   ],
+   "caption": "Non il fumo. Il foro calibrato del ciondolo ridà quel *ritmo lungo.*"
+  },
+  {
+   "bg": {
+    "type": "end"
+   },
+   "cam": {
+    "z0": 1,
+    "z1": 1
+   },
+   "els": [
+    {
+     "t": "pendant",
+     "x": 540,
+     "y": 470,
+     "s": 1.0
+    },
+    {
+     "t": "text",
+     "text": "Valkyra",
+     "x": 540,
+     "y": 900,
+     "size": 130,
+     "color": "gold"
+    },
+    {
+     "t": "pill",
+     "text": "LINK IN BIO",
+     "x": 540,
+     "y": 1050
+    }
+   ],
+   "caption": "Domani non riparti da zero. Se ti va, *Valkyra* è nel link in bio."
+  }
+ ],
+ "caption": "Qualche settimana fa, dopo giorni senza fumare, una sera ne ho fumata una 🌙 Il primo pensiero è stato: «ecco, tutto da rifare». Non è vero. Una sigaretta è un inciampo, non cancella i giorni che hai già fatto. Quello che pesa davvero è la colpa, e il «tanto ormai…» che ti fa comprare un altro pacchetto. Quella sera ho fatto tre cose: ho contato i giorni che avevo già fatto; ho buttato quello che restava del pacchetto, senza tenerlo «non si sa mai»; e ho scritto l'ora, il posto e come stavo, così il giorno dopo, a quell'ora, avevo un piano. Poi ho capito una cosa: a calmarmi non era il fumo, era il tiro lungo. Ora, quando la voglia stringe, porto il ciondolo alle labbra: il suo foro calibrato riporta il respiro a quel ritmo lungo, senza fumo 💛 Domani non riparti da zero. Se ti va di conoscerla, Valkyra è nel link in bio. E tu, quanti giorni hai già fatto?",
+ "hashtags": [
+  "#smetteredifumare",
+  "#senzafumo",
+  "#vogliadifumare",
+  "#ricaduta",
+  "#calma",
+  "#valkyra"
+ ],
+ "tiktok_title": "Se oggi ne hai fumata una, leggi qui"
+}
