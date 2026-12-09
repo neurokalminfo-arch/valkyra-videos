@@ -172,6 +172,19 @@ function phone(ctx, e, t, i) { const buzz = e.buzzAt !== undefined && t >= wordT
   ctx.fillStyle = '#EDEAE2'; ctx.beginPath(); ctx.arc(80, -410, 34, 0, 6.28); ctx.fill(); ctx.fillStyle = '#151515'; ctx.font = '46px Serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(e.badge || '3', 80, -406);
   if (buzz) { ctx.strokeStyle = 'rgba(240,240,240,.7)'; ctx.lineWidth = 6; ctx.lineCap = 'round'; for (const sx of [-1, 1]) for (let k = 0; k < 3; k++) { const x = sx * (180 + k * 26); ctx.beginPath(); ctx.moveTo(x, -420 + k * 10); ctx.lineTo(x, -300 - k * 10); ctx.stroke(); } }
   ctx.restore(); }
+function windowEl(ctx, e, t, i) { const p = e.openAt !== undefined ? eIO(clamp((t - wordT(i, e.openAt)) / .8)) : (e.open ? 1 : 0); ctx.save(); ctx.translate(e.x, e.y); ctx.scale(e.s || 1, e.s || 1);
+  if (p > 0) { ctx.fillStyle = `rgba(240,236,220,${.13 * p})`; ctx.beginPath(); ctx.moveTo(-160, -370); ctx.lineTo(160, -370); ctx.lineTo(300, 30); ctx.lineTo(-300, 30); ctx.closePath(); ctx.fill(); }
+  ctx.fillStyle = '#1b1b1b'; ctx.beginPath(); ctx.ellipse(0, -8, 120, 16, 0, 0, 6.28); ctx.fill(); ctx.fillStyle = '#2a2a2a'; ctx.fillRect(-12, -340, 24, 332);
+  ctx.fillStyle = '#2e2e2e'; ctx.fillRect(-190, -820, 380, 480); ctx.fillStyle = '#4a4a4a'; ctx.fillRect(-210, -350, 420, 26);
+  const sky = Math.round(26 + 180 * p); ctx.fillStyle = `rgb(${sky},${sky - 2},${sky - 8})`; ctx.fillRect(-160, -790, 320, 420);
+  if (p > 0) { ctx.save(); ctx.beginPath(); ctx.rect(-160, -790, 320, 420); ctx.clip(); ctx.globalAlpha = p; ctx.fillStyle = '#f4f1ea'; ctx.shadowColor = 'rgba(255,255,255,.8)'; ctx.shadowBlur = 40; ctx.beginPath(); ctx.arc(70, -690, 48, 0, 6.28); ctx.fill(); ctx.shadowBlur = 0;
+    ctx.fillStyle = '#e6e2d8'; const cx = -60 + Math.sin(t * .6) * 14; ctx.beginPath(); ctx.ellipse(cx, -560, 70, 22, 0, 0, 6.28); ctx.ellipse(cx + 40, -575, 44, 20, 0, 0, 6.28); ctx.fill();
+    ctx.fillStyle = '#8a8780'; for (const [x, w, h] of [[-160, 70, 90], [-90, 60, 140], [-30, 80, 70], [50, 60, 120], [110, 60, 80]]) ctx.fillRect(x, -370 - h, w, h); ctx.restore(); }
+  ctx.fillStyle = '#2e2e2e'; ctx.fillRect(-7, -790, 14, 420); ctx.fillRect(-160, -587, 320, 14);
+  const sw = 160 * (1 - p); ctx.fillStyle = '#5e5e5e'; ctx.fillRect(-160, -790, sw, 420); ctx.fillRect(160 - sw, -790, sw, 420);
+  if (p > 0) { ctx.fillRect(-190 - 60 * p, -790, 60 * p, 420); ctx.fillRect(190, -790, 60 * p, 420); }
+  ctx.strokeStyle = '#3a3a3a'; ctx.lineWidth = 5; for (let y = -770; y < -380; y += 34) { if (sw > 6) { ctx.beginPath(); ctx.moveTo(-160, y); ctx.lineTo(-160 + sw, y); ctx.moveTo(160 - sw, y); ctx.lineTo(160, y); ctx.stroke(); } if (p > .1) { ctx.beginPath(); ctx.moveTo(-190 - 60 * p, y); ctx.lineTo(-190, y); ctx.moveTo(190, y); ctx.lineTo(190 + 60 * p, y); ctx.stroke(); } }
+  ctx.restore(); }
 // ---------- carteles ----------
 function frameBox(ctx, x, y, w, h, a = 1) { ctx.save(); ctx.globalAlpha *= a; ctx.fillStyle = 'rgba(8,8,8,.94)'; ctx.fillRect(x, y, w, h); ctx.strokeStyle = 'rgba(230,226,216,.85)'; ctx.lineWidth = 3; ctx.strokeRect(x + 10, y + 10, w - 20, h - 20); ctx.lineWidth = 1.5; ctx.strokeRect(x + 18, y + 18, w - 36, h - 36);
   ctx.beginPath(); for (const [cx, cy, dx, dy] of [[x + 18, y + 18, 1, 1], [x + w - 18, y + 18, -1, 1], [x + 18, y + h - 18, 1, -1], [x + w - 18, y + h - 18, -1, -1]]) { ctx.moveTo(cx, cy + dy * 40); ctx.lineTo(cx + dx * 40, cy); } ctx.stroke(); ctx.restore(); }
@@ -202,7 +215,7 @@ function drawEls(ctx, i, t) { const sc = SC[i]; const cdy = cardShift(sc); (sc.e
   if (e.moveTo && e.moveAt !== undefined) { const m = eIO(clamp((t - wordT(i, e.moveAt)) / .7)); pe.x = lerp(e.x, e.moveTo[0], m); pe.y = lerp(e.y, e.moveTo[1], m); }
   ctx.save(); ctx.globalAlpha = e.at !== undefined && ['card', 'big', 'cta', 'pendant'].indexOf(e.t) < 0 ? eOut(q) : 1;
   if (e.t === 'mime') { const g = e.glowAt !== undefined ? clamp((t - wordT(i, e.glowAt)) / .6) : (e.glow ?? 0); mime(ctx, pe, t, g); }
-  else if (e.t === 'cig') cig(ctx, pe, t); else if (e.t === 'box') box(ctx, pe, t, i); else if (e.t === 'cup') cup(ctx, pe, t); else if (e.t === 'clock') clock(ctx, pe, t, i); else if (e.t === 'glass') glass(ctx, pe, t); else if (e.t === 'busstop') busstop(ctx, pe, t); else if (e.t === 'door') door(ctx, pe, t); else if (e.t === 'desk') desk(ctx, pe, t, i); else if (e.t === 'stairs') stairs(ctx, pe, t); else if (e.t === 'cart') cart(ctx, pe, t); else if (e.t === 'bag') bag(ctx, pe, t); else if (e.t === 'dog') dog(ctx, pe, t); else if (e.t === 'snack') snack(ctx, pe, t); else if (e.t === 'phone') phone(ctx, pe, t, i);
+  else if (e.t === 'cig') cig(ctx, pe, t); else if (e.t === 'box') box(ctx, pe, t, i); else if (e.t === 'cup') cup(ctx, pe, t); else if (e.t === 'clock') clock(ctx, pe, t, i); else if (e.t === 'glass') glass(ctx, pe, t); else if (e.t === 'busstop') busstop(ctx, pe, t); else if (e.t === 'door') door(ctx, pe, t); else if (e.t === 'desk') desk(ctx, pe, t, i); else if (e.t === 'stairs') stairs(ctx, pe, t); else if (e.t === 'cart') cart(ctx, pe, t); else if (e.t === 'bag') bag(ctx, pe, t); else if (e.t === 'dog') dog(ctx, pe, t); else if (e.t === 'snack') snack(ctx, pe, t); else if (e.t === 'phone') phone(ctx, pe, t, i); else if (e.t === 'window') windowEl(ctx, pe, t, i);
   else if (e.t === 'pendant') pendantBig(ctx, e, t, i); else if (e.t === 'card') card(ctx, e, t, i); else if (e.t === 'big') bigText(ctx, e, t, i); else if (e.t === 'cta') ctaEl(ctx, e, t, i);
   ctx.restore(); }); }
 function drawScene(ctx, i, t) { const sc = SC[i], bg = sc.bg || {}; const st = T.scenes[i].start, en = T.scenes[i].end, c = sc.cam || {}; const p = eIO(clamp((t - st) / Math.max(.1, en - st)));
