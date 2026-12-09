@@ -1,0 +1,455 @@
+{
+ "account": "calma",
+ "target": "tiktok-calma.valkyra",
+ "slot": "pm",
+ "type": "carrusel",
+ "style": "ilustrado",
+ "topic": "Si hoy te has fumado un cigarro después de días sin tabaco (recaída puntual, tarde en el parque): no vuelves al día 1; un tropiezo no borra el camino, lo que pesa es la culpa; plan de 3 pasos para esta noche: 1) no pienses «total, ya da igual», mira los días que ya llevas, 2) tira hoy lo que quede del paquete, nada de guardarlo «por si acaso», 3) apunta la hora, el sitio y cómo estabas y ten un plan para esa hora mañana; si aprietan, lo que calmaba era la calada larga, no el humo: el colgante de Valkyra, con su orificio calibrado, marca ese ritmo; mañana no empiezas de cero",
+ "pillar": "emocion",
+ "hook": "contraintuitivo",
+ "cta": "compartir",
+ "slides": [
+  {
+   "bg": {
+    "type": "park"
+   },
+   "cam": {
+    "z0": 1.25,
+    "z1": 1.25,
+    "cx": 540,
+    "cy": 1250
+   },
+   "els": [
+    {
+     "t": "parkbench",
+     "part": "back",
+     "x": 540,
+     "y": 1560,
+     "w": 760
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 540,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#2F6F6A",
+     "hairC": "#5A3A2A",
+     "face": "worry",
+     "look": -1
+    },
+    {
+     "t": "parkbench",
+     "part": "front",
+     "x": 540,
+     "y": 1560,
+     "w": 760,
+     "legs": "#3A3550"
+    },
+    {
+     "t": "text",
+     "text": "Te has fumado uno.",
+     "x": 540,
+     "y": 400,
+     "size": 86
+    },
+    {
+     "t": "text",
+     "text": "No vuelves al día 1.",
+     "x": 540,
+     "y": 510,
+     "size": 96,
+     "color": "gold"
+    }
+   ],
+   "caption": "Si hoy te has fumado un *cigarro* después de días sin tabaco, lee esto."
+  },
+  {
+   "bg": {
+    "type": "park"
+   },
+   "cam": {
+    "z0": 1.4,
+    "z1": 1.4,
+    "cx": 580,
+    "cy": 1250
+   },
+   "els": [
+    {
+     "t": "parkbench",
+     "part": "back",
+     "x": 540,
+     "y": 1560,
+     "w": 760
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 540,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#2F6F6A",
+     "hairC": "#5A3A2A",
+     "face": "sad",
+     "look": 1
+    },
+    {
+     "t": "parkbench",
+     "part": "front",
+     "x": 540,
+     "y": 1560,
+     "w": 760,
+     "legs": "#3A3550"
+    },
+    {
+     "t": "thought",
+     "x": 770,
+     "y": 1010,
+     "s": 0.75
+    },
+    {
+     "t": "text",
+     "text": "No es un fracaso:\nes un tropiezo",
+     "x": 540,
+     "y": 400,
+     "size": 84,
+     "color": "gold"
+    }
+   ],
+   "caption": "Un cigarro no borra los días sin *fumar.* Lo que pesa es la *culpa.*"
+  },
+  {
+   "bg": {
+    "type": "park"
+   },
+   "cam": {
+    "z0": 1.25,
+    "z1": 1.25,
+    "cx": 540,
+    "cy": 1250
+   },
+   "els": [
+    {
+     "t": "parkbench",
+     "part": "back",
+     "x": 540,
+     "y": 1560,
+     "w": 760
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 540,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#2F6F6A",
+     "hairC": "#5A3A2A",
+     "face": "flat"
+    },
+    {
+     "t": "parkbench",
+     "part": "front",
+     "x": 540,
+     "y": 1560,
+     "w": 760,
+     "legs": "#3A3550"
+    },
+    {
+     "t": "calendar",
+     "x": 540,
+     "y": 922,
+     "s": 0.55,
+     "done": 8,
+     "slip": 9
+    },
+    {
+     "t": "text",
+     "text": "1 · Mira lo que llevas",
+     "x": 540,
+     "y": 350,
+     "size": 78,
+     "color": "gold"
+    }
+   ],
+   "caption": "Uno: no pienses *«total, ya da igual».* Mira todos los días que ya llevas."
+  },
+  {
+   "bg": {
+    "type": "park",
+    "lampX": 1010
+   },
+   "cam": {
+    "z0": 1.2,
+    "z1": 1.2,
+    "cx": 600,
+    "cy": 1260
+   },
+   "els": [
+    {
+     "t": "parkbench",
+     "part": "back",
+     "x": 420,
+     "y": 1560,
+     "w": 600
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 420,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#2F6F6A",
+     "hairC": "#5A3A2A",
+     "face": "calm",
+     "look": 1
+    },
+    {
+     "t": "parkbench",
+     "part": "front",
+     "x": 420,
+     "y": 1560,
+     "w": 600,
+     "legs": "#3A3550"
+    },
+    {
+     "t": "parkbin",
+     "x": 810,
+     "y": 1760,
+     "s": 1.15,
+     "pack": true
+    },
+    {
+     "t": "text",
+     "text": "2 · Tira el paquete hoy",
+     "x": 540,
+     "y": 360,
+     "size": 78,
+     "color": "gold"
+    }
+   ],
+   "caption": "Dos: tira hoy lo que quede del *paquete.* Nada de guardarlo «por si acaso»."
+  },
+  {
+   "bg": {
+    "type": "park"
+   },
+   "cam": {
+    "z0": 1.35,
+    "z1": 1.35,
+    "cx": 560,
+    "cy": 1260
+   },
+   "els": [
+    {
+     "t": "parkbench",
+     "part": "back",
+     "x": 540,
+     "y": 1560,
+     "w": 760
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 540,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#2F6F6A",
+     "hairC": "#5A3A2A",
+     "face": "calm"
+    },
+    {
+     "t": "parkbench",
+     "part": "front",
+     "x": 540,
+     "y": 1560,
+     "w": 760,
+     "legs": "#3A3550"
+    },
+    {
+     "t": "phone",
+     "x": 760,
+     "y": 1180,
+     "s": 0.85
+    },
+    {
+     "t": "text",
+     "text": "3 · Apunta qué pasó",
+     "x": 540,
+     "y": 360,
+     "size": 78,
+     "color": "gold"
+    },
+    {
+     "t": "pill",
+     "text": "HORA · SITIO · CÓMO ESTABAS",
+     "x": 540,
+     "y": 500,
+     "fill": "line"
+    }
+   ],
+   "caption": "Tres: apunta la hora, el sitio y cómo estabas. Mañana, a esa hora, *ten un plan.*"
+  },
+  {
+   "bg": {
+    "type": "park"
+   },
+   "cam": {
+    "z0": 1.65,
+    "z1": 1.65,
+    "cx": 560,
+    "cy": 1270
+   },
+   "els": [
+    {
+     "t": "parkbench",
+     "part": "back",
+     "x": 540,
+     "y": 1560,
+     "w": 760
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 540,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#2F6F6A",
+     "hairC": "#5A3A2A",
+     "face": "calm",
+     "pose": "lips",
+     "collar": true,
+     "glow": 1
+    },
+    {
+     "t": "parkbench",
+     "part": "front",
+     "x": 540,
+     "y": 1560,
+     "w": 760,
+     "legs": "#3A3550"
+    },
+    {
+     "t": "breath",
+     "x": 600,
+     "y": 1170
+    },
+    {
+     "t": "text",
+     "text": "Lo que te calmaba\nera la calada larga",
+     "x": 540,
+     "y": 390,
+     "size": 80,
+     "color": "gold"
+    }
+   ],
+   "caption": "No era el humo. El colgante, con su orificio calibrado, marca ese *ritmo largo.*"
+  },
+  {
+   "bg": {
+    "type": "park",
+    "sunX": 520
+   },
+   "cam": {
+    "z0": 1.25,
+    "z1": 1.25,
+    "cx": 540,
+    "cy": 1250
+   },
+   "els": [
+    {
+     "t": "parkbench",
+     "part": "back",
+     "x": 540,
+     "y": 1560,
+     "w": 760
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 540,
+     "y": 1720,
+     "s": 1.0,
+     "top": "#2F6F6A",
+     "hairC": "#5A3A2A",
+     "face": "smile",
+     "collar": true,
+     "glow": 0.5
+    },
+    {
+     "t": "parkbench",
+     "part": "front",
+     "x": 540,
+     "y": 1560,
+     "w": 760,
+     "legs": "#3A3550"
+    },
+    {
+     "t": "heart",
+     "x": 730,
+     "y": 1110,
+     "s": 0.8
+    },
+    {
+     "t": "text",
+     "text": "Mañana no empiezas\nde cero",
+     "x": 540,
+     "y": 400,
+     "size": 88,
+     "color": "gold"
+    }
+   ],
+   "caption": "Sigues desde *todos los días* que ya llevas. Y eso nadie te lo quita."
+  },
+  {
+   "bg": {
+    "type": "end"
+   },
+   "cam": {
+    "z0": 1,
+    "z1": 1,
+    "cx": 540,
+    "cy": 1000
+   },
+   "els": [
+    {
+     "t": "pendant",
+     "x": 540,
+     "y": 470,
+     "s": 1.0
+    },
+    {
+     "t": "text",
+     "text": "Valkyra",
+     "x": 540,
+     "y": 880,
+     "size": 130,
+     "color": "gold"
+    },
+    {
+     "t": "pill",
+     "text": "SÍGUENOS",
+     "x": 540,
+     "y": 1030,
+     "fill": "line"
+    },
+    {
+     "t": "pill",
+     "text": "COMPÁRTELO",
+     "x": 540,
+     "y": 1140
+    }
+   ],
+   "caption": "Síguenos y *mándaselo* a quien hoy se sienta así."
+  }
+ ],
+ "caption": "Si hoy te has fumado un cigarro después de días sin tabaco: no vuelves al día 1 🌙 Un tropiezo no borra el camino que ya has hecho. Lo peligroso no es ese cigarro, es pensar «total, ya da igual». Para esta noche: 1) mira todos los días que ya llevas; 2) tira hoy lo que quede del paquete, nada de guardarlo «por si acaso»; 3) apunta la hora, el sitio y cómo estabas, y mañana, a esa hora, ten un plan (agua, salir a andar, algo en las manos). Si aprietan las ganas, recuerda que lo que te calmaba era la calada larga, no el humo: el colgante de Valkyra tiene un orificio calibrado que, al llevarlo a los labios, te marca ese ritmo largo sin humo. Mañana no empiezas de cero 💛 Mándaselo a quien hoy se sienta así. ¿Cuántos días llevas tú?",
+ "hashtags": [
+  "#dejardefumar",
+  "#sintabaco",
+  "#recaida",
+  "#exfumadora",
+  "#calma",
+  "#valkyra"
+ ],
+ "tiktok_title": "Si hoy has fumado uno, lee esto"
+}
