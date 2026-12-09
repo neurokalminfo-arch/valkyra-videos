@@ -1,0 +1,328 @@
+{
+ "account": "calma",
+ "target": "instagram-neurokalm",
+ "style": "libreta",
+ "topic": "El cigarro del café de la tarde (las cinco, en casa): el error es tomarlo en el mismo sitio donde fumabas (misma silla, misma taza, el balcón) y la mano busca el cigarro sola; no lo pide el café, lo pide el sitio, que lo tiene grabado; truco de hoy: cambia de silla o de habitación y sujeta la taza con las dos manos; si aprietan, lo que calmaba era la calada larga, no el humo; Valkyra (orificio calibrado) te marca esa calada larga sin humo",
+ "pillar": "truco",
+ "hook": "error",
+ "cta": "guardar",
+ "scenes": [
+  {
+   "say": "El error del café de la tarde: tomarlo donde fumabas.",
+   "head": "El error del café de la tarde: *tomarlo donde fumabas.*",
+   "instant": true,
+   "els": [
+    {
+     "t": "moka",
+     "x": 340,
+     "y": 1110,
+     "s": 0.95,
+     "face": "sly"
+    },
+    {
+     "t": "cig",
+     "x": 760,
+     "y": 1060,
+     "s": 0.8,
+     "rot": 10,
+     "lit": true,
+     "arms": "wave",
+     "face": "smile"
+    },
+    {
+     "t": "note",
+     "text": "17:00",
+     "x": 320,
+     "y": 720,
+     "color": "red",
+     "rot": -6,
+     "size": 72,
+     "at": "tarde"
+    },
+    {
+     "t": "arrow",
+     "from": [
+      480,
+      900
+     ],
+     "to": [
+      660,
+      880
+     ],
+     "bend": -30,
+     "dash": true,
+     "at": "fumabas"
+    }
+   ]
+  },
+  {
+   "say": "Misma silla, misma taza, y la mano busca el cigarro sola.",
+   "head": "Misma silla, misma taza, y la mano *busca el cigarro sola.*",
+   "els": [
+    {
+     "t": "table",
+     "x": 460,
+     "y": 1125,
+     "w": 640
+    },
+    {
+     "t": "moka",
+     "x": 300,
+     "y": 1000,
+     "s": 0.7,
+     "face": "flat",
+     "steam": true
+    },
+    {
+     "t": "note",
+     "text": "de siempre",
+     "x": 330,
+     "y": 720,
+     "color": "blue",
+     "rot": -5,
+     "size": 62,
+     "at": "silla"
+    },
+    {
+     "t": "cig",
+     "x": 720,
+     "y": 1000,
+     "s": 0.7,
+     "rot": -8,
+     "face": "sly",
+     "at": "mano"
+    },
+    {
+     "t": "arrow",
+     "from": [
+      480,
+      1000
+     ],
+     "to": [
+      620,
+      980
+     ],
+     "bend": -30,
+     "color": "red",
+     "at": "busca"
+    }
+   ]
+  },
+  {
+   "say": "No lo pide el café: lo pide el sitio, que lo tiene grabado.",
+   "head": "No lo pide ~el café:~ lo pide *el sitio.*",
+   "els": [
+    {
+     "t": "moka",
+     "x": 280,
+     "y": 1110,
+     "s": 0.7,
+     "face": "o"
+    },
+    {
+     "t": "cross",
+     "x": 280,
+     "y": 1060,
+     "s": 1.0,
+     "at": "café"
+    },
+    {
+     "t": "big",
+     "text": "el sitio",
+     "x": 640,
+     "y": 820,
+     "size": 120,
+     "at": "sitio"
+    },
+    {
+     "t": "ring",
+     "x": 640,
+     "y": 820,
+     "w": 380,
+     "h": 170,
+     "at": "grabado"
+    },
+    {
+     "t": "cig",
+     "x": 700,
+     "y": 1170,
+     "s": 0.6,
+     "rot": 8,
+     "face": "sly",
+     "at": "grabado"
+    }
+   ]
+  },
+  {
+   "say": "Hoy prueba esto: cambia de silla y coge la taza con las dos manos.",
+   "head": "*Hoy prueba esto:* cambia de silla y coge la taza con las dos manos.",
+   "els": [
+    {
+     "t": "sticky",
+     "text": "prueba\nesto:",
+     "x": 270,
+     "y": 800,
+     "w": 260,
+     "h": 180,
+     "size": 56,
+     "at": "prueba"
+    },
+    {
+     "t": "note",
+     "text": "otra silla",
+     "x": 680,
+     "y": 800,
+     "color": "blue",
+     "rot": -4,
+     "size": 62,
+     "at": "silla"
+    },
+    {
+     "t": "mug",
+     "x": 480,
+     "y": 1180,
+     "s": 1.0,
+     "face": "smile",
+     "at": "taza"
+    },
+    {
+     "t": "note",
+     "text": "2 manos",
+     "x": 760,
+     "y": 1110,
+     "color": "gold",
+     "rot": 5,
+     "size": 64,
+     "at": "dos"
+    }
+   ]
+  },
+  {
+   "say": "Y si aprietan, lo que calmaba era la calada larga, no el humo.",
+   "head": "Y si aprietan, lo que calmaba era *la calada larga,* no el humo.",
+   "els": [
+    {
+     "t": "pendant",
+     "x": 320,
+     "y": 1100,
+     "s": 1.0,
+     "rot": -12,
+     "face": "calm",
+     "at": "calmaba"
+    },
+    {
+     "t": "arrow",
+     "from": [
+      420,
+      900
+     ],
+     "to": [
+      580,
+      840
+     ],
+     "bend": -40,
+     "color": "gold",
+     "at": "larga"
+    },
+    {
+     "t": "note",
+     "text": "aire largo",
+     "x": 660,
+     "y": 760,
+     "color": "gold",
+     "rot": -4,
+     "size": 64,
+     "at": "larga"
+    },
+    {
+     "t": "note",
+     "text": "no el humo",
+     "x": 680,
+     "y": 1150,
+     "color": "red",
+     "rot": 3,
+     "size": 60,
+     "at": "humo"
+    }
+   ]
+  },
+  {
+   "say": "Ese gesto puede ser Valkyra: la calada larga, sin humo.",
+   "head": "Ese gesto puede ser *Valkyra:* la calada larga, sin humo.",
+   "els": [
+    {
+     "t": "hand",
+     "x": 540,
+     "y": 1000,
+     "s": 1.1,
+     "face": "calm",
+     "hold": "lips",
+     "glow": true
+    },
+    {
+     "t": "big",
+     "text": "Valkyra",
+     "x": 500,
+     "y": 1300,
+     "size": 130,
+     "color": "gold",
+     "at": "Valkyra"
+    }
+   ]
+  },
+  {
+   "say": "Síguenos y guárdalo para el café de esta tarde.",
+   "head": "Síguenos y *guárdalo* para el café de esta tarde.",
+   "els": [
+    {
+     "t": "cta",
+     "x": 500,
+     "y": 700,
+     "items": [
+      {
+       "text": "+ Síguenos",
+       "at": "Síguenos"
+      },
+      {
+       "text": "Guárdalo",
+       "at": "guárdalo"
+      }
+     ]
+    },
+    {
+     "t": "moka",
+     "x": 320,
+     "y": 1250,
+     "s": 0.5,
+     "face": "smile"
+    },
+    {
+     "t": "pendant",
+     "x": 740,
+     "y": 1220,
+     "s": 0.6,
+     "rot": 10,
+     "face": "smile"
+    }
+   ]
+  }
+ ],
+ "caption": "Las cinco, el café de la tarde… y la mano ya está buscando el tabaco ☕🚬 El error es tomarlo en el mismo sitio donde fumabas: misma silla, misma taza, mismo balcón. No lo pide el café, lo pide el sitio, que lo tiene grabado. Hoy prueba esto: cambia de silla (o de habitación) y coge la taza con las dos manos. Y si aprietan las ganas, recuerda que lo que te calmaba era la calada larga, no el humo. Valkyra, con su orificio calibrado, te marca esa calada larga sin humo cuando vas a mil (lo tienes en el perfil). Guárdalo para el café de esta tarde. ¿Dónde te tomas tú el café de la tarde? 👇",
+ "hashtags": [
+  "#dejardefumar",
+  "#sintabaco",
+  "#ganasdefumar",
+  "#cafe",
+  "#calma",
+  "#valkyra"
+ ],
+ "cover": {
+  "title": [
+   "El error",
+   "del café",
+   "*con cigarro*"
+  ],
+  "t": 2.6
+ },
+ "tiktok_title": "El error del café de la tarde"
+}
