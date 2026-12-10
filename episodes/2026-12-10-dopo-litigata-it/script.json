@@ -1,0 +1,544 @@
+{
+ "account": "calma",
+ "target": "tiktok-7796202-it",
+ "slot": "pm",
+ "style": "ilustrado",
+ "lang": "it",
+ "voice_id": "litDcG1avVppv4R90BLu",
+ "voice_settings": {
+  "stability": 0.4,
+  "similarity_boost": 0.8,
+  "style": 0.25,
+  "use_speaker_boost": true,
+  "speed": 0.97
+ },
+ "type": "reel",
+ "source": "2026-12-10-despues-discutir-ilustrado",
+ "topic": "[IT] Storia in prima persona: la sigaretta dopo una litigata; non cercavo il fumo ma aria e sciogliere il nodo; tre cose: «Torno tra cinque minuti» ed esco, un bicchiere d'acqua, scrivere tutto senza inviarlo; se stringe, mi calmava il tiro lungo, non il fumo: ciondolo alle labbra, foro calibrato che ridà il respiro lungo senza fumo; tornare a mente fredda per parlare, senza odore di fumo; Valkyra nel link in bio",
+ "pillar": "truco",
+ "hook": "frase-identificacion",
+ "cta": "guardar",
+ "scenes": [
+  {
+   "say": "Dopo ogni litigata cercavo subito una sigaretta.",
+   "caption": "Dopo ogni *litigata* cercavo subito una *sigaretta.*",
+   "bg": {
+    "type": "kitchen",
+    "night": true,
+    "winX": 620,
+    "lampX": 330,
+    "wall": "#6F5C73",
+    "cabC": "#B9876A",
+    "hour": 9,
+    "min": 10
+   },
+   "cam": {
+    "z0": 1.38,
+    "z1": 1.44,
+    "cx": 580,
+    "cy": 1325
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "el",
+     "x": 760,
+     "y": 1630,
+     "s": 0.95,
+     "top": "#4F6B5A",
+     "face": "worry",
+     "look": -1
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 430,
+     "y": 1630,
+     "s": 1.0,
+     "top": "#7A4A6E",
+     "hairC": "#3A2622",
+     "face": "worry",
+     "faceAt": [
+      "sigaretta",
+      "sad"
+     ],
+     "look": 1
+    },
+    {
+     "t": "stove",
+     "x": 540,
+     "y": 1390,
+     "w": 980,
+     "px": 430,
+     "bx": -330,
+     "color": "#5E6E8C",
+     "pot": "#D9A441"
+    },
+    {
+     "t": "thought",
+     "x": 620,
+     "y": 920,
+     "s": 0.8,
+     "at": "sigaretta"
+    }
+   ]
+  },
+  {
+   "say": "Ma non cercavo il fumo. Cercavo aria, e sciogliere il nodo.",
+   "caption": "Ma non cercavo *il fumo.* Cercavo aria, e sciogliere *il nodo.*",
+   "bg": {
+    "type": "kitchen",
+    "night": true,
+    "winX": 620,
+    "lampX": 330,
+    "wall": "#6F5C73",
+    "cabC": "#B9876A",
+    "hour": 9,
+    "min": 10
+   },
+   "cam": {
+    "z0": 1.45,
+    "z1": 1.55,
+    "cx0": 420,
+    "cx1": 460,
+    "cy": 1330
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 430,
+     "y": 1630,
+     "s": 1.0,
+     "top": "#7A4A6E",
+     "hairC": "#3A2622",
+     "face": "sad",
+     "faceAt": [
+      "nodo",
+      "flat"
+     ],
+     "look": -1
+    },
+    {
+     "t": "stove",
+     "x": 540,
+     "y": 1390,
+     "w": 980,
+     "px": 430,
+     "bx": -330,
+     "color": "#5E6E8C",
+     "pot": "#D9A441"
+    }
+   ]
+  },
+  {
+   "say": "Così adesso dico: «Torno tra cinque minuti». Ed esco.",
+   "caption": "Così adesso dico: *«Torno tra cinque minuti».* Ed esco.",
+   "bg": {
+    "type": "kitchen",
+    "night": true,
+    "winX": 620,
+    "lampX": 330,
+    "wall": "#6F5C73",
+    "cabC": "#B9876A",
+    "hour": 9,
+    "min": 10
+   },
+   "cam": {
+    "z0": 1.38,
+    "z1": 1.44,
+    "cx0": 520,
+    "cx1": 560,
+    "cy": 1325
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 430,
+     "y": 1630,
+     "s": 1.0,
+     "top": "#7A4A6E",
+     "hairC": "#3A2622",
+     "face": "flat",
+     "faceAt": [
+      "Torno",
+      "calm"
+     ]
+    },
+    {
+     "t": "stove",
+     "x": 540,
+     "y": 1390,
+     "w": 980,
+     "px": 430,
+     "bx": -330,
+     "color": "#5E6E8C",
+     "pot": "#D9A441"
+    },
+    {
+     "t": "text",
+     "text": "le mie 3 cose",
+     "x": 540,
+     "y": 340,
+     "size": 88,
+     "color": "gold",
+     "at": "adesso"
+    },
+    {
+     "t": "pill",
+     "text": "TORNO TRA 5 MINUTI",
+     "x": 540,
+     "y": 440,
+     "at": "Torno"
+    }
+   ]
+  },
+  {
+   "say": "Bevo un bicchiere d'acqua. Poi scrivo tutto, senza inviarlo.",
+   "caption": "Bevo un *bicchiere d'acqua.* Poi scrivo tutto, *senza inviarlo.*",
+   "bg": {
+    "type": "kitchen",
+    "night": true,
+    "winX": 620,
+    "lampX": 330,
+    "wall": "#6F5C73",
+    "cabC": "#B9876A",
+    "hour": 9,
+    "min": 10
+   },
+   "cam": {
+    "z0": 1.4,
+    "z1": 1.46,
+    "cx0": 560,
+    "cx1": 620,
+    "cy": 1330
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 430,
+     "y": 1630,
+     "s": 1.0,
+     "top": "#7A4A6E",
+     "hairC": "#3A2622",
+     "face": "calm",
+     "faceAt": [
+      "scrivo",
+      "flat"
+     ],
+     "collar": true
+    },
+    {
+     "t": "stove",
+     "x": 540,
+     "y": 1390,
+     "w": 980,
+     "px": 430,
+     "bx": -330,
+     "color": "#5E6E8C",
+     "pot": "#D9A441"
+    },
+    {
+     "t": "glass",
+     "x": 680,
+     "y": 1388,
+     "s": 1.0,
+     "at": "bicchiere"
+    },
+    {
+     "t": "phone",
+     "x": 800,
+     "y": 1340,
+     "s": 0.9,
+     "at": "scrivo"
+    }
+   ]
+  },
+  {
+   "say": "Se stringe ancora: mi calmava il tiro lungo, non il fumo.",
+   "caption": "Se stringe ancora: mi calmava *il tiro lungo,* non il fumo.",
+   "bg": {
+    "type": "kitchen",
+    "night": true,
+    "winX": 620,
+    "lampX": 330,
+    "wall": "#6F5C73",
+    "cabC": "#B9876A",
+    "hour": 9,
+    "min": 10
+   },
+   "cam": {
+    "z0": 1.55,
+    "z1": 1.65,
+    "cx": 440,
+    "cy": 1420
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 430,
+     "y": 1630,
+     "s": 1.0,
+     "top": "#7A4A6E",
+     "hairC": "#3A2622",
+     "face": "worry",
+     "faceAt": [
+      "calmava",
+      "calm"
+     ],
+     "collar": true
+    },
+    {
+     "t": "stove",
+     "x": 540,
+     "y": 1390,
+     "w": 980,
+     "px": 430,
+     "bx": -330,
+     "color": "#5E6E8C",
+     "pot": "#D9A441"
+    }
+   ]
+  },
+  {
+   "say": "Il ciondolo alle labbra: il suo foro calibrato…",
+   "caption": "Il *ciondolo* alle labbra: il suo *foro calibrato…*",
+   "bg": {
+    "type": "kitchen",
+    "night": true,
+    "winX": 620,
+    "lampX": 330,
+    "wall": "#6F5C73",
+    "cabC": "#B9876A",
+    "hour": 9,
+    "min": 10
+   },
+   "cam": {
+    "z0": 1.75,
+    "z1": 1.88,
+    "cx": 450,
+    "cy": 1420
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 430,
+     "y": 1630,
+     "s": 1.0,
+     "top": "#7A4A6E",
+     "hairC": "#3A2622",
+     "face": "calm",
+     "pose": "hold",
+     "poseAt": [
+      "labbra",
+      "lips"
+     ],
+     "collar": true,
+     "glowAt": "ciondolo"
+    },
+    {
+     "t": "stove",
+     "x": 540,
+     "y": 1390,
+     "w": 980,
+     "px": 430,
+     "bx": -330,
+     "color": "#5E6E8C",
+     "pot": "#D9A441"
+    },
+    {
+     "t": "breath",
+     "x": 495,
+     "y": 1145,
+     "at": "foro"
+    }
+   ]
+  },
+  {
+   "say": "…mi ridà quel respiro lungo. Senza fumo.",
+   "caption": "…mi ridà quel *respiro lungo.* Senza fumo.",
+   "bg": {
+    "type": "kitchen",
+    "night": true,
+    "winX": 620,
+    "lampX": 330,
+    "wall": "#6F5C73",
+    "cabC": "#B9876A",
+    "hour": 9,
+    "min": 10
+   },
+   "cam": {
+    "z0": 1.88,
+    "z1": 1.96,
+    "cx": 450,
+    "cy": 1420
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 430,
+     "y": 1630,
+     "s": 1.0,
+     "top": "#7A4A6E",
+     "hairC": "#3A2622",
+     "face": "calm",
+     "pose": "lips",
+     "collar": true
+    },
+    {
+     "t": "stove",
+     "x": 540,
+     "y": 1390,
+     "w": 980,
+     "px": 430,
+     "bx": -330,
+     "color": "#5E6E8C",
+     "pot": "#D9A441"
+    },
+    {
+     "t": "breath",
+     "x": 495,
+     "y": 1145
+    }
+   ]
+  },
+  {
+   "say": "Torno a mente fredda, per parlare. E senza odore di fumo.",
+   "caption": "Torno *a mente fredda,* per parlare. E senza odore *di fumo.*",
+   "bg": {
+    "type": "kitchen",
+    "night": true,
+    "winX": 620,
+    "lampX": 330,
+    "wall": "#6F5C73",
+    "cabC": "#B9876A",
+    "hour": 9,
+    "min": 10
+   },
+   "cam": {
+    "z0": 1.38,
+    "z1": 1.44,
+    "cx": 580,
+    "cy": 1325
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "el",
+     "x": 760,
+     "y": 1630,
+     "s": 0.95,
+     "top": "#4F6B5A",
+     "face": "calm",
+     "look": -1
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 430,
+     "y": 1630,
+     "s": 1.0,
+     "top": "#7A4A6E",
+     "hairC": "#3A2622",
+     "face": "calm",
+     "faceAt": [
+      "parlare",
+      "smile"
+     ],
+     "collar": true,
+     "glow": 0.6,
+     "look": 1
+    },
+    {
+     "t": "stove",
+     "x": 540,
+     "y": 1390,
+     "w": 980,
+     "px": 430,
+     "bx": -330,
+     "color": "#5E6E8C",
+     "pot": "#D9A441"
+    },
+    {
+     "t": "glass",
+     "x": 680,
+     "y": 1388,
+     "s": 1.0
+    },
+    {
+     "t": "heart",
+     "x": 640,
+     "y": 920,
+     "s": 1.0,
+     "at": "parlare"
+    }
+   ]
+  },
+  {
+   "say": "Se ti va, Valkyra è nel link in bio. Salvalo e seguici.",
+   "caption": "Se ti va, Valkyra è nel *link in bio.* Salvalo e seguici.",
+   "bg": {
+    "type": "end"
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.03,
+    "cx": 540,
+    "cy": 1000
+   },
+   "els": [
+    {
+     "t": "pendant",
+     "x": 540,
+     "y": 440,
+     "s": 1.0
+    },
+    {
+     "t": "text",
+     "text": "Valkyra",
+     "x": 540,
+     "y": 860,
+     "size": 130,
+     "color": "gold"
+    },
+    {
+     "t": "pill",
+     "text": "LINK IN BIO",
+     "x": 540,
+     "y": 990,
+     "at": "link"
+    },
+    {
+     "t": "pill",
+     "text": "SEGUICI",
+     "x": 540,
+     "y": 1090,
+     "fill": "line",
+     "at": "seguici"
+    }
+   ]
+  }
+ ],
+ "caption": "Dopo ogni litigata la mano andava da sola a cercare una sigaretta 🚪 Ci ho messo un po' a capirlo: non era il fumo che volevo. Volevo aria, un po' di distanza e un minuto per sciogliere il nodo in gola. Adesso faccio così: dico «Torno tra cinque minuti» ed esco davvero. Bevo un bicchiere d'acqua. Poi scrivo sul telefono tutto quello che non ho detto, senza inviarlo. E se la voglia stringe ancora, mi ricordo che a calmarmi era il tiro lungo, non il fumo: porto il ciondolo alle labbra e il suo foro calibrato ridà al respiro quel ritmo lungo, senza fumo. Torno a mente fredda, pronta a parlare, e senza odore di fumo addosso ✨ Se ti va di conoscerla, Valkyra è nel link in bio. Salvalo per la prossima volta: quale delle tre cose ti costa di più?",
+ "hashtags": [
+  "#smetteredifumare",
+  "#senzafumo",
+  "#vogliadifumare",
+  "#litigare",
+  "#ansia",
+  "#valkyra"
+ ],
+ "cover": {
+  "title": [
+   "Dopo una litigata,",
+   "una *sigaretta?*"
+  ],
+  "t": 1.6
+ },
+ "tiktok_title": "La sigaretta dopo una litigata"
+}
