@@ -1,0 +1,486 @@
+{
+ "account": "calma",
+ "target": "tiktok-calma.valkyra",
+ "slot": "pm",
+ "format": "A",
+ "type": "video",
+ "style": "ilustrado",
+ "topic": "El cigarro de después de una discusión (en casa, por la noche, en la cocina): no te calma el cigarro, te calma salir de ahí; buscabas aire, distancia y que se pasara el nudo; plan de 3 pasos para la próxima vez: 1) di «vuelvo en cinco minutos» y sal, 2) un vaso de agua, 3) escribe lo que no has dicho, sin enviarlo; si aprietan, lo que calmaba era la calada larga, no el humo: el colgante de Valkyra, con su orificio calibrado, marca ese ritmo sin humo; vuelves con la cabeza fría para hablar y sin olor a tabaco",
+ "pillar": "truco",
+ "hook": "contraintuitivo",
+ "cta": "guardar",
+ "scenes": [
+  {
+   "say": "Después de discutir, no te calma el cigarro: te calma salir de ahí.",
+   "caption": "Después de discutir, no te calma el *cigarro:* te calma *salir de ahí.*",
+   "bg": {
+    "type": "kitchen",
+    "night": true,
+    "winX": 620,
+    "lampX": 330,
+    "wall": "#6F5C73",
+    "cabC": "#B9876A",
+    "hour": 9,
+    "min": 10
+   },
+   "cam": {
+    "z0": 1.38,
+    "z1": 1.44,
+    "cx": 580,
+    "cy": 1325
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "el",
+     "x": 760,
+     "y": 1630,
+     "s": 0.95,
+     "top": "#4F6B5A",
+     "face": "worry",
+     "look": -1
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 430,
+     "y": 1630,
+     "s": 1.0,
+     "top": "#7A4A6E",
+     "hairC": "#3A2622",
+     "face": "worry",
+     "faceAt": [
+      "cigarro",
+      "sad"
+     ],
+     "look": 1
+    },
+    {
+     "t": "stove",
+     "x": 540,
+     "y": 1390,
+     "w": 980,
+     "px": 430,
+     "bx": -330,
+     "color": "#5E6E8C",
+     "pot": "#D9A441"
+    },
+    {
+     "t": "thought",
+     "x": 620,
+     "y": 920,
+     "s": 0.8,
+     "at": "cigarro"
+    }
+   ]
+  },
+  {
+   "say": "Buscas aire, distancia y un minuto para que se te pase el nudo.",
+   "caption": "Buscas *aire,* distancia y un minuto para que se te pase *el nudo.*",
+   "bg": {
+    "type": "kitchen",
+    "night": true,
+    "winX": 620,
+    "lampX": 330,
+    "wall": "#6F5C73",
+    "cabC": "#B9876A",
+    "hour": 9,
+    "min": 10
+   },
+   "cam": {
+    "z0": 1.45,
+    "z1": 1.55,
+    "cx0": 420,
+    "cx1": 460,
+    "cy": 1330
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 430,
+     "y": 1630,
+     "s": 1.0,
+     "top": "#7A4A6E",
+     "hairC": "#3A2622",
+     "face": "sad",
+     "faceAt": [
+      "nudo",
+      "flat"
+     ],
+     "look": -1
+    },
+    {
+     "t": "stove",
+     "x": 540,
+     "y": 1390,
+     "w": 980,
+     "px": 430,
+     "bx": -330,
+     "color": "#5E6E8C",
+     "pot": "#D9A441"
+    }
+   ]
+  },
+  {
+   "say": "Plan para la próxima vez. Uno: di «vuelvo en cinco minutos» y sal.",
+   "caption": "Plan para la próxima vez. Uno: di *«vuelvo en cinco minutos»* y sal.",
+   "bg": {
+    "type": "kitchen",
+    "night": true,
+    "winX": 620,
+    "lampX": 330,
+    "wall": "#6F5C73",
+    "cabC": "#B9876A",
+    "hour": 9,
+    "min": 10
+   },
+   "cam": {
+    "z0": 1.38,
+    "z1": 1.44,
+    "cx0": 520,
+    "cx1": 560,
+    "cy": 1325
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 430,
+     "y": 1630,
+     "s": 1.0,
+     "top": "#7A4A6E",
+     "hairC": "#3A2622",
+     "face": "flat",
+     "faceAt": [
+      "vuelvo",
+      "calm"
+     ]
+    },
+    {
+     "t": "stove",
+     "x": 540,
+     "y": 1390,
+     "w": 980,
+     "px": 430,
+     "bx": -330,
+     "color": "#5E6E8C",
+     "pot": "#D9A441"
+    },
+    {
+     "t": "text",
+     "text": "plan en 3 pasos",
+     "x": 540,
+     "y": 340,
+     "size": 88,
+     "color": "gold",
+     "at": "Plan"
+    },
+    {
+     "t": "pill",
+     "text": "VUELVO EN 5 MINUTOS",
+     "x": 540,
+     "y": 440,
+     "at": "vuelvo"
+    }
+   ]
+  },
+  {
+   "say": "Dos: un vaso de agua. Tres: escribe lo que no has dicho, sin enviarlo.",
+   "caption": "Dos: un *vaso de agua.* Tres: escribe lo que no has dicho, *sin enviarlo.*",
+   "bg": {
+    "type": "kitchen",
+    "night": true,
+    "winX": 620,
+    "lampX": 330,
+    "wall": "#6F5C73",
+    "cabC": "#B9876A",
+    "hour": 9,
+    "min": 10
+   },
+   "cam": {
+    "z0": 1.4,
+    "z1": 1.46,
+    "cx0": 560,
+    "cx1": 620,
+    "cy": 1330
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 430,
+     "y": 1630,
+     "s": 1.0,
+     "top": "#7A4A6E",
+     "hairC": "#3A2622",
+     "face": "calm",
+     "faceAt": [
+      "escribe",
+      "flat"
+     ],
+     "collar": true
+    },
+    {
+     "t": "stove",
+     "x": 540,
+     "y": 1390,
+     "w": 980,
+     "px": 430,
+     "bx": -330,
+     "color": "#5E6E8C",
+     "pot": "#D9A441"
+    },
+    {
+     "t": "glass",
+     "x": 680,
+     "y": 1388,
+     "s": 1.0,
+     "at": "vaso"
+    },
+    {
+     "t": "phone",
+     "x": 800,
+     "y": 1340,
+     "s": 0.9,
+     "at": "escribe"
+    }
+   ]
+  },
+  {
+   "say": "Y si aun así aprietan: lo que calmaba era la calada larga, no el humo.",
+   "caption": "Y si aun así aprietan: lo que calmaba era *la calada larga,* no el humo.",
+   "bg": {
+    "type": "kitchen",
+    "night": true,
+    "winX": 620,
+    "lampX": 330,
+    "wall": "#6F5C73",
+    "cabC": "#B9876A",
+    "hour": 9,
+    "min": 10
+   },
+   "cam": {
+    "z0": 1.55,
+    "z1": 1.65,
+    "cx": 440,
+    "cy": 1420
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 430,
+     "y": 1630,
+     "s": 1.0,
+     "top": "#7A4A6E",
+     "hairC": "#3A2622",
+     "face": "worry",
+     "faceAt": [
+      "calmaba",
+      "calm"
+     ],
+     "collar": true
+    },
+    {
+     "t": "stove",
+     "x": 540,
+     "y": 1390,
+     "w": 980,
+     "px": 430,
+     "bx": -330,
+     "color": "#5E6E8C",
+     "pot": "#D9A441"
+    }
+   ]
+  },
+  {
+   "say": "Colgante a los labios: su orificio te marca ese ritmo, sin humo.",
+   "caption": "*Colgante* a los labios: su orificio te marca ese ritmo, *sin humo.*",
+   "bg": {
+    "type": "kitchen",
+    "night": true,
+    "winX": 620,
+    "lampX": 330,
+    "wall": "#6F5C73",
+    "cabC": "#B9876A",
+    "hour": 9,
+    "min": 10
+   },
+   "cam": {
+    "z0": 1.75,
+    "z1": 1.88,
+    "cx": 450,
+    "cy": 1420
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 430,
+     "y": 1630,
+     "s": 1.0,
+     "top": "#7A4A6E",
+     "hairC": "#3A2622",
+     "face": "calm",
+     "pose": "hold",
+     "poseAt": [
+      "labios",
+      "lips"
+     ],
+     "collar": true,
+     "glowAt": "Colgante"
+    },
+    {
+     "t": "stove",
+     "x": 540,
+     "y": 1390,
+     "w": 980,
+     "px": 430,
+     "bx": -330,
+     "color": "#5E6E8C",
+     "pot": "#D9A441"
+    },
+    {
+     "t": "breath",
+     "x": 495,
+     "y": 1145,
+     "at": "orificio"
+    }
+   ]
+  },
+  {
+   "say": "Vuelves con la cabeza fría, para hablar. Y sin olor a tabaco.",
+   "caption": "Vuelves con *la cabeza fría,* para hablar. Y sin olor a *tabaco.*",
+   "bg": {
+    "type": "kitchen",
+    "night": true,
+    "winX": 620,
+    "lampX": 330,
+    "wall": "#6F5C73",
+    "cabC": "#B9876A",
+    "hour": 9,
+    "min": 10
+   },
+   "cam": {
+    "z0": 1.38,
+    "z1": 1.44,
+    "cx": 580,
+    "cy": 1325
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "el",
+     "x": 760,
+     "y": 1630,
+     "s": 0.95,
+     "top": "#4F6B5A",
+     "face": "calm",
+     "look": -1
+    },
+    {
+     "t": "person",
+     "who": "ella",
+     "x": 430,
+     "y": 1630,
+     "s": 1.0,
+     "top": "#7A4A6E",
+     "hairC": "#3A2622",
+     "face": "calm",
+     "faceAt": [
+      "hablar",
+      "smile"
+     ],
+     "collar": true,
+     "glow": 0.6,
+     "look": 1
+    },
+    {
+     "t": "stove",
+     "x": 540,
+     "y": 1390,
+     "w": 980,
+     "px": 430,
+     "bx": -330,
+     "color": "#5E6E8C",
+     "pot": "#D9A441"
+    },
+    {
+     "t": "glass",
+     "x": 680,
+     "y": 1388,
+     "s": 1.0
+    },
+    {
+     "t": "heart",
+     "x": 640,
+     "y": 920,
+     "s": 1.0,
+     "at": "hablar"
+    }
+   ]
+  },
+  {
+   "say": "Valkyra. Síguenos y guárdalo para la próxima discusión.",
+   "caption": "Valkyra. Síguenos y *guárdalo* para la próxima discusión.",
+   "bg": {
+    "type": "end"
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.03,
+    "cx": 540,
+    "cy": 1000
+   },
+   "els": [
+    {
+     "t": "pendant",
+     "x": 540,
+     "y": 470,
+     "s": 1.0
+    },
+    {
+     "t": "text",
+     "text": "Valkyra",
+     "x": 540,
+     "y": 900,
+     "size": 130,
+     "color": "gold"
+    },
+    {
+     "t": "pill",
+     "text": "SÍGUENOS",
+     "x": 540,
+     "y": 1040,
+     "fill": "line",
+     "at": "Síguenos"
+    },
+    {
+     "t": "pill",
+     "text": "GUÁRDALO",
+     "x": 540,
+     "y": 1150,
+     "at": "guárdalo"
+    }
+   ]
+  }
+ ],
+ "caption": "Acabas de discutir y lo primero que pide la mano es un cigarro 🚪 Pero no te calma el tabaco: te calma salir de ahí, tomar aire y darte un minuto para que se pase el nudo. Plan para la próxima vez, en tres pasos: 1) di «vuelvo en cinco minutos» y sal, 2) bébete un vaso de agua, 3) escribe en el móvil lo que no has dicho, sin enviarlo. Si aun así aprietan las ganas, recuerda que lo que te calmaba era la calada larga, no el humo: el colgante de Valkyra tiene un orificio calibrado que, al llevarlo a los labios, te marca ese ritmo sin humo. Vuelves con la cabeza fría para hablar, y sin olor a tabaco ✨ Guárdalo para la próxima discusión. ¿Cuál de los tres pasos te cuesta más?",
+ "hashtags": [
+  "#dejardefumar",
+  "#sintabaco",
+  "#discusion",
+  "#ansiedad",
+  "#calma",
+  "#valkyra"
+ ],
+ "cover": {
+  "title": [
+   "Después de discutir,",
+   "¿un *cigarro?*"
+  ],
+  "t": 1.6
+ },
+ "tiktok_title": "El cigarro de después de discutir"
+}
