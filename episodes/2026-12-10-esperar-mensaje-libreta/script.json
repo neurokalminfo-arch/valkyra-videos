@@ -1,0 +1,86 @@
+{
+ "account": "calma",
+ "target": "instagram-neurokalm",
+ "style": "libreta",
+ "topic": "El cigarro de esperar un mensaje que no llega (tarde, en casa, mirando el móvil cada minuto): la espera pone nerviosa y la mano va sola al tabaco; no te pide tabaco, te pide algo que hacer con la espera; truco de hoy: deja el móvil boca abajo en otra habitación y riega las plantas (manos ocupadas y la espera deja de mirarte); si los nervios aprietan, lo que calmaba era soltar el aire largo, no el humo; Valkyra (orificio calibrado) te marca esa calada larga sin humo",
+ "pillar": "truco",
+ "hook": "frase-identificacion",
+ "cta": "compartir",
+ "scenes": [
+  {
+   "say": "Esperas un mensaje que no llega… y enciendes un cigarro.",
+   "head": "Esperas un mensaje que no llega… y *enciendes un cigarro.*",
+   "instant": true,
+   "els": [
+    {"t": "phone", "x": 330, "y": 1060, "s": 0.95, "rot": -6, "wait": true, "face": "worry"},
+    {"t": "cig", "x": 740, "y": 1080, "s": 0.8, "rot": 10, "lit": true, "arms": "wave", "face": "sly"},
+    {"t": "note", "text": "escribiendo…", "x": 330, "y": 760, "color": "blue", "rot": -5, "size": 60, "at": "mensaje"},
+    {"t": "arrow", "from": [470, 950], "to": [640, 930], "bend": -30, "dash": true, "at": "enciendes"}
+   ]
+  },
+  {
+   "say": "Miras el móvil cada minuto, y la mano va sola al tabaco.",
+   "head": "Miras el móvil cada minuto, y la mano *va sola al tabaco.*",
+   "els": [
+    {"t": "phone", "x": 320, "y": 1080, "s": 0.85, "face": "o", "wait": true},
+    {"t": "note", "text": "¿ya?", "x": 250, "y": 740, "color": "red", "rot": -8, "size": 70, "at": "minuto"},
+    {"t": "note", "text": "¿y ahora?", "x": 560, "y": 700, "color": "red", "rot": 5, "size": 60, "at": "minuto"},
+    {"t": "cig", "x": 740, "y": 1060, "s": 0.7, "rot": -8, "face": "sly", "at": "mano"},
+    {"t": "arrow", "from": [460, 1000], "to": [630, 990], "bend": -30, "color": "red", "at": "sola"}
+   ]
+  },
+  {
+   "say": "No te pide tabaco: te pide algo que hacer con la espera.",
+   "head": "No te pide ~tabaco:~ te pide algo que hacer *con la espera.*",
+   "els": [
+    {"t": "cig", "x": 280, "y": 1120, "s": 0.65, "rot": -10, "face": "o"},
+    {"t": "cross", "x": 280, "y": 1080, "s": 1.0, "at": "tabaco"},
+    {"t": "big", "text": "la espera", "x": 630, "y": 840, "size": 120, "at": "espera"},
+    {"t": "ring", "x": 630, "y": 840, "w": 420, "h": 170, "at": "espera"},
+    {"t": "clock", "x": 680, "y": 1180, "s": 0.6, "face": "worry", "at": "hacer"}
+   ]
+  },
+  {
+   "say": "Hoy prueba esto: deja el móvil boca abajo en otra habitación y riega las plantas.",
+   "head": "*Hoy prueba esto:* móvil boca abajo en otra habitación y riega las plantas.",
+   "els": [
+    {"t": "sticky", "text": "prueba\nesto:", "x": 260, "y": 790, "w": 260, "h": 180, "size": 56, "at": "prueba"},
+    {"t": "phone", "x": 300, "y": 1170, "s": 0.6, "rot": -8, "down": true, "face": "calm", "at": "boca"},
+    {"t": "note", "text": "otra habitación", "x": 640, "y": 760, "color": "blue", "rot": -4, "size": 56, "at": "habitación"},
+    {"t": "plant", "x": 680, "y": 1190, "s": 0.85, "face": "smile", "water": true, "at": "riega"},
+    {"t": "note", "text": "manos ocupadas", "x": 480, "y": 1345, "color": "gold", "rot": -2, "size": 54, "at": "plantas"}
+   ]
+  },
+  {
+   "say": "Y si los nervios aprietan, lo que calmaba era soltar el aire largo, no el humo.",
+   "head": "Si los nervios aprietan, lo que calmaba era *soltar el aire largo,* no el humo.",
+   "els": [
+    {"t": "pendant", "x": 320, "y": 1110, "s": 1.0, "rot": -12, "face": "calm", "at": "calmaba"},
+    {"t": "arrow", "from": [420, 920], "to": [580, 860], "bend": -40, "color": "gold", "at": "aire"},
+    {"t": "note", "text": "aire largo", "x": 670, "y": 780, "color": "gold", "rot": -4, "size": 64, "at": "largo"},
+    {"t": "note", "text": "no el humo", "x": 680, "y": 1160, "color": "red", "rot": 3, "size": 60, "at": "humo"}
+   ]
+  },
+  {
+   "say": "Ese gesto puede ser Valkyra: la calada larga, sin humo.",
+   "head": "Ese gesto puede ser *Valkyra:* la calada larga, sin humo.",
+   "els": [
+    {"t": "hand", "x": 540, "y": 1000, "s": 1.1, "face": "calm", "hold": "lips", "glow": true},
+    {"t": "big", "text": "Valkyra", "x": 500, "y": 1300, "size": 130, "color": "gold", "at": "Valkyra"}
+   ]
+  },
+  {
+   "say": "Síguenos y mándaselo a quien vive pendiente del móvil.",
+   "head": "Síguenos y *mándaselo* a quien vive pendiente del móvil.",
+   "els": [
+    {"t": "cta", "x": 500, "y": 700, "items": [{"text": "+ Síguenos", "at": "Síguenos"}, {"text": "Mándaselo", "at": "mándaselo"}]},
+    {"t": "plant", "x": 320, "y": 1230, "s": 0.55, "face": "smile"},
+    {"t": "pendant", "x": 740, "y": 1220, "s": 0.6, "rot": 10, "face": "smile"}
+   ]
+  }
+ ],
+ "caption": "Esperas un mensaje que no llega, miras el móvil cada minuto… y la mano ya está buscando el tabaco 📱🚬 No te pide tabaco: te pide algo que hacer con la espera. Hoy prueba esto: deja el móvil boca abajo en otra habitación y riega las plantas (o cualquier cosa que te tenga las manos ocupadas un rato). El mensaje llegará igual. Y si los nervios aprietan, recuerda que lo que te calmaba era soltar el aire largo, no el humo. Valkyra, con su orificio calibrado, te marca esa calada larga sin humo cuando vas a mil (lo tienes en el perfil). Mándaselo a quien vive pendiente del móvil. ¿Qué mensaje te tiene en vilo hoy? 👇",
+ "hashtags": ["#dejardefumar", "#sintabaco", "#ganasdefumar", "#ansiedad", "#calma", "#valkyra"],
+ "cover": {"title": ["Esperar", "un mensaje", "*y fumar*"], "t": 2.4},
+ "tiktok_title": "Esperar un mensaje y fumar"
+}
