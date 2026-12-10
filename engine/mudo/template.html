@@ -120,6 +120,19 @@ function busstop(ctx, e, t) { ctx.save(); ctx.translate(e.x, e.y); ctx.scale(e.s
 function door(ctx, e, t) { ctx.save(); ctx.translate(e.x, e.y); ctx.scale(e.s || 1, e.s || 1); ctx.fillStyle = '#1a1a1a'; ctx.fillRect(-190, -760, 380, 760); ctx.fillStyle = '#3c3c3c'; ctx.fillRect(-160, -730, 320, 730);
   ctx.strokeStyle = 'rgba(20,20,20,.85)'; ctx.lineWidth = 6; ctx.strokeRect(-125, -690, 250, 260); ctx.strokeRect(-125, -390, 250, 330); ctx.fillStyle = C.paper; ctx.fillRect(-120, -560, 240, 80); ctx.strokeStyle = '#151515'; ctx.lineWidth = 4; ctx.strokeRect(-112, -552, 224, 64);
   ctx.font = '44px Serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillStyle = '#151515'; ctx.fillText(e.label || 'REUNIÓN', 0, -518); ctx.fillStyle = '#bdbdbd'; ctx.beginPath(); ctx.arc(118, -360, 16, 0, 6.28); ctx.fill(); ctx.fillRect(108, -366, 40, 12); ctx.restore(); }
+function gate(ctx, e, t) { ctx.save(); ctx.translate(e.x, e.y); ctx.scale(e.s || 1, e.s || 1);
+  ctx.fillStyle = '#1c1c1c'; ctx.fillRect(-250, -800, 60, 800); ctx.fillRect(190, -800, 60, 800); ctx.fillStyle = '#4a4a4a'; ctx.fillRect(-258, -820, 76, 30); ctx.fillRect(182, -820, 76, 30);
+  ctx.strokeStyle = '#262626'; ctx.lineWidth = 14; ctx.beginPath(); ctx.moveTo(-190, -640); ctx.quadraticCurveTo(0, -760, 190, -640); ctx.stroke();
+  ctx.fillStyle = C.paper; ctx.fillRect(-150, -740, 300, 76); ctx.strokeStyle = '#151515'; ctx.lineWidth = 4; ctx.strokeRect(-142, -732, 284, 60);
+  ctx.font = '40px Serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillStyle = '#151515'; ctx.fillText(e.label || 'COLEGIO', 0, -700);
+  ctx.fillStyle = '#2e2e2e'; ctx.fillRect(-190, -520, 380, 14); ctx.fillRect(-190, -60, 380, 14);
+  for (let k = 0; k < 9; k++) { const x = -170 + k * 42.5; ctx.fillRect(x - 5, -540, 10, 540); ctx.beginPath(); ctx.moveTo(x - 10, -540); ctx.lineTo(x, -566); ctx.lineTo(x + 10, -540); ctx.fill(); }
+  ctx.restore(); }
+function bench(ctx, e, t) { ctx.save(); ctx.translate(e.x, e.y); ctx.scale(e.s || 1, e.s || 1);
+  ctx.fillStyle = '#1a1a1a'; ctx.fillRect(-210, -200, 22, 200); ctx.fillRect(188, -200, 22, 200); ctx.fillRect(-200, -440, 18, 260); ctx.fillRect(182, -440, 18, 260);
+  ctx.fillStyle = '#4a4a4a'; for (let k = 0; k < 3; k++) ctx.fillRect(-240, -230 + k * 26, 480, 18);
+  ctx.fillStyle = '#3e3e3e'; for (let k = 0; k < 3; k++) ctx.fillRect(-235, -440 + k * 46, 470, 30);
+  ctx.fillStyle = '#5c5c5c'; ctx.fillRect(-240, -232, 480, 6); ctx.restore(); }
 function stairs(ctx, e, t) { ctx.save(); ctx.translate(e.x, e.y); ctx.scale(e.s || 1, e.s || 1); const n = 5, sw = 90, sh = 90;
   for (let k = 0; k < n; k++) { const x0 = -225 + k * sw; ctx.fillStyle = k % 2 ? '#3a3a3a' : '#444'; ctx.fillRect(x0, -(k + 1) * sh, 450 - k * sw, sh); ctx.fillStyle = '#5c5c5c'; ctx.fillRect(x0, -(k + 1) * sh, 450 - k * sw, 10); }
   ctx.strokeStyle = '#bdbdbd'; ctx.lineWidth = 8; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(-225, -170); ctx.lineTo(225, -620); ctx.stroke(); ctx.lineWidth = 5; for (let k = 0; k <= 5; k++) { const x = -205 + k * 86, yb = -sh * Math.min(n, Math.floor((x + 225) / sw) + 1); ctx.beginPath(); ctx.moveTo(x, yb); ctx.lineTo(x, -190 - (x + 205)); ctx.stroke(); }
@@ -215,7 +228,7 @@ function drawEls(ctx, i, t) { const sc = SC[i]; const cdy = cardShift(sc); (sc.e
   if (e.moveTo && e.moveAt !== undefined) { const m = eIO(clamp((t - wordT(i, e.moveAt)) / .7)); pe.x = lerp(e.x, e.moveTo[0], m); pe.y = lerp(e.y, e.moveTo[1], m); }
   ctx.save(); ctx.globalAlpha = e.at !== undefined && ['card', 'big', 'cta', 'pendant'].indexOf(e.t) < 0 ? eOut(q) : 1;
   if (e.t === 'mime') { const g = e.glowAt !== undefined ? clamp((t - wordT(i, e.glowAt)) / .6) : (e.glow ?? 0); mime(ctx, pe, t, g); }
-  else if (e.t === 'cig') cig(ctx, pe, t); else if (e.t === 'box') box(ctx, pe, t, i); else if (e.t === 'cup') cup(ctx, pe, t); else if (e.t === 'clock') clock(ctx, pe, t, i); else if (e.t === 'glass') glass(ctx, pe, t); else if (e.t === 'busstop') busstop(ctx, pe, t); else if (e.t === 'door') door(ctx, pe, t); else if (e.t === 'desk') desk(ctx, pe, t, i); else if (e.t === 'stairs') stairs(ctx, pe, t); else if (e.t === 'cart') cart(ctx, pe, t); else if (e.t === 'bag') bag(ctx, pe, t); else if (e.t === 'dog') dog(ctx, pe, t); else if (e.t === 'snack') snack(ctx, pe, t); else if (e.t === 'phone') phone(ctx, pe, t, i); else if (e.t === 'window') windowEl(ctx, pe, t, i);
+  else if (e.t === 'cig') cig(ctx, pe, t); else if (e.t === 'box') box(ctx, pe, t, i); else if (e.t === 'cup') cup(ctx, pe, t); else if (e.t === 'clock') clock(ctx, pe, t, i); else if (e.t === 'glass') glass(ctx, pe, t); else if (e.t === 'busstop') busstop(ctx, pe, t); else if (e.t === 'door') door(ctx, pe, t); else if (e.t === 'desk') desk(ctx, pe, t, i); else if (e.t === 'stairs') stairs(ctx, pe, t); else if (e.t === 'cart') cart(ctx, pe, t); else if (e.t === 'bag') bag(ctx, pe, t); else if (e.t === 'dog') dog(ctx, pe, t); else if (e.t === 'snack') snack(ctx, pe, t); else if (e.t === 'phone') phone(ctx, pe, t, i); else if (e.t === 'window') windowEl(ctx, pe, t, i); else if (e.t === 'gate') gate(ctx, pe, t); else if (e.t === 'bench') bench(ctx, pe, t);
   else if (e.t === 'pendant') pendantBig(ctx, e, t, i); else if (e.t === 'card') card(ctx, e, t, i); else if (e.t === 'big') bigText(ctx, e, t, i); else if (e.t === 'cta') ctaEl(ctx, e, t, i);
   ctx.restore(); }); }
 function drawScene(ctx, i, t) { const sc = SC[i], bg = sc.bg || {}; const st = T.scenes[i].start, en = T.scenes[i].end, c = sc.cam || {}; const p = eIO(clamp((t - st) / Math.max(.1, en - st)));

@@ -1,0 +1,75 @@
+{
+ "account": "oficial",
+ "target": "tiktok-valkyra.oficial",
+ "style": "mudo",
+ "topic": "El piti de dejar a los niños en el cole (por la mañana, en la puerta del colegio): te das la vuelta y lo primero es encender un cigarro; no lo pide el tabaco, lo pide tu primer rato a solas después del caos de la mañana; truco de hoy en tres pasos: 1) vuelve por otra calle, 2) el tabaco se queda en casa, no en el bolsillo, 3) siéntate cinco minutos al sol en un banco, ese rato es tuyo; si aprietan, lo que te calmaba era la calada larga, no el humo: Valkyra, con su orificio calibrado, te marca esa calada sin humo",
+ "pillar": "truco",
+ "hook": "frase-identificacion",
+ "cta": "compartir",
+ "scenes": [
+  {"say": "Dejas a los peques en el cole, te das la vuelta y… el piti.",
+   "caption": "Dejas a los peques en el *cole,* te das la vuelta y… el *piti.*",
+   "instant": true, "bg": {"spotX": 540, "dark": 0.2}, "cam": {"z0": 1.0, "z1": 1.07, "cy": 1180},
+   "els": [
+    {"t": "gate", "x": 760, "y": 1560, "s": 0.85},
+    {"t": "mime", "x": 330, "y": 1620, "s": 1.1, "who": "el", "moustache": true, "face": "smile", "faceAt": ["piti", "o"], "pose": "wave", "poseAt": ["vuelta", "rest"]},
+    {"t": "cig", "x": 130, "y": 1600, "s": 0.6, "face": "sly", "at": "piti"}
+   ]},
+  {"say": "No es el tabaco: es tu primer rato a solas tras el caos.",
+   "caption": "No es el *tabaco:* es tu primer rato a solas tras el *caos.*",
+   "bg": {"spotX": 480, "dark": 0.25},
+   "els": [
+    {"t": "card", "text": "el tabaco", "x": 540, "y": 620, "w": 480, "h": 130, "size": 60, "strike": "rato", "at": "tabaco"},
+    {"t": "card", "text": "tu primer rato a solas", "x": 540, "y": 790, "w": 720, "h": 130, "size": 56, "color": "gold", "at": "rato"},
+    {"t": "clock", "x": 230, "y": 1560, "s": 0.9, "ringAt": "caos"},
+    {"t": "mime", "x": 560, "y": 1620, "s": 1.1, "who": "ella", "face": "sad", "faceAt": ["rato", "calm"], "pose": "up", "poseAt": ["rato", "rest"]},
+    {"t": "cig", "x": 860, "y": 1600, "s": 0.6, "face": "happy", "faceAt": ["rato", "grumpy"]}
+   ]},
+  {"say": "Uno: vuelve por otra calle. Dos: el tabaco, en casa.",
+   "caption": "*Uno:* vuelve por otra calle. *Dos:* el tabaco, en *casa.*",
+   "bg": {"spotX": 600, "warm": 0.3}, "cam": {"z0": 1.0, "z1": 1.05},
+   "els": [
+    {"t": "card", "text": "1. Vuelve por otra calle", "x": 540, "y": 620, "w": 760, "h": 130, "size": 56, "font": "serif", "at": "Uno"},
+    {"t": "card", "text": "2. El tabaco, en casa", "x": 540, "y": 790, "w": 700, "h": 130, "size": 56, "font": "serif", "color": "gold", "at": "Dos"},
+    {"t": "gate", "x": 200, "y": 1560, "s": 0.7},
+    {"t": "mime", "x": 480, "y": 1620, "s": 1.05, "who": "el", "moustache": true, "face": "serious", "faceAt": ["casa", "smile"], "pose": "point", "poseAt": ["Dos", "rest"], "moveTo": [640, 1620], "moveAt": "calle"},
+    {"t": "cig", "x": 880, "y": 1600, "s": 0.55, "face": "scared", "at": "Dos", "exit": "casa"}
+   ]},
+  {"say": "Tres: cinco minutos al sol en un banco. Ese rato es tuyo.",
+   "caption": "*Tres:* cinco minutos al sol en un *banco.* Ese rato es *tuyo.*",
+   "bg": {"spotX": 540, "warm": 0.6}, "cam": {"z0": 1.0, "z1": 1.04},
+   "els": [
+    {"t": "card", "text": "3. Cinco minutos en un banco", "x": 540, "y": 640, "w": 840, "h": 140, "size": 54, "font": "serif", "color": "gold", "at": "Tres"},
+    {"t": "bench", "x": 640, "y": 1560, "s": 0.95, "at": "banco"},
+    {"t": "cup", "x": 640, "y": 1340, "s": 0.8, "at": "tuyo"},
+    {"t": "mime", "x": 300, "y": 1620, "s": 1.1, "who": "ella", "face": "o", "faceAt": ["tuyo", "smile"], "pose": "rest", "poseAt": ["sol", "up"]}
+   ]},
+  {"say": "¿Y si aprietan igual? Te calmaba la calada larga, no el humo.",
+   "caption": "¿Y si aprietan igual? Te calmaba la *calada larga,* no el humo.",
+   "bg": {"spotX": 540, "warm": 1}, "cam": {"z0": 1.0, "z1": 1.04},
+   "els": [
+    {"t": "box", "x": 540, "y": 1600, "s": 0.85, "openAt": "calada"},
+    {"t": "mime", "x": 230, "y": 1640, "s": 1.0, "who": "el", "moustache": true, "face": "o", "faceAt": ["calada", "smile"], "pose": "rest", "poseAt": ["calada", "point"]},
+    {"t": "cig", "x": 850, "y": 1600, "s": 0.6, "face": "grumpy", "faceAt": ["calada", "angry"], "exit": "humo"}
+   ]},
+  {"say": "Valkyra: su orificio calibrado te marca esa calada, sin humo.",
+   "caption": "*Valkyra:* su orificio calibrado te marca esa *calada,* sin humo.",
+   "bg": {"spotX": 540, "warm": 1}, "cam": {"z0": 1.25, "z1": 1.35, "cy": 1180},
+   "els": [
+    {"t": "bench", "x": 300, "y": 1560, "s": 0.8},
+    {"t": "mime", "x": 620, "y": 1640, "s": 1.25, "who": "el", "moustache": true, "face": "calm", "pose": "lips", "glow": 1}
+   ]},
+  {"say": "Tu rato, sin humo. Síguenos y pásaselo a otro padre o madre.",
+   "caption": "Tu rato, sin *humo.* Síguenos y *pásaselo* a otro padre o madre.",
+   "bg": {"spotX": 540, "warm": 1, "dark": 0.35},
+   "els": [
+    {"t": "pendant", "x": 540, "y": 600, "s": 1.0},
+    {"t": "big", "text": "Valkyra", "x": 540, "y": 1000, "size": 150},
+    {"t": "cta", "x": 540, "y": 1170, "items": [{"text": "Síguenos", "at": "Síguenos"}, {"text": "Compártelo", "at": "pásaselo"}]}
+   ]}
+ ],
+ "caption": "Dejas a los peques en la puerta del cole, te das la vuelta y lo primero que buscas es el piti 🚬🎒 No te lo pide el tabaco: te lo pide tu primer rato a solas después del caos de la mañana (desayunos, mochilas, prisas). Truco para mañana: 1) vuelve por otra calle; 2) el tabaco se queda en casa, no en el bolsillo; 3) siéntate cinco minutos al sol en un banco, ese rato es tuyo. ¿Y si las ganas aprietan igual? Lo que te calmaba del cigarro era la calada larga, no el humo. Valkyra tiene un orificio calibrado que te marca ese ritmo largo, sin humo, para encontrar la calma con tu propia respiración (en el perfil). ¿Cuál es tu momento de la mañana más difícil sin fumar? Pásaselo a quien hace la ruta del cole contigo 👇",
+ "hashtags": ["#dejardefumar", "#sintabaco", "#ganasdefumar", "#mañanas", "#padres", "#valkyra"],
+ "cover": {"title": ["El piti de", "la puerta", "del *cole*"], "t": 1.2},
+ "tiktok_title": "El piti de la puerta del cole no te lo pide el tabaco"
+}
