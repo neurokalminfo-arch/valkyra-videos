@@ -248,7 +248,19 @@ function plant(ctx, e, t) { ctx.save(); ctx.translate(e.x, e.y); ctx.rotate((e.r
   ctx.fillStyle = '#5A4030'; ctx.beginPath(); ctx.ellipse(0, -80, 118, 12, 0, Math.PI, 0); ctx.fill();
   if (e.water) { ctx.fillStyle = '#7FB2E5'; ctx.strokeStyle = C.blue; ctx.lineWidth = 2.5; for (let k = 0; k < 6; k++) { const ph = (t * 1.6 + k / 6) % 1, xx = -70 + (k * 37) % 150, yy = -420 + ph * 330; ctx.globalAlpha = 1 - ph * .5; ctx.beginPath(); ctx.moveTo(xx, yy - 18); ctx.quadraticCurveTo(xx + 11, yy, xx, yy + 8); ctx.quadraticCurveTo(xx - 11, yy, xx, yy - 18); ctx.fill(); ctx.stroke(); } ctx.globalAlpha = 1; }
   face(ctx, 0, 50, 1.2, e.face || 'smile', t); ctx.restore(); }
-const DRAW = { cig, mug, plate, hand, pendant, moon, door, shoes, phone, clock, car, light, glass, window: window_, tv, mandarin, remote, kettle, brush, laptop, moka, plant };
+function gift(ctx, e, t) { ctx.save(); ctx.translate(e.x, e.y + (e.shake ? Math.sin(t * 40) * 3 : 0)); ctx.rotate((e.rot || 0) * Math.PI / 180 + (e.shake ? Math.sin(t * 23) * .03 : 0)); ctx.scale(e.s || 1, e.s || 1);
+  const red = '#D2543F', rib = C.gold;
+  const box = () => { ctx.beginPath(); ctx.roundRect(-150, -60, 300, 220, 10); }; fillPath(ctx, box, red); hatch(ctx, () => { ctx.beginPath(); ctx.rect(70, -60, 80, 220); box(); }, 70, -60, 150, 160, 12, 'rgba(90,20,10,.4)'); inkStroke(ctx, box, 5.5);
+  const lid = () => { ctx.beginPath(); ctx.roundRect(-170, -110, 340, 60, 10); }; fillPath(ctx, lid, '#E0664F'); inkStroke(ctx, lid, 5.5);
+  const vr = () => { ctx.beginPath(); ctx.rect(-24, -110, 48, 270); }; fillPath(ctx, vr, rib); inkStroke(ctx, vr, 4);
+  if (e.open) { ctx.strokeStyle = C.blue; ctx.lineWidth = 3.5; ctx.setLineDash([10, 10]); ctx.beginPath(); ctx.moveTo(-150, 40); ctx.lineTo(150, 40); ctx.stroke(); ctx.setLineDash([]); }
+  const bowL = () => { ctx.beginPath(); ctx.moveTo(0, -112); ctx.bezierCurveTo(-60, -190, -130, -150, -70, -112); ctx.closePath(); };
+  const bowR = () => { ctx.beginPath(); ctx.moveTo(0, -112); ctx.bezierCurveTo(60, -190, 130, -150, 70, -112); ctx.closePath(); };
+  const wob = Math.sin(t * 3) * .05; ctx.save(); ctx.rotate(wob); fillPath(ctx, bowL, rib); fillPath(ctx, bowR, rib); hatch(ctx, bowR, 0, -180, 130, -110, 11, 'rgba(120,80,10,.45)'); inkStroke(ctx, bowL, 4.5); inkStroke(ctx, bowR, 4.5);
+  const knot = () => { ctx.beginPath(); ctx.ellipse(0, -114, 20, 16, 0, 0, 6.28); }; fillPath(ctx, knot, C.goldL); inkStroke(ctx, knot, 4); ctx.restore();
+  if (e.tag) { inkStroke(ctx, () => { ctx.beginPath(); ctx.moveTo(150, -60); ctx.lineTo(200, -10); }, 3); const tg = () => { ctx.beginPath(); ctx.roundRect(190, -10, 70, 44, 6); }; fillPath(ctx, tg, C.white); inkStroke(ctx, tg, 3.5); }
+  ctx.fillStyle = C.white; ctx.beginPath(); ctx.ellipse(-80, 60, 50, 46, 0, 0, 6.28); ctx.fill(); face(ctx, -80, 58, 1.0, e.face || 'smile', t); ctx.restore(); }
+const DRAW = { cig, mug, plate, hand, pendant, moon, door, shoes, phone, clock, car, light, glass, window: window_, tv, mandarin, remote, kettle, brush, laptop, moka, plant, gift };
 function drawEls(ctx, i, t) { const sc = SC[i]; (sc.els || []).forEach(e => {
   if (DRAW[e.t]) { const ta = e.at !== undefined ? wordT(i, e.at) : -99; const p = clamp((t - ta) / .3); if (p <= 0) return; const pe = { ...e }; if (e.faceAt && t >= wordT(i, e.faceAt[0])) pe.face = e.faceAt[1]; if (e.holdAt && t >= wordT(i, e.holdAt[0])) pe.hold = e.holdAt[1]; if (e.onAt && t >= wordT(i, e.onAt[0])) pe.on = e.onAt[1];
     if (e.exit !== undefined) { const q = clamp((t - wordT(i, e.exit)) / .5); pe.x = e.x + eIO(q) * 900; pe.rot = (e.rot || 0) + q * 60; }
