@@ -1,0 +1,366 @@
+{
+ "account": "oficial",
+ "target": "tiktok-valkyra.oficial",
+ "style": "mudo",
+ "topic": "El piti del coche antes de entrar a currar (por la mañana, en el aparcamiento del trabajo): aparcas, apagas el motor y te quedas dentro fumando; no lo pide el tabaco, lo piden tus últimos minutos antes de fichar; truco de hoy en dos pasos: 1) guarda tu canción favorita para el último tramo del camino (esos son tus minutos), 2) motor apagado y sales del coche, sin quedarte dentro; si aprietan, lo que te calmaba era la calada larga, no el humo: Valkyra, con su orificio calibrado, te marca esa calada sin humo",
+ "pillar": "truco",
+ "hook": "pregunta",
+ "cta": "guardar",
+ "scenes": [
+  {
+   "say": "¿Tú también fumas en el coche antes de entrar al curro?",
+   "caption": "¿Tú también fumas en el *coche* antes de entrar al *curro?*",
+   "instant": true,
+   "bg": {
+    "spotX": 560,
+    "dark": 0.2
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.07,
+    "cy": 1200
+   },
+   "els": [
+    {
+     "t": "car",
+     "x": 650,
+     "y": 1560,
+     "s": 0.95,
+     "offAt": "entrar"
+    },
+    {
+     "t": "mime",
+     "x": 320,
+     "y": 1640,
+     "s": 1.05,
+     "who": "el",
+     "moustache": true,
+     "face": "serious",
+     "faceAt": [
+      "curro",
+      "o"
+     ],
+     "pose": "rest"
+    },
+    {
+     "t": "cig",
+     "x": 120,
+     "y": 1600,
+     "s": 0.55,
+     "face": "sly",
+     "at": "fumas"
+    }
+   ]
+  },
+  {
+   "say": "No es el tabaco: son tus últimos minutos antes de fichar.",
+   "caption": "No es el *tabaco:* son tus últimos *minutos* antes de fichar.",
+   "bg": {
+    "spotX": 500,
+    "dark": 0.25
+   },
+   "els": [
+    {
+     "t": "card",
+     "text": "el tabaco",
+     "x": 540,
+     "y": 620,
+     "w": 480,
+     "h": 130,
+     "size": 60,
+     "strike": "minutos",
+     "at": "tabaco"
+    },
+    {
+     "t": "card",
+     "text": "tus minutos antes de fichar",
+     "x": 540,
+     "y": 790,
+     "w": 800,
+     "h": 130,
+     "size": 54,
+     "color": "gold",
+     "at": "minutos"
+    },
+    {
+     "t": "door",
+     "x": 800,
+     "y": 1560,
+     "s": 0.85,
+     "label": "OFICINA"
+    },
+    {
+     "t": "mime",
+     "x": 380,
+     "y": 1620,
+     "s": 1.1,
+     "who": "ella",
+     "face": "sad",
+     "faceAt": [
+      "minutos",
+      "calm"
+     ],
+     "pose": "rest",
+     "poseAt": [
+      "fichar",
+      "point"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Uno: tu canción favorita, en el último tramo del camino.",
+   "caption": "*Uno:* tu canción favorita, en el último tramo del *camino.*",
+   "bg": {
+    "spotX": 600,
+    "warm": 0.3
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "els": [
+    {
+     "t": "card",
+     "text": "1. Tu canción, en el último tramo",
+     "x": 540,
+     "y": 640,
+     "w": 860,
+     "h": 140,
+     "size": 50,
+     "font": "serif",
+     "color": "gold",
+     "at": "Uno"
+    },
+    {
+     "t": "car",
+     "x": 340,
+     "y": 1560,
+     "s": 0.9,
+     "drive": true,
+     "moveTo": [
+      500,
+      1560
+     ],
+     "moveAt": "canción"
+    },
+    {
+     "t": "cig",
+     "x": 900,
+     "y": 1600,
+     "s": 0.55,
+     "face": "grumpy",
+     "faceAt": [
+      "camino",
+      "angry"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Dos: apagas el motor y sales. No te quedes dentro.",
+   "caption": "*Dos:* apagas el motor y *sales.* No te quedes dentro.",
+   "bg": {
+    "spotX": 540,
+    "warm": 0.5
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.04
+   },
+   "els": [
+    {
+     "t": "card",
+     "text": "2. Motor apagado: fuera del coche",
+     "x": 540,
+     "y": 640,
+     "w": 860,
+     "h": 140,
+     "size": 50,
+     "font": "serif",
+     "color": "gold",
+     "at": "Dos"
+    },
+    {
+     "t": "car",
+     "x": 300,
+     "y": 1560,
+     "s": 0.85,
+     "offAt": "motor"
+    },
+    {
+     "t": "mime",
+     "x": 560,
+     "y": 1640,
+     "s": 1.05,
+     "who": "el",
+     "moustache": true,
+     "face": "o",
+     "faceAt": [
+      "sales",
+      "smile"
+     ],
+     "pose": "rest",
+     "poseAt": [
+      "sales",
+      "wave"
+     ],
+     "moveTo": [
+      760,
+      1640
+     ],
+     "moveAt": "sales"
+    },
+    {
+     "t": "cig",
+     "x": 880,
+     "y": 1600,
+     "s": 0.5,
+     "face": "scared",
+     "at": "motor",
+     "exit": "dentro"
+    }
+   ]
+  },
+  {
+   "say": "¿Aprietan las ganas? Te calmaba la calada, no el humo.",
+   "caption": "¿Aprietan las ganas? Te calmaba la *calada,* no el humo.",
+   "bg": {
+    "spotX": 540,
+    "warm": 1
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.04
+   },
+   "els": [
+    {
+     "t": "box",
+     "x": 560,
+     "y": 1600,
+     "s": 0.85,
+     "openAt": "calada"
+    },
+    {
+     "t": "mime",
+     "x": 230,
+     "y": 1640,
+     "s": 1.0,
+     "who": "ella",
+     "face": "serious",
+     "faceAt": [
+      "calada",
+      "smile"
+     ],
+     "pose": "rest",
+     "poseAt": [
+      "calada",
+      "point"
+     ]
+    },
+    {
+     "t": "cig",
+     "x": 860,
+     "y": 1600,
+     "s": 0.6,
+     "face": "angry",
+     "faceAt": [
+      "calada",
+      "sad"
+     ],
+     "exit": "humo"
+    }
+   ]
+  },
+  {
+   "say": "Valkyra: su orificio te marca la calada larga, sin humo.",
+   "caption": "*Valkyra:* su orificio te marca la *calada larga,* sin humo.",
+   "bg": {
+    "spotX": 540,
+    "warm": 1
+   },
+   "cam": {
+    "z0": 1.25,
+    "z1": 1.35,
+    "cy": 1180
+   },
+   "els": [
+    {
+     "t": "car",
+     "x": 280,
+     "y": 1560,
+     "s": 0.75,
+     "offAt": "Valkyra"
+    },
+    {
+     "t": "mime",
+     "x": 680,
+     "y": 1640,
+     "s": 1.25,
+     "who": "el",
+     "moustache": true,
+     "face": "calm",
+     "pose": "lips",
+     "glowAt": "orificio"
+    }
+   ]
+  },
+  {
+   "say": "Tus minutos, sin humo. Síguenos y guárdalo para el lunes.",
+   "caption": "Tus minutos, sin *humo.* Síguenos y *guárdalo* para el lunes.",
+   "bg": {
+    "spotX": 540,
+    "warm": 1,
+    "dark": 0.35
+   },
+   "els": [
+    {
+     "t": "pendant",
+     "x": 540,
+     "y": 600,
+     "s": 1.0
+    },
+    {
+     "t": "big",
+     "text": "Valkyra",
+     "x": 540,
+     "y": 1000,
+     "size": 150
+    },
+    {
+     "t": "cta",
+     "x": 540,
+     "y": 1170,
+     "items": [
+      {
+       "text": "Síguenos",
+       "at": "Síguenos"
+      },
+      {
+       "text": "Guárdalo",
+       "at": "guárdalo"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "caption": "Aparcas en el curro, apagas el motor… y te quedas cinco minutos dentro del coche con el piti 🚬🚗 No te lo pide el tabaco: te lo piden tus últimos minutos tranquilo antes de fichar. Truco para el lunes: 1) guarda tu canción favorita para el último tramo del camino, esos son tus minutos; 2) en cuanto apagas el motor, sales del coche, sin quedarte dentro. ¿Y si las ganas aprietan igual? Lo que te calmaba del cigarro era la calada larga, no el humo. Valkyra tiene un orificio calibrado que te marca ese ritmo largo, sin humo, para encontrar la calma con tu propia respiración (en el perfil). ¿Qué canción pondrías en ese último tramo? Te leo 👇",
+ "hashtags": [
+  "#dejardefumar",
+  "#sintabaco",
+  "#ganasdefumar",
+  "#trabajo",
+  "#coche",
+  "#valkyra"
+ ],
+ "cover": {
+  "title": [
+   "El piti del",
+   "coche antes",
+   "del *curro*"
+  ],
+  "t": 1.2
+ },
+ "tiktok_title": "El piti del coche antes de entrar al curro"
+}
