@@ -1,0 +1,390 @@
+{
+ "type": "carrusel",
+ "style": "ilustrado",
+ "lang": "it",
+ "source": "2026-12-11-llamada-larga-ilustrado",
+ "topic": "[IT] Carosello: la sigaretta delle telefonate lunghe (con la sorella o un'amica, sul balcone). Storia in prima persona: non era voglia, era la mano libera; tre cose: cambiare posto (non il balcone), occupare l'altra mano (tazza calda, penna, elastico), camminare se va per le lunghe (auricolari, giro dell'isolato); a fine chiamata, se stringe, calmava il tiro lungo, non il fumo: il foro calibrato del ciondolo ridà quel ritmo; il bello era la chiacchierata; Valkyra nel link in bio",
+ "hook": "lista",
+ "pillar": "truco",
+ "cta": "guardar",
+ "slides": [
+  {
+   "bg": {
+    "type": "city",
+    "dusk": true,
+    "moonX": 1010
+   },
+   "cam": {
+    "z0": 1.2,
+    "z1": 1.2,
+    "cx": 560,
+    "cy": 1200
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "top": "#C2873A",
+     "hairC": "#3A2A22",
+     "s": 0.85,
+     "x": 600,
+     "y": 1720,
+     "face": "flat",
+     "pose": "call",
+     "look": 1
+    },
+    {
+     "t": "thought",
+     "x": 850,
+     "y": 1000,
+     "s": 0.75
+    },
+    {
+     "t": "text",
+     "text": "3 cose per telefonare",
+     "x": 540,
+     "y": 400,
+     "size": 90
+    },
+    {
+     "t": "text",
+     "text": "senza fumare",
+     "x": 540,
+     "y": 510,
+     "size": 90,
+     "color": "gold"
+    }
+   ],
+   "caption": "Mezz'ora al telefono con mia sorella… e sempre una *sigaretta* in mano."
+  },
+  {
+   "bg": {
+    "type": "city",
+    "dusk": true,
+    "moonX": 1010
+   },
+   "cam": {
+    "z0": 1.5,
+    "z1": 1.5,
+    "cx": 600,
+    "cy": 1250
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "top": "#C2873A",
+     "hairC": "#3A2A22",
+     "s": 0.85,
+     "x": 600,
+     "y": 1720,
+     "face": "worry",
+     "pose": "call",
+     "look": -1
+    },
+    {
+     "t": "text",
+     "text": "Non era voglia:\nera la mano libera",
+     "x": 540,
+     "y": 400,
+     "size": 80,
+     "color": "gold"
+    }
+   ],
+   "caption": "Anni di chiamate sul balcone col *fumo:* le due cose si erano incollate."
+  },
+  {
+   "bg": {
+    "type": "room",
+    "dusk": true,
+    "sofa": true,
+    "plant": true,
+    "sofaX": 640,
+    "wall": "#33402F",
+    "stripe": "#3C4B37",
+    "floor": "#5A3D2C"
+   },
+   "cam": {
+    "z0": 1.2,
+    "z1": 1.2,
+    "cx": 600,
+    "cy": 1150
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "top": "#C2873A",
+     "hairC": "#3A2A22",
+     "s": 1.0,
+     "x": 600,
+     "y": 1640,
+     "face": "calm",
+     "pose": "call",
+     "look": -1
+    },
+    {
+     "t": "blanket",
+     "x": 600,
+     "y": 1600,
+     "color": "#B5654A"
+    },
+    {
+     "t": "text",
+     "text": "1 · Cambia posto",
+     "x": 540,
+     "y": 360,
+     "size": 80,
+     "color": "gold"
+    }
+   ],
+   "caption": "Uno: non chiamo più dal *balcone.* Mi siedo sul divano o in cucina."
+  },
+  {
+   "bg": {
+    "type": "room",
+    "dusk": true,
+    "sofa": true,
+    "plant": true,
+    "sofaX": 640,
+    "wall": "#33402F",
+    "stripe": "#3C4B37",
+    "floor": "#5A3D2C"
+   },
+   "cam": {
+    "z0": 1.35,
+    "z1": 1.35,
+    "cx": 640,
+    "cy": 1180
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "top": "#C2873A",
+     "hairC": "#3A2A22",
+     "s": 1.0,
+     "x": 600,
+     "y": 1640,
+     "face": "smile",
+     "pose": "call",
+     "look": 1
+    },
+    {
+     "t": "blanket",
+     "x": 600,
+     "y": 1600,
+     "color": "#B5654A"
+    },
+    {
+     "t": "mug",
+     "x": 860,
+     "y": 1430,
+     "s": 1.1,
+     "color": "#6E8FA8"
+    },
+    {
+     "t": "text",
+     "text": "2 · Occupa l'altra mano",
+     "x": 540,
+     "y": 360,
+     "size": 78,
+     "color": "gold"
+    }
+   ],
+   "caption": "Due: la mano libera tiene altro. Una *tazza calda,* una penna, un elastico."
+  },
+  {
+   "bg": {
+    "type": "street",
+    "moonX": 760,
+    "lamp": false,
+    "facadeW": 280,
+    "portalX": 140
+   },
+   "cam": {
+    "z0": 1.15,
+    "z1": 1.15,
+    "cx": 600,
+    "cy": 1200
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "top": "#C2873A",
+     "hairC": "#3A2A22",
+     "s": 0.9,
+     "x": 640,
+     "y": 1760,
+     "face": "smile",
+     "pose": "call"
+    },
+    {
+     "t": "text",
+     "text": "3 · Cammina",
+     "x": 640,
+     "y": 360,
+     "size": 90,
+     "color": "gold"
+    },
+    {
+     "t": "pill",
+     "text": "AURICOLARI E FUORI",
+     "x": 640,
+     "y": 500
+    }
+   ],
+   "caption": "Tre: se la chiamata va per le lunghe, *cammino.* Per casa o fino all'angolo."
+  },
+  {
+   "bg": {
+    "type": "room",
+    "dusk": true,
+    "sofa": true,
+    "plant": true,
+    "sofaX": 640,
+    "wall": "#33402F",
+    "stripe": "#3C4B37",
+    "floor": "#5A3D2C",
+    "winX": 860
+   },
+   "cam": {
+    "z0": 1.65,
+    "z1": 1.65,
+    "cx": 620,
+    "cy": 1200
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "top": "#C2873A",
+     "hairC": "#3A2A22",
+     "s": 1.0,
+     "x": 600,
+     "y": 1640,
+     "face": "calm",
+     "pose": "lips",
+     "collar": true,
+     "glow": 1
+    },
+    {
+     "t": "blanket",
+     "x": 600,
+     "y": 1600,
+     "color": "#B5654A"
+    },
+    {
+     "t": "breath",
+     "x": 660,
+     "y": 1120
+    },
+    {
+     "t": "text",
+     "text": "A fine chiamata,\nse stringe",
+     "x": 540,
+     "y": 390,
+     "size": 80,
+     "color": "gold"
+    }
+   ],
+   "caption": "Mi calmava il tiro lungo, non il fumo. Il *foro calibrato* del ciondolo me lo ridà."
+  },
+  {
+   "bg": {
+    "type": "room",
+    "dusk": true,
+    "sofa": true,
+    "plant": true,
+    "sofaX": 640,
+    "wall": "#33402F",
+    "stripe": "#3C4B37",
+    "floor": "#5A3D2C"
+   },
+   "cam": {
+    "z0": 1.2,
+    "z1": 1.2,
+    "cx": 600,
+    "cy": 1150
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "top": "#C2873A",
+     "hairC": "#3A2A22",
+     "s": 1.0,
+     "x": 600,
+     "y": 1640,
+     "face": "smile",
+     "collar": true,
+     "glow": 0.5
+    },
+    {
+     "t": "blanket",
+     "x": 600,
+     "y": 1600,
+     "color": "#B5654A"
+    },
+    {
+     "t": "heart",
+     "x": 820,
+     "y": 1000,
+     "s": 0.8
+    },
+    {
+     "t": "text",
+     "text": "Il bello era\nla chiacchierata",
+     "x": 540,
+     "y": 400,
+     "size": 90,
+     "color": "gold"
+    }
+   ],
+   "caption": "La sigaretta stava solo *in mezzo.* Richiamala. Stavolta senza."
+  },
+  {
+   "bg": {
+    "type": "end"
+   },
+   "cam": {
+    "z0": 1,
+    "z1": 1
+   },
+   "els": [
+    {
+     "t": "pendant",
+     "x": 540,
+     "y": 430,
+     "s": 1.0
+    },
+    {
+     "t": "text",
+     "text": "Valkyra",
+     "x": 540,
+     "y": 840,
+     "size": 130,
+     "color": "gold"
+    },
+    {
+     "t": "pill",
+     "text": "LINK IN BIO",
+     "x": 540,
+     "y": 980
+    }
+   ],
+   "caption": "Se ti va, *Valkyra* è nel link in bio. Salvalo per la prossima chiamata."
+  }
+ ],
+ "caption": "Mezz'ora al telefono con mia sorella, e la mano libera andava sempre a cercare una sigaretta 📞 Non era voglia di fumare: erano anni di chiamate sul balcone col pacchetto vicino, e le due cose si erano incollate. Adesso faccio tre cose: 1) cambio posto, niente balcone, mi siedo sul divano o in cucina; 2) occupo l'altra mano: una tazza calda, una penna per scarabocchiare, un elastico; 3) se la chiamata va per le lunghe, cammino, per casa o con gli auricolari fino all'angolo e ritorno. E se a fine chiamata la voglia stringe, mi ricordo che a calmarmi era il tiro lungo, non il fumo: porto il ciondolo alle labbra e il suo foro calibrato riporta il respiro a quel ritmo lungo, senza fumo. Il bello era la chiacchierata, la sigaretta stava solo in mezzo 💛 Se ti va di conoscerla, Valkyra è nel link in bio. Salvalo per la prossima telefonata: tu con chi stai più a lungo al telefono?",
+ "hashtags": [
+  "#smetteredifumare",
+  "#senzafumo",
+  "#vogliadifumare",
+  "#consigli",
+  "#calma",
+  "#valkyra"
+ ],
+ "tiktok_title": "3 cose per telefonare senza fumare"
+}
