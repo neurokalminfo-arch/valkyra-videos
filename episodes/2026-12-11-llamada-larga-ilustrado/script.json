@@ -1,0 +1,400 @@
+{
+ "account": "calma",
+ "target": "tiktok-calma.valkyra",
+ "slot": "pm",
+ "type": "carrusel",
+ "style": "ilustrado",
+ "topic": "El cigarro de las llamadas largas por teléfono (tarde, hablando con tu hermana o una amiga en el balcón): no es falta de voluntad, años de llamar con el piti en la mano libre han unido las dos cosas; plan de 3 pasos: 1) cambia de sitio (ni balcón ni donde fumabas), 2) ocupa la otra mano (taza caliente, boli para garabatear, una goma), 3) si va para largo, habla caminando (auriculares, vuelta a la manzana); al colgar, si aprietan, lo que calmaba era la calada larga, no el humo: el colgante de Valkyra, con su orificio calibrado, marca ese ritmo; lo bueno era la conversación, el cigarro solo estaba en medio",
+ "pillar": "truco",
+ "hook": "lista",
+ "cta": "guardar",
+ "slides": [
+  {
+   "bg": {
+    "type": "city",
+    "dusk": true,
+    "moonX": 1010
+   },
+   "cam": {
+    "z0": 1.2,
+    "z1": 1.2,
+    "cx": 560,
+    "cy": 1200
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "top": "#C2873A",
+     "hairC": "#3A2A22",
+     "s": 0.85,
+     "x": 600,
+     "y": 1720,
+     "face": "flat",
+     "pose": "call",
+     "look": 1
+    },
+    {
+     "t": "thought",
+     "x": 850,
+     "y": 1000,
+     "s": 0.75
+    },
+    {
+     "t": "text",
+     "text": "3 cosas para hablar",
+     "x": 540,
+     "y": 400,
+     "size": 90
+    },
+    {
+     "t": "text",
+     "text": "por teléfono sin fumar",
+     "x": 540,
+     "y": 510,
+     "size": 90,
+     "color": "gold"
+    }
+   ],
+   "caption": "Media hora al teléfono con tu hermana… y siempre con un *cigarro* en la mano."
+  },
+  {
+   "bg": {
+    "type": "city",
+    "dusk": true,
+    "moonX": 1010
+   },
+   "cam": {
+    "z0": 1.5,
+    "z1": 1.5,
+    "cx": 600,
+    "cy": 1250
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "top": "#C2873A",
+     "hairC": "#3A2A22",
+     "s": 0.85,
+     "x": 600,
+     "y": 1720,
+     "face": "worry",
+     "pose": "call",
+     "look": -1
+    },
+    {
+     "t": "text",
+     "text": "No es falta de voluntad:\nes la mano libre",
+     "x": 540,
+     "y": 400,
+     "size": 80,
+     "color": "gold"
+    }
+   ],
+   "caption": "Años hablando en el balcón con el *piti* han unido las dos cosas. Se puede separar."
+  },
+  {
+   "bg": {
+    "type": "room",
+    "dusk": true,
+    "sofa": true,
+    "plant": true,
+    "sofaX": 640,
+    "wall": "#33402F",
+    "stripe": "#3C4B37",
+    "floor": "#5A3D2C"
+   },
+   "cam": {
+    "z0": 1.2,
+    "z1": 1.2,
+    "cx": 600,
+    "cy": 1150
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "top": "#C2873A",
+     "hairC": "#3A2A22",
+     "s": 1.0,
+     "x": 600,
+     "y": 1640,
+     "face": "calm",
+     "pose": "call",
+     "look": -1
+    },
+    {
+     "t": "blanket",
+     "x": 600,
+     "y": 1600,
+     "color": "#B5654A"
+    },
+    {
+     "t": "text",
+     "text": "1 · Cambia de sitio",
+     "x": 540,
+     "y": 360,
+     "size": 80,
+     "color": "gold"
+    }
+   ],
+   "caption": "Uno: no llames desde el *balcón* ni donde fumabas. Siéntate en el sofá o en la cocina."
+  },
+  {
+   "bg": {
+    "type": "room",
+    "dusk": true,
+    "sofa": true,
+    "plant": true,
+    "sofaX": 640,
+    "wall": "#33402F",
+    "stripe": "#3C4B37",
+    "floor": "#5A3D2C"
+   },
+   "cam": {
+    "z0": 1.35,
+    "z1": 1.35,
+    "cx": 640,
+    "cy": 1180
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "top": "#C2873A",
+     "hairC": "#3A2A22",
+     "s": 1.0,
+     "x": 600,
+     "y": 1640,
+     "face": "smile",
+     "pose": "call",
+     "look": 1
+    },
+    {
+     "t": "blanket",
+     "x": 600,
+     "y": 1600,
+     "color": "#B5654A"
+    },
+    {
+     "t": "mug",
+     "x": 860,
+     "y": 1430,
+     "s": 1.1,
+     "color": "#6E8FA8"
+    },
+    {
+     "t": "text",
+     "text": "2 · Ocupa la otra mano",
+     "x": 540,
+     "y": 360,
+     "size": 78,
+     "color": "gold"
+    }
+   ],
+   "caption": "Dos: la mano libre, con algo. Una *taza caliente,* un boli para garabatear, una goma."
+  },
+  {
+   "bg": {
+    "type": "street",
+    "moonX": 760,
+    "lamp": false,
+    "facadeW": 280,
+    "portalX": 140
+   },
+   "cam": {
+    "z0": 1.15,
+    "z1": 1.15,
+    "cx": 600,
+    "cy": 1200
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "top": "#C2873A",
+     "hairC": "#3A2A22",
+     "s": 0.9,
+     "x": 640,
+     "y": 1760,
+     "face": "smile",
+     "pose": "call"
+    },
+    {
+     "t": "text",
+     "text": "3 · Camina",
+     "x": 640,
+     "y": 360,
+     "size": 90,
+     "color": "gold"
+    },
+    {
+     "t": "pill",
+     "text": "AURICULARES Y A LA CALLE",
+     "x": 640,
+     "y": 500
+    }
+   ],
+   "caption": "Tres: si la llamada va para largo, *camina.* Por casa o una vuelta a la manzana."
+  },
+  {
+   "bg": {
+    "type": "room",
+    "dusk": true,
+    "sofa": true,
+    "plant": true,
+    "sofaX": 640,
+    "wall": "#33402F",
+    "stripe": "#3C4B37",
+    "floor": "#5A3D2C",
+    "winX": 860
+   },
+   "cam": {
+    "z0": 1.65,
+    "z1": 1.65,
+    "cx": 620,
+    "cy": 1200
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "top": "#C2873A",
+     "hairC": "#3A2A22",
+     "s": 1.0,
+     "x": 600,
+     "y": 1640,
+     "face": "calm",
+     "pose": "lips",
+     "collar": true,
+     "glow": 1
+    },
+    {
+     "t": "blanket",
+     "x": 600,
+     "y": 1600,
+     "color": "#B5654A"
+    },
+    {
+     "t": "breath",
+     "x": 660,
+     "y": 1120
+    },
+    {
+     "t": "text",
+     "text": "Al colgar, si aprietan:\nla calada larga",
+     "x": 540,
+     "y": 390,
+     "size": 80,
+     "color": "gold"
+    }
+   ],
+   "caption": "Te calmaba el aire largo, no el humo. El colgante, con su orificio calibrado, marca ese *ritmo.*"
+  },
+  {
+   "bg": {
+    "type": "room",
+    "dusk": true,
+    "sofa": true,
+    "plant": true,
+    "sofaX": 640,
+    "wall": "#33402F",
+    "stripe": "#3C4B37",
+    "floor": "#5A3D2C"
+   },
+   "cam": {
+    "z0": 1.2,
+    "z1": 1.2,
+    "cx": 600,
+    "cy": 1150
+   },
+   "els": [
+    {
+     "t": "person",
+     "who": "ella",
+     "top": "#C2873A",
+     "hairC": "#3A2A22",
+     "s": 1.0,
+     "x": 600,
+     "y": 1640,
+     "face": "smile",
+     "collar": true,
+     "glow": 0.5
+    },
+    {
+     "t": "blanket",
+     "x": 600,
+     "y": 1600,
+     "color": "#B5654A"
+    },
+    {
+     "t": "heart",
+     "x": 820,
+     "y": 1000,
+     "s": 0.8
+    },
+    {
+     "t": "text",
+     "text": "Lo bueno era\nla conversación",
+     "x": 540,
+     "y": 400,
+     "size": 90,
+     "color": "gold"
+    }
+   ],
+   "caption": "El cigarro solo estaba *en medio.* Llámala otra vez. Esta vez, sin él."
+  },
+  {
+   "bg": {
+    "type": "end"
+   },
+   "cam": {
+    "z0": 1,
+    "z1": 1,
+    "cx": 540,
+    "cy": 1000
+   },
+   "els": [
+    {
+     "t": "pendant",
+     "x": 540,
+     "y": 470,
+     "s": 1.0
+    },
+    {
+     "t": "text",
+     "text": "Valkyra",
+     "x": 540,
+     "y": 880,
+     "size": 130,
+     "color": "gold"
+    },
+    {
+     "t": "pill",
+     "text": "SÍGUENOS",
+     "x": 540,
+     "y": 1030,
+     "fill": "line"
+    },
+    {
+     "t": "pill",
+     "text": "GUÁRDALO",
+     "x": 540,
+     "y": 1140
+    }
+   ],
+   "caption": "Síguenos y *guárdalo* para la próxima llamada larga."
+  }
+ ],
+ "caption": "Media hora al teléfono con tu hermana o tu amiga… y siempre con un cigarro en la mano libre 📞 No es falta de voluntad: años hablando en el balcón con el piti han unido las dos cosas. Para tu próxima llamada larga sin fumar: 1) cambia de sitio, ni el balcón ni donde fumabas (el sofá o la cocina); 2) ocupa la otra mano: una taza caliente, un boli para garabatear, una goma; 3) si va para largo, habla caminando, por casa o con auriculares dando una vuelta a la manzana. Y si al colgar aprietan las ganas: lo que te calmaba era la calada larga, no el humo. El colgante de Valkyra tiene un orificio calibrado que, al llevarlo a los labios, te marca ese ritmo largo sin humo. Lo bueno era la conversación; el cigarro solo estaba en medio 💛 Guárdalo para la próxima llamada. ¿Con quién hablas tú más rato?",
+ "hashtags": [
+  "#dejardefumar",
+  "#sintabaco",
+  "#exfumadora",
+  "#trucos",
+  "#calma",
+  "#valkyra"
+ ],
+ "tiktok_title": "3 cosas para hablar por teléfono sin fumar"
+}
