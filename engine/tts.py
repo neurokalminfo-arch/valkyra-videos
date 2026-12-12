@@ -5,9 +5,11 @@ Escribe voice.mp3 y timing.json dentro de la carpeta del episodio.
 import base64, json, os, re, sys, urllib.request
 
 VOICES = {"calma": "RgXx32WYOGrd7gFNifSf",   # Eva Dorado
-          "oficial": "hvjsm0LgwcoD1EyrNAJI"}  # Carlos
+          "oficial": "hvjsm0LgwcoD1EyrNAJI",  # Carlos
+          "libreta": "RgXx32WYOGrd7gFNifSf"}  # Eva Dorado (Instagram @neurokalm)
 SETTINGS = {"calma": dict(stability=0.55, similarity_boost=0.8, style=0.15, use_speaker_boost=True, speed=0.93),
             "oficial": dict(stability=0.45, similarity_boost=0.8, style=0.3, use_speaker_boost=True, speed=1.0)}
+SETTINGS["libreta"] = SETTINGS["calma"]
 
 ep = sys.argv[1]
 script = json.load(open(os.path.join(ep, "script.json")))

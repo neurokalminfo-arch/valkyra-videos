@@ -106,7 +106,7 @@ def mk_phone(c):
     b = box(0.2, 0.4, 0.025, (0, 0, 0.0125), mat('phone', c.get('color', '#23262F'), 0.3), 0.02)
     s = box(0.18, 0.37, 0.002, (0, 0, 0.026), mat('screen', '#101418', 0.2, emit=c.get('screen', '#9CC8FF'), estr=0 if c.get('down') else 2.0)); return group('phone', [b, s])
 def mk_glass(c):
-    g = cup_shell(0.11, 0.3, (0, 0, 0), mat('glass', '#DDEEF5', 0.05, trans=1.0), 0.008); w = cyl(0.1, 0.2, (0, 0, 0.11), mat('water', '#BFE3F0', 0.02, trans=1.0)); return group('glass', [g, w])
+    g = cup_shell(0.11, 0.3, (0, 0, 0), mat('glass', '#DDEEF5', 0.05, trans=1.0), 0.008); w = cyl(0.1, 0.2, (0, 0, 0.11), mat('water', '#CFEAF5', 0.05, trans=0.35)); return group('glass', [g, w])
 def mk_plant(c):
     pot = cyl(0.17, 0.3, (0, 0, 0.15), mat('pot', '#C9693F', 0.7)); soil = cyl(0.155, 0.01, (0, 0, 0.29), mat('soil', '#3A2618', 0.9))
     lv = mat('leaf', c.get('color', P['accent']), 0.55); ls = []
@@ -129,7 +129,23 @@ def mk_notebook(c):
 def mk_pack(c):
     b = box(0.16, 0.06, 0.24, (0, 0, 0.12), mat('pack', '#F2F0EA', 0.5), 0.008); t = box(0.162, 0.062, 0.06, (0, 0, 0.21), mat('packtop', c.get('color', '#B23A2E'), 0.5), 0.008)
     return group('pack', [b, t])
-MK = dict(cup=mk_cup, mug=mk_mug, ashtray=mk_ashtray, cig=mk_cig, pendant=mk_pendant, toast=mk_toast, phone=mk_phone, glass=mk_glass,
+def mk_spray(c):
+    # pulverizador de limpieza: botella con líquido, cabezal y gatillo (sin marca)
+    bt = mat('spray', c.get('color', '#7FC4C9'), 0.15, trans=0.6); liq = mat('sprayliq', c.get('liquid', '#9FD8DC'), 0.1, trans=0.8)
+    b = cyl(0.075, 0.34, (0, 0, 0.17), bt, 40); b.scale = (1.0, 0.7, 1.0)
+    l = cyl(0.068, 0.22, (0, 0, 0.115), liq, 40); l.scale = (1.0, 0.68, 1.0)
+    sh = sph(0.06, (0, 0, 0.335), bt); sh.scale = (1.2, 0.85, 0.6)
+    nk = cyl(0.032, 0.08, (0, 0, 0.385), mat('spraytrig', c.get('trigger', '#22303C'), 0.4), 24)
+    hd = box(0.15, 0.065, 0.065, (0.035, 0, 0.445), mat('spraycap', c.get('cap', '#F4EEE4'), 0.4), 0.015)
+    tr = box(0.03, 0.045, 0.1, (0.06, 0, 0.38), mat('spraytrig', c.get('trigger', '#22303C'), 0.4), 0.01); tr.rotation_euler = (0, 0.12, 0)
+    lb = box(0.11, 0.004, 0.12, (0, -0.054, 0.17), mat('label', '#FBF7EE', 0.8))
+    return group('spray', [b, l, sh, nk, hd, tr, lb])
+def mk_sponge(c):
+    # esponja de dos capas (amarilla con estropajo verde)
+    a = box(0.24, 0.15, 0.07, (0, 0, 0.035), mat('sponge', c.get('color', '#F2C94C'), 0.95), 0.02)
+    b = box(0.24, 0.15, 0.02, (0, 0, 0.08), mat('scour', c.get('color2', '#4F9A5E'), 0.95), 0.008)
+    return group('sponge', [a, b])
+MK = dict(spray=mk_spray, sponge=mk_sponge, cup=mk_cup, mug=mk_mug, ashtray=mk_ashtray, cig=mk_cig, pendant=mk_pendant, toast=mk_toast, phone=mk_phone, glass=mk_glass,
           plant=mk_plant, candle=mk_candle, sphere=mk_sphere, keys=mk_keys, notebook=mk_notebook, pack=mk_pack)
 
 # ---------- decorados ----------
