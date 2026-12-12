@@ -145,8 +145,15 @@ def mk_sponge(c):
     a = box(0.24, 0.15, 0.07, (0, 0, 0.035), mat('sponge', c.get('color', '#F2C94C'), 0.95), 0.02)
     b = box(0.24, 0.15, 0.02, (0, 0, 0.08), mat('scour', c.get('color2', '#4F9A5E'), 0.95), 0.008)
     return group('sponge', [a, b])
+def mk_lamp(c):
+    m = mat('lampbase', c.get('color', '#8FA58A'), 0.35); base = cyl(0.11, 0.04, (0, 0, 0.02), m); stem = cyl(0.018, 0.36, (0, 0, 0.2), mat('lampstem', '#C9A46A', 0.25, 1.0), 24)
+    bpy.ops.mesh.primitive_cone_add(radius1=0.2, radius2=0.12, depth=0.22, location=(0, 0, 0.47), vertices=48); sh = smooth(setmat(bpy.context.object, mat('shade', '#F6EEDD', 0.8, emit='#FFE2B0', estr=1.5 if c.get('on', True) else 0)))
+    parts = [base, stem, sh]
+    if c.get('on', True):
+        bpy.ops.object.light_add(type='POINT', location=(0, 0, 0.42)); L = bpy.context.object; L.data.color = hexc('#FFD39A')[:3]; L.data.energy = 18; L.data.shadow_soft_size = 0.1; parts.append(L)
+    return group('lamp', parts)
 MK = dict(spray=mk_spray, sponge=mk_sponge, cup=mk_cup, mug=mk_mug, ashtray=mk_ashtray, cig=mk_cig, pendant=mk_pendant, toast=mk_toast, phone=mk_phone, glass=mk_glass,
-          plant=mk_plant, candle=mk_candle, sphere=mk_sphere, keys=mk_keys, notebook=mk_notebook, pack=mk_pack)
+          plant=mk_plant, candle=mk_candle, sphere=mk_sphere, keys=mk_keys, notebook=mk_notebook, pack=mk_pack, lamp=mk_lamp)
 
 # ---------- decorados ----------
 def window(x, z, w, h, kind):

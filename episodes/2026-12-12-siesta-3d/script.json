@@ -1,0 +1,376 @@
+{
+ "account": "calma",
+ "target": "tiktok-calma.valkyra",
+ "style": "3d",
+ "type": "video",
+ "slot": "pm",
+ "topic": "El cigarro al despertar de la siesta del sábado (tarde de invierno, en la habitación): no son ganas de fumar, es modorra; abres los ojos espesa y la mano busca el tabaco porque el cigarro era tu forma de espabilar; plan de 3 pasos: 1) deja un vaso de agua en la mesilla y bébetelo nada más abrir los ojos, 2) sube la persiana: luz y aire te espabilan antes, 3) si aprieta, lo que buscabas era la calada larga, no el humo: el orificio calibrado de Valkyra te marca ese ritmo sin humo",
+ "pillar": "truco",
+ "hook": "contraintuitivo",
+ "cta": "guardar",
+ "scenes": [
+  {
+   "say": "El piti de después de la siesta no es ganas: es modorra.",
+   "title": [
+    "El piti de la siesta",
+    "no es ganas: es *modorra*"
+   ],
+   "set": {
+    "sky": "dusk",
+    "winX": 1.25,
+    "wall": "#DDE2D2",
+    "wall2": "#C9D2BC",
+    "table": "#B98760",
+    "window": false
+   },
+   "cam": {
+    "orbit": [
+     -8,
+     0
+    ],
+    "dist": [
+     2.7,
+     2.45
+    ],
+    "h": 1.25,
+    "target": [
+     0,
+     0.1,
+     0.05
+    ],
+    "lens": 62
+   },
+   "props": [
+    {
+     "t": "lamp",
+     "x": -0.42,
+     "y": 0.25
+    },
+    {
+     "t": "phone",
+     "x": 0.05,
+     "y": -0.12,
+     "rot": -12,
+     "down": true
+    },
+    {
+     "t": "pack",
+     "x": 0.38,
+     "y": 0.05,
+     "rot": 18
+    }
+   ]
+  },
+  {
+   "say": "Abres los ojos, sigues espesa y la mano busca el tabaco.",
+   "title": [
+    "Y la mano",
+    "busca el *tabaco*"
+   ],
+   "set": {
+    "sky": "dusk",
+    "winX": 1.25,
+    "wall": "#DDE2D2",
+    "wall2": "#C9D2BC",
+    "table": "#B98760",
+    "window": false
+   },
+   "cam": {
+    "orbit": [
+     10,
+     16
+    ],
+    "dist": [
+     1.8,
+     1.65
+    ],
+    "h": 0.85,
+    "target": [
+     0.22,
+     -0.02,
+     0.06
+    ],
+    "lens": 62
+   },
+   "props": [
+    {
+     "t": "phone",
+     "x": 0.05,
+     "y": -0.12,
+     "rot": -12,
+     "down": true
+    },
+    {
+     "t": "pack",
+     "x": 0.38,
+     "y": 0.05,
+     "rot": 18
+    },
+    {
+     "t": "cig",
+     "x": 0.2,
+     "y": -0.3,
+     "rot": 30,
+     "s": 1.1,
+     "in": "tabaco"
+    }
+   ]
+  },
+  {
+   "say": "Uno: agua en la mesilla, y te la bebes al abrir los ojos.",
+   "title": [
+    "1 · Un vaso",
+    "de *agua*"
+   ],
+   "set": {
+    "sky": "dusk",
+    "winX": 1.25,
+    "wall": "#DDE2D2",
+    "wall2": "#C9D2BC",
+    "table": "#B98760",
+    "window": false
+   },
+   "cam": {
+    "orbit": [
+     -4,
+     4
+    ],
+    "dist": [
+     2.4,
+     2.2
+    ],
+    "h": 1.1,
+    "target": [
+     0,
+     0.1,
+     0.08
+    ],
+    "lens": 62
+   },
+   "props": [
+    {
+     "t": "lamp",
+     "x": -0.42,
+     "y": 0.25
+    },
+    {
+     "t": "phone",
+     "x": 0.3,
+     "y": -0.15,
+     "rot": -12,
+     "down": true
+    },
+    {
+     "t": "glass",
+     "x": 0.02,
+     "y": 0.0,
+     "in": "agua"
+    }
+   ]
+  },
+  {
+   "say": "Dos: sube la persiana. La luz y el aire te espabilan antes.",
+   "title": [
+    "2 · Luz",
+    "y *aire*"
+   ],
+   "set": {
+    "sky": "day",
+    "winX": 0.55,
+    "wall": "#DDE2D2",
+    "wall2": "#C9D2BC",
+    "table": "#B98760",
+    "window": true
+   },
+   "cam": {
+    "orbit": [
+     6,
+     14
+    ],
+    "dist": [
+     2.7,
+     2.5
+    ],
+    "h": 0.55,
+    "target": [
+     0.1,
+     0.25,
+     0.4
+    ],
+    "lens": 55
+   },
+   "props": [
+    {
+     "t": "lamp",
+     "x": -0.42,
+     "y": 0.25,
+     "on": false
+    },
+    {
+     "t": "glass",
+     "x": 0.02,
+     "y": 0.0
+    },
+    {
+     "t": "plant",
+     "x": 0.42,
+     "y": 0.45,
+     "in": "luz"
+    }
+   ]
+  },
+  {
+   "say": "Tres: si aprieta, lo que buscabas era la calada larga.",
+   "title": [
+    "3 · Lo que buscabas:",
+    "la *calada larga*"
+   ],
+   "set": {
+    "sky": "day",
+    "winX": 0.9,
+    "wall": "#DDE2D2",
+    "wall2": "#C9D2BC",
+    "table": "#B98760",
+    "window": true
+   },
+   "cam": {
+    "orbit": [
+     -8,
+     0
+    ],
+    "dist": [
+     2.6,
+     2.4
+    ],
+    "h": 0.75,
+    "target": [
+     0,
+     0,
+     0.22
+    ],
+    "lens": 72
+   },
+   "props": [
+    {
+     "t": "cig",
+     "x": -0.25,
+     "y": 0.0,
+     "rot": -10,
+     "off": "calada"
+    },
+    {
+     "t": "pendant",
+     "x": 0.15,
+     "y": 0.05,
+     "rot": 20,
+     "in": "calada",
+     "glow": "larga"
+    }
+   ]
+  },
+  {
+   "say": "El orificio de Valkyra te marca ese ritmo, sin humo.",
+   "title": [
+    "Ese ritmo largo,",
+    "*sin humo*"
+   ],
+   "set": {
+    "sky": "day",
+    "winX": 0.9,
+    "wall": "#DDE2D2",
+    "wall2": "#C9D2BC",
+    "table": "#B98760",
+    "window": true
+   },
+   "cam": {
+    "orbit": [
+     -20,
+     20
+    ],
+    "dist": [
+     2.4,
+     2.25
+    ],
+    "h": 0.3,
+    "target": [
+     0,
+     0,
+     0.42
+    ],
+    "lens": 72
+   },
+   "props": [
+    {
+     "t": "pendant",
+     "x": 0,
+     "y": 0,
+     "rot": 0,
+     "glow": true,
+     "rise": "orificio",
+     "spin": 0.3
+    },
+    {
+     "t": "mug",
+     "x": -0.55,
+     "y": 0.5,
+     "color": "#8FA58A"
+    }
+   ]
+  },
+  {
+   "say": "Guárdalo para el sábado que viene y síguenos.",
+   "set": {
+    "type": "end"
+   },
+   "captions": false,
+   "pills": [
+    "SÍGUENOS",
+    "GUÁRDALO"
+   ],
+   "cam": {
+    "orbit": [
+     0,
+     0
+    ],
+    "dist": [
+     2.5,
+     2.4
+    ],
+    "h": 0.05,
+    "target": [
+     0,
+     0,
+     0.05
+    ],
+    "lens": 80
+   },
+   "props": [
+    {
+     "t": "pendant",
+     "x": 0,
+     "y": 0,
+     "z": 0.15,
+     "glow": true,
+     "spin": 0.5
+    }
+   ]
+  }
+ ],
+ "caption": "Te despiertas de la siesta del sábado, sigues espesa… y la mano ya está buscando el tabaco 🚬😴 No son ganas de fumar: es modorra. Durante años el cigarro ha sido tu forma de espabilar. Plan para la próxima siesta: 1) deja un vaso de agua en la mesilla y bébetelo nada más abrir los ojos; 2) sube la persiana: la luz y el aire te despiertan antes que el humo; 3) si las ganas aprietan, recuerda que lo que te calmaba era la calada larga, no el humo. Valkyra tiene un orificio calibrado que te marca ese ritmo largo, sin humo, para encontrar la calma con tu propia respiración (en el perfil). Guárdalo para el sábado que viene 💛 ¿Tú eres de siesta?",
+ "hashtags": [
+  "#dejardefumar",
+  "#sintabaco",
+  "#ganasdefumar",
+  "#siesta",
+  "#sabado",
+  "#valkyra"
+ ],
+ "tiktok_title": "El piti de la siesta no es ganas: es modorra",
+ "cover": {
+  "title": [
+   "El piti de la siesta",
+   "no es ganas: es *modorra*"
+  ],
+  "t": 2.5
+ }
+}
