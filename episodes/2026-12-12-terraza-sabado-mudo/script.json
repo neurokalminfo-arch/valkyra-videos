@@ -1,0 +1,374 @@
+{
+ "account": "oficial",
+ "target": "tiktok-valkyra.oficial",
+ "style": "mudo",
+ "topic": "El piti del desayuno del sábado en la terraza del bar (media mañana, tostada y café fuera de casa): la mano busca el tabaco sola porque el cenicero está en la mesa esperándote; no lo pide el café, lo pide el cenicero; truco de hoy en dos pasos: 1) nada más sentarte, pide que retiren el cenicero, 2) con el último sorbo, te levantas y das un paseo en vez de alargar la sobremesa; si aprietan, lo que buscabas era la calada larga, no el humo: Valkyra, con su orificio calibrado, te marca ese ritmo sin humo",
+ "pillar": "truco",
+ "hook": "contraintuitivo",
+ "cta": "comentar",
+ "scenes": [
+  {
+   "say": "Tu piti del sábado no lo pide el café: lo pide el cenicero.",
+   "caption": "Tu *piti* del sábado no lo pide el café: lo pide el *cenicero.*",
+   "instant": true,
+   "bg": {
+    "spotX": 600,
+    "warm": 0.2,
+    "dark": 0.15
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.07,
+    "cy": 1150
+   },
+   "els": [
+    {
+     "t": "terrace",
+     "x": 640,
+     "y": 1560,
+     "s": 0.9
+    },
+    {
+     "t": "mime",
+     "x": 300,
+     "y": 1640,
+     "s": 1.05,
+     "who": "ella",
+     "face": "neutral",
+     "faceAt": [
+      "cenicero",
+      "o"
+     ],
+     "pose": "rest",
+     "poseAt": [
+      "cenicero",
+      "point"
+     ]
+    },
+    {
+     "t": "cig",
+     "x": 900,
+     "y": 1600,
+     "s": 0.5,
+     "face": "sly",
+     "at": "piti"
+    }
+   ]
+  },
+  {
+   "say": "Terraza, tostada, café… y la mano va sola al tabaco.",
+   "caption": "Terraza, tostada, café… y la mano va *sola* al *tabaco.*",
+   "bg": {
+    "spotX": 520,
+    "warm": 0.25
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "els": [
+    {
+     "t": "card",
+     "text": "terraza · tostada · café",
+     "x": 540,
+     "y": 640,
+     "w": 760,
+     "h": 130,
+     "size": 52,
+     "font": "italic",
+     "at": "Terraza"
+    },
+    {
+     "t": "terrace",
+     "x": 320,
+     "y": 1560,
+     "s": 0.85,
+     "parasol": false
+    },
+    {
+     "t": "mime",
+     "x": 640,
+     "y": 1640,
+     "s": 1.05,
+     "who": "el",
+     "moustache": true,
+     "face": "calm",
+     "faceAt": [
+      "mano",
+      "serious"
+     ],
+     "pose": "rest",
+     "poseAt": [
+      "mano",
+      "up"
+     ]
+    },
+    {
+     "t": "cig",
+     "x": 900,
+     "y": 1600,
+     "s": 0.55,
+     "face": "happy",
+     "at": "tabaco"
+    }
+   ]
+  },
+  {
+   "say": "Uno: nada más sentarte, pide que retiren el cenicero.",
+   "caption": "*Uno:* nada más sentarte, pide que retiren el *cenicero.*",
+   "bg": {
+    "spotX": 560,
+    "warm": 0.35
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "els": [
+    {
+     "t": "card",
+     "text": "1. Fuera el cenicero de la mesa",
+     "x": 540,
+     "y": 640,
+     "w": 860,
+     "h": 140,
+     "size": 50,
+     "font": "serif",
+     "color": "gold",
+     "at": "Uno"
+    },
+    {
+     "t": "terrace",
+     "x": 560,
+     "y": 1560,
+     "s": 0.85,
+     "parasol": false,
+     "offAt": "cenicero"
+    },
+    {
+     "t": "mime",
+     "x": 230,
+     "y": 1640,
+     "s": 1.0,
+     "who": "ella",
+     "face": "serious",
+     "faceAt": [
+      "cenicero",
+      "smile"
+     ],
+     "pose": "wave"
+    },
+    {
+     "t": "cig",
+     "x": 880,
+     "y": 1600,
+     "s": 0.5,
+     "face": "grumpy",
+     "faceAt": [
+      "cenicero",
+      "scared"
+     ],
+     "exit": "cenicero"
+    }
+   ]
+  },
+  {
+   "say": "Dos: con el último sorbo, te levantas y das un paseo.",
+   "caption": "*Dos:* con el último sorbo, te levantas y das un *paseo.*",
+   "bg": {
+    "spotX": 600,
+    "warm": 0.5
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.04
+   },
+   "els": [
+    {
+     "t": "card",
+     "text": "2. Último sorbo… y a pasear",
+     "x": 540,
+     "y": 640,
+     "w": 860,
+     "h": 140,
+     "size": 50,
+     "font": "serif",
+     "color": "gold",
+     "at": "Dos"
+    },
+    {
+     "t": "terrace",
+     "x": 260,
+     "y": 1560,
+     "s": 0.8,
+     "parasol": false,
+     "offAt": "Dos"
+    },
+    {
+     "t": "mime",
+     "x": 500,
+     "y": 1640,
+     "s": 1.05,
+     "who": "el",
+     "moustache": true,
+     "face": "neutral",
+     "faceAt": [
+      "levantas",
+      "smile"
+     ],
+     "pose": "rest",
+     "poseAt": [
+      "paseo",
+      "wave"
+     ],
+     "moveTo": [
+      780,
+      1640
+     ],
+     "moveAt": "paseo"
+    }
+   ]
+  },
+  {
+   "say": "¿Y si aprietan? Lo que buscabas era la calada larga.",
+   "caption": "¿Y si aprietan? Lo que buscabas era la *calada larga.*",
+   "bg": {
+    "spotX": 540,
+    "warm": 1
+   },
+   "cam": {
+    "z0": 1.0,
+    "z1": 1.04
+   },
+   "els": [
+    {
+     "t": "box",
+     "x": 650,
+     "y": 1600,
+     "s": 0.85,
+     "openAt": "calada"
+    },
+    {
+     "t": "mime",
+     "x": 200,
+     "y": 1640,
+     "s": 0.95,
+     "who": "ella",
+     "face": "sad",
+     "faceAt": [
+      "calada",
+      "smile"
+     ],
+     "pose": "rest",
+     "poseAt": [
+      "calada",
+      "up"
+     ]
+    },
+    {
+     "t": "cig",
+     "x": 900,
+     "y": 1600,
+     "s": 0.6,
+     "face": "angry",
+     "faceAt": [
+      "calada",
+      "sad"
+     ],
+     "exit": "larga"
+    }
+   ]
+  },
+  {
+   "say": "Valkyra: su orificio te marca ese ritmo, sin humo.",
+   "caption": "*Valkyra:* su orificio te marca ese *ritmo,* sin humo.",
+   "bg": {
+    "spotX": 540,
+    "warm": 1
+   },
+   "cam": {
+    "z0": 1.22,
+    "z1": 1.32,
+    "cy": 1180
+   },
+   "els": [
+    {
+     "t": "terrace",
+     "x": 300,
+     "y": 1560,
+     "s": 0.75,
+     "parasol": false,
+     "offAt": "Valkyra"
+    },
+    {
+     "t": "mime",
+     "x": 660,
+     "y": 1640,
+     "s": 1.25,
+     "who": "el",
+     "moustache": true,
+     "face": "calm",
+     "pose": "lips",
+     "glowAt": "orificio"
+    }
+   ]
+  },
+  {
+   "say": "Sábado entero sin humo. Síguenos y comenta tu desayuno.",
+   "caption": "Sábado entero sin *humo.* Síguenos y *comenta* tu desayuno.",
+   "bg": {
+    "spotX": 540,
+    "warm": 1,
+    "dark": 0.35
+   },
+   "els": [
+    {
+     "t": "pendant",
+     "x": 540,
+     "y": 600,
+     "s": 1.0
+    },
+    {
+     "t": "big",
+     "text": "Valkyra",
+     "x": 540,
+     "y": 1000,
+     "size": 150
+    },
+    {
+     "t": "cta",
+     "x": 540,
+     "y": 1170,
+     "items": [
+      {
+       "text": "Síguenos",
+       "at": "Síguenos"
+      },
+      {
+       "text": "Comenta tu desayuno",
+       "at": "comenta"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "caption": "Sábado, terraza del bar, tostada y café… y la mano ya está buscando el piti 🚬☕ No te lo pide el café: te lo pide el cenicero, que está ahí en la mesa esperándote. Truco para hoy: 1) nada más sentarte, pide que te retiren el cenicero; 2) con el último sorbo, te levantas y das un paseo en vez de quedarte alargando la mañana en la mesa. ¿Y si las ganas aprietan igual? Lo que te calmaba del cigarro era la calada larga, no el humo. Valkyra tiene un orificio calibrado que te marca ese ritmo largo, sin humo, para encontrar la calma con tu propia respiración (en el perfil). ¿Cuál es tu desayuno de sábado? Te leo 👇",
+ "hashtags": [
+  "#dejardefumar",
+  "#sintabaco",
+  "#ganasdefumar",
+  "#sabado",
+  "#desayuno",
+  "#valkyra"
+ ],
+ "cover": {
+  "title": [
+   "Tu piti del",
+   "*sábado* no",
+   "es el café"
+  ],
+  "t": 1.2
+ },
+ "tiktok_title": "El piti del sábado lo pide el cenicero"
+}
