@@ -4,3 +4,4 @@ prev_*
 episodes/*/frames3d/
 episodes/*/preview_*.png
 episodes/*/voice_tmp.wav
+episodes/*/mix_tmp.wav
