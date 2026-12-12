@@ -1,3 +1,6 @@
 voice.mp3
 *_tmp.mp4
 prev_*
+episodes/*/frames3d/
+episodes/*/preview_*.png
+episodes/*/voice_tmp.wav

@@ -1,0 +1,372 @@
+{
+ "account": "oficial",
+ "target": "tiktok-valkyra.oficial",
+ "style": "3d",
+ "type": "video",
+ "slot": "am",
+ "topic": "El piti del desayuno del sábado en la terraza del bar (media mañana, tostada y café fuera de casa): la mano busca el tabaco sola porque el cenicero está en la mesa esperándote; no lo pide el café, lo pide el cenicero; truco de hoy en dos pasos: 1) nada más sentarte, pide que retiren el cenicero, 2) con el último sorbo, te levantas y das un paseo en vez de alargar la sobremesa; si aprietan, lo que buscabas era la calada larga, no el humo: Valkyra, con su orificio calibrado, te marca ese ritmo sin humo",
+ "pillar": "truco",
+ "hook": "contraintuitivo",
+ "cta": "comentar",
+ "redo_of": "2026-12-12-terraza-sabado-mudo (voz reutilizada)",
+ "scenes": [
+  {
+   "set": {
+    "sky": "morning",
+    "winX": 1.25,
+    "wall": "#1B2536",
+    "wall2": "#121A28",
+    "table": "#4A3426"
+   },
+   "cam": {
+    "orbit": [
+     -8,
+     0
+    ],
+    "dist": [
+     2.7,
+     2.45
+    ],
+    "h": 1.25,
+    "target": [
+     0,
+     0.1,
+     0.05
+    ],
+    "lens": 62
+   },
+   "title": [
+    "El piti del sábado",
+    "lo pide el *cenicero*"
+   ],
+   "props": [
+    {
+     "t": "cup",
+     "x": -0.42,
+     "y": 0.05
+    },
+    {
+     "t": "toast",
+     "x": 0.15,
+     "y": 0.35,
+     "rot": 10
+    },
+    {
+     "t": "ashtray",
+     "x": 0.38,
+     "y": -0.15
+    },
+    {
+     "t": "cig",
+     "x": 0.38,
+     "y": -0.15,
+     "z": 0.06,
+     "rot": 25,
+     "s": 0.9
+    }
+   ],
+   "say": "Tu piti del sábado no lo pide el café: lo pide el cenicero."
+  },
+  {
+   "set": {
+    "sky": "morning",
+    "winX": 1.25,
+    "wall": "#1B2536",
+    "wall2": "#121A28",
+    "table": "#4A3426"
+   },
+   "cam": {
+    "orbit": [
+     6,
+     12
+    ],
+    "dist": [
+     2.4,
+     2.2
+    ],
+    "h": 1.25,
+    "target": [
+     0,
+     0.05,
+     0.05
+    ],
+    "lens": 62
+   },
+   "title": [
+    "Y la mano va",
+    "*sola*"
+   ],
+   "props": [
+    {
+     "t": "cup",
+     "x": -0.42,
+     "y": 0.05
+    },
+    {
+     "t": "toast",
+     "x": 0.15,
+     "y": 0.35,
+     "rot": 10
+    },
+    {
+     "t": "ashtray",
+     "x": 0.38,
+     "y": -0.15
+    },
+    {
+     "t": "pack",
+     "x": 0.05,
+     "y": -0.25,
+     "rot": -15,
+     "in": "tabaco"
+    }
+   ],
+   "say": "Terraza, tostada, café… y la mano va sola al tabaco."
+  },
+  {
+   "set": {
+    "sky": "morning",
+    "winX": 1.25,
+    "wall": "#1B2536",
+    "wall2": "#121A28",
+    "table": "#4A3426"
+   },
+   "cam": {
+    "orbit": [
+     -4,
+     4
+    ],
+    "dist": [
+     2.5,
+     2.3
+    ],
+    "h": 1.25,
+    "target": [
+     0,
+     0.1,
+     0.05
+    ],
+    "lens": 62
+   },
+   "title": [
+    "1 · Fuera",
+    "el *cenicero*"
+   ],
+   "props": [
+    {
+     "t": "cup",
+     "x": -0.42,
+     "y": 0.05
+    },
+    {
+     "t": "toast",
+     "x": 0.1,
+     "y": 0.35,
+     "rot": 10
+    },
+    {
+     "t": "ashtray",
+     "x": 0.38,
+     "y": -0.15,
+     "out": "cenicero"
+    }
+   ],
+   "say": "Uno: nada más sentarte, pide que retiren el cenicero."
+  },
+  {
+   "set": {
+    "sky": "morning",
+    "winX": 1.25,
+    "wall": "#1B2536",
+    "wall2": "#121A28",
+    "table": "#4A3426"
+   },
+   "cam": {
+    "orbit": [
+     8,
+     16
+    ],
+    "dist": [
+     2.4,
+     2.2
+    ],
+    "h": 1.25,
+    "target": [
+     0.1,
+     0.1,
+     0.05
+    ],
+    "lens": 62
+   },
+   "title": [
+    "2 · Último sorbo",
+    "y *paseo*"
+   ],
+   "props": [
+    {
+     "t": "cup",
+     "x": -0.25,
+     "y": 0.05
+    },
+    {
+     "t": "keys",
+     "x": 0.35,
+     "y": -0.2,
+     "rot": 20,
+     "in": "paseo"
+    },
+    {
+     "t": "plant",
+     "x": 0.55,
+     "y": 0.7
+    }
+   ],
+   "say": "Dos: con el último sorbo, te levantas y das un paseo."
+  },
+  {
+   "set": {
+    "sky": "morning",
+    "winX": 1.25,
+    "wall": "#1B2536",
+    "wall2": "#121A28",
+    "table": "#4A3426"
+   },
+   "cam": {
+    "orbit": [
+     -8,
+     0
+    ],
+    "dist": [
+     2.6,
+     2.4
+    ],
+    "h": 0.75,
+    "target": [
+     0,
+     0,
+     0.22
+    ],
+    "lens": 72
+   },
+   "title": [
+    "Lo que buscabas:",
+    "la *calada larga*"
+   ],
+   "props": [
+    {
+     "t": "cig",
+     "x": -0.25,
+     "y": 0.0,
+     "rot": -10,
+     "off": "calada"
+    },
+    {
+     "t": "pendant",
+     "x": 0.15,
+     "y": 0.05,
+     "rot": 20,
+     "in": "calada",
+     "glow": "larga"
+    }
+   ],
+   "say": "¿Y si aprietan? Lo que buscabas era la calada larga."
+  },
+  {
+   "set": {
+    "sky": "morning",
+    "winX": 1.25,
+    "wall": "#1B2536",
+    "wall2": "#121A28",
+    "table": "#4A3426"
+   },
+   "cam": {
+    "orbit": [
+     -20,
+     20
+    ],
+    "dist": [
+     2.4,
+     2.25
+    ],
+    "h": 0.3,
+    "target": [
+     0,
+     0,
+     0.42
+    ],
+    "lens": 72
+   },
+   "title": [
+    "Su orificio",
+    "marca el *ritmo*"
+   ],
+   "props": [
+    {
+     "t": "pendant",
+     "x": 0,
+     "y": 0,
+     "rot": 0,
+     "glow": true,
+     "rise": "orificio",
+     "spin": 0.3
+    }
+   ],
+   "say": "Valkyra: su orificio te marca ese ritmo, sin humo."
+  },
+  {
+   "set": {
+    "type": "end"
+   },
+   "cam": {
+    "orbit": [
+     0,
+     0
+    ],
+    "dist": [
+     2.5,
+     2.4
+    ],
+    "h": 0.05,
+    "target": [
+     0,
+     0,
+     0.05
+    ],
+    "lens": 80
+   },
+   "captions": false,
+   "pills": [
+    "SÍGUENOS",
+    "COMENTA TU DESAYUNO"
+   ],
+   "props": [
+    {
+     "t": "pendant",
+     "x": 0,
+     "y": 0,
+     "z": 0.15,
+     "glow": true,
+     "spin": 0.5
+    }
+   ],
+   "say": "Sábado entero sin humo. Síguenos y comenta tu desayuno."
+  }
+ ],
+ "caption": "Sábado, terraza del bar, tostada y café… y la mano ya está buscando el piti 🚬☕ No te lo pide el café: te lo pide el cenicero, que está ahí en la mesa esperándote. Truco para hoy: 1) nada más sentarte, pide que te retiren el cenicero; 2) con el último sorbo, te levantas y das un paseo en vez de quedarte alargando la mañana en la mesa. ¿Y si las ganas aprietan igual? Lo que te calmaba del cigarro era la calada larga, no el humo. Valkyra tiene un orificio calibrado que te marca ese ritmo largo, sin humo, para encontrar la calma con tu propia respiración (en el perfil). ¿Cuál es tu desayuno de sábado? Te leo 👇",
+ "hashtags": [
+  "#dejardefumar",
+  "#sintabaco",
+  "#ganasdefumar",
+  "#sabado",
+  "#desayuno",
+  "#valkyra"
+ ],
+ "tiktok_title": "El piti del sábado lo pide el cenicero",
+ "cover": {
+  "title": [
+   "Tu piti del sábado",
+   "lo pide el *cenicero*"
+  ],
+  "t": 2.5
+ }
+}
