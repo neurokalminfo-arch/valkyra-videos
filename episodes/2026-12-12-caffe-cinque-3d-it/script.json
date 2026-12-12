@@ -1,0 +1,417 @@
+{
+ "account": "italia",
+ "target": "tiktok-italia-7796202",
+ "style": "3d",
+ "type": "reel",
+ "lang": "it",
+ "voice_id": "fQmr8dTaOQq116mo2X7F",
+ "voice_settings": {
+  "stability": 0.4,
+  "similarity_boost": 0.8,
+  "style": 0.25,
+  "use_speaker_boost": true,
+  "speed": 0.97
+ },
+ "source": "2026-11-30-cafe-cinco-ilustrado",
+ "topic": "[IT] Storia in prima persona: la sigaretta delle cinque col caffè del pomeriggio; non la chiedeva il caffè ma la pausa, il bisogno di fermarsi; trucco: 1) la pausa te la prendi lo stesso, senza fumare (via posacenere e pacchetto), 2) ti alzi e vai alla finestra un minuto; a calmare era il tiro lungo, non il fumo; da nervosa non te lo ricordi e il foro calibrato del ciondolo ti ridà quel ritmo; la pausa resta tua; Valkyra nel link in bio",
+ "pillar": "truco",
+ "hook": "contraintuitivo",
+ "cta": "comentar",
+ "scenes": [
+  {
+   "say": "La sigaretta delle cinque non me la chiedeva il caffè.",
+   "title": [
+    "La sigaretta",
+    "delle *cinque*"
+   ],
+   "set": {
+    "sky": "dusk",
+    "winX": 1.25
+   },
+   "cam": {
+    "orbit": [
+     -8,
+     0
+    ],
+    "dist": [
+     2.7,
+     2.45
+    ],
+    "h": 1.25,
+    "target": [
+     0,
+     0.1,
+     0.05
+    ],
+    "lens": 62
+   },
+   "props": [
+    {
+     "t": "cup",
+     "x": -0.42,
+     "y": 0.05,
+     "color": "#F3EEDF"
+    },
+    {
+     "t": "ashtray",
+     "x": 0.38,
+     "y": -0.15
+    },
+    {
+     "t": "cig",
+     "x": 0.38,
+     "y": -0.15,
+     "z": 0.06,
+     "rot": 25,
+     "s": 0.9
+    },
+    {
+     "t": "plant",
+     "x": 0.5,
+     "y": 0.7,
+     "color": "#B9B04A"
+    }
+   ]
+  },
+  {
+   "say": "Me la chiedeva la pausa. Avevo solo bisogno di fermarmi.",
+   "title": [
+    "Me la chiedeva",
+    "la *pausa*"
+   ],
+   "set": {
+    "sky": "dusk",
+    "winX": 1.25
+   },
+   "cam": {
+    "orbit": [
+     6,
+     12
+    ],
+    "dist": [
+     2.4,
+     2.2
+    ],
+    "h": 1.25,
+    "target": [
+     0,
+     0.05,
+     0.05
+    ],
+    "lens": 62
+   },
+   "props": [
+    {
+     "t": "cup",
+     "x": -0.42,
+     "y": 0.05,
+     "color": "#F3EEDF"
+    },
+    {
+     "t": "ashtray",
+     "x": 0.38,
+     "y": -0.15
+    },
+    {
+     "t": "pack",
+     "x": 0.05,
+     "y": -0.22,
+     "rot": -15,
+     "color": "#7A8A3A",
+     "in": "pausa"
+    }
+   ]
+  },
+  {
+   "say": "Allora la pausa me la prendo lo stesso, ma senza fumare.",
+   "title": [
+    "1 · Pausa sì,",
+    "*sigaretta* no"
+   ],
+   "set": {
+    "sky": "dusk",
+    "winX": 1.25
+   },
+   "cam": {
+    "orbit": [
+     -4,
+     4
+    ],
+    "dist": [
+     2.5,
+     2.3
+    ],
+    "h": 1.25,
+    "target": [
+     0,
+     0.1,
+     0.05
+    ],
+    "lens": 62
+   },
+   "props": [
+    {
+     "t": "cup",
+     "x": -0.42,
+     "y": 0.05,
+     "color": "#F3EEDF"
+    },
+    {
+     "t": "ashtray",
+     "x": 0.38,
+     "y": -0.15,
+     "out": "fumare"
+    },
+    {
+     "t": "pack",
+     "x": 0.05,
+     "y": -0.22,
+     "rot": -15,
+     "color": "#7A8A3A",
+     "out": "senza"
+    }
+   ]
+  },
+  {
+   "say": "Mi alzo dalla sedia e vado alla finestra, un minuto.",
+   "title": [
+    "2 · Alzati e vai",
+    "alla *finestra*"
+   ],
+   "set": {
+    "sky": "dusk",
+    "winX": 1.25
+   },
+   "cam": {
+    "orbit": [
+     6,
+     14
+    ],
+    "dist": [
+     1.9,
+     1.75
+    ],
+    "h": 0.7,
+    "target": [
+     0,
+     0.1,
+     0.15
+    ],
+    "lens": 66
+   },
+   "props": [
+    {
+     "t": "glass",
+     "x": -0.12,
+     "y": 0.0,
+     "in": "finestra"
+    },
+    {
+     "t": "plant",
+     "x": -0.3,
+     "y": 0.85,
+     "color": "#B9B04A"
+    },
+    {
+     "t": "mug",
+     "x": 0.16,
+     "y": 0.12,
+     "color": "#E8C34A"
+    }
+   ]
+  },
+  {
+   "say": "A calmarmi era il tiro lungo, non il fumo.",
+   "title": [
+    "Calmava",
+    "il *tiro lungo*"
+   ],
+   "set": {
+    "sky": "dusk",
+    "winX": 1.25
+   },
+   "cam": {
+    "orbit": [
+     -8,
+     0
+    ],
+    "dist": [
+     2.6,
+     2.4
+    ],
+    "h": 0.75,
+    "target": [
+     0,
+     0,
+     0.22
+    ],
+    "lens": 72
+   },
+   "props": [
+    {
+     "t": "cig",
+     "x": -0.25,
+     "y": 0.0,
+     "rot": -10,
+     "off": "tiro"
+    },
+    {
+     "t": "pendant",
+     "x": 0.15,
+     "y": 0.05,
+     "rot": 20,
+     "in": "tiro",
+     "glow": "lungo"
+    }
+   ]
+  },
+  {
+   "say": "Da nervosa non te lo ricordi. Il foro calibrato te lo ridà.",
+   "title": [
+    "Il *foro calibrato*",
+    "te lo ridà"
+   ],
+   "set": {
+    "sky": "dusk",
+    "winX": 1.25
+   },
+   "cam": {
+    "orbit": [
+     -20,
+     20
+    ],
+    "dist": [
+     2.4,
+     2.25
+    ],
+    "h": 0.3,
+    "target": [
+     0,
+     0,
+     0.42
+    ],
+    "lens": 72
+   },
+   "props": [
+    {
+     "t": "pendant",
+     "x": 0,
+     "y": 0,
+     "rot": 0,
+     "glow": true,
+     "rise": "foro",
+     "spin": 0.3
+    }
+   ]
+  },
+  {
+   "say": "La pausa resta tua. La sigaretta, no.",
+   "title": [
+    "La pausa",
+    "resta *tua*"
+   ],
+   "set": {
+    "sky": "dusk",
+    "winX": 1.25
+   },
+   "cam": {
+    "orbit": [
+     -10,
+     -2
+    ],
+    "dist": [
+     2.35,
+     2.15
+    ],
+    "h": 1.25,
+    "target": [
+     0,
+     0.1,
+     0.05
+    ],
+    "lens": 62
+   },
+   "props": [
+    {
+     "t": "mug",
+     "x": -0.2,
+     "y": 0.05,
+     "color": "#E8C34A"
+    },
+    {
+     "t": "pendant",
+     "x": 0.2,
+     "y": -0.05,
+     "rot": 25,
+     "glow": true
+    },
+    {
+     "t": "candle",
+     "x": -0.5,
+     "y": 0.4
+    },
+    {
+     "t": "plant",
+     "x": 0.5,
+     "y": 0.65,
+     "color": "#B9B04A"
+    }
+   ]
+  },
+  {
+   "say": "Valkyra è nel link in bio. Seguici: qui ci diamo una mano.",
+   "set": {
+    "type": "end"
+   },
+   "cam": {
+    "orbit": [
+     -8,
+     8
+    ],
+    "dist": [
+     2.5,
+     2.4
+    ],
+    "h": 0.05,
+    "target": [
+     0,
+     0,
+     0.05
+    ],
+    "lens": 80
+   },
+   "captions": false,
+   "pills": [
+    "LINK IN BIO",
+    "SEGUICI"
+   ],
+   "props": [
+    {
+     "t": "pendant",
+     "x": 0,
+     "y": 0,
+     "z": 0.15,
+     "glow": true,
+     "spin": 0
+    }
+   ]
+  }
+ ],
+ "caption": "Le cinque del pomeriggio, il caffè sul tavolo… e la mano che cerca già la sigaretta ☕🚬 Per anni ho pensato che me la chiedesse il caffè. In realtà me la chiedeva la pausa: avevo solo bisogno di fermarmi un attimo. Adesso la pausa me la prendo lo stesso, ma senza fumare: posacenere e pacchetto lontani, mi alzo e vado alla finestra per un minuto. E se la voglia stringe, mi ricordo che a calmarmi era il tiro lungo, non il fumo. Solo che da nervosa quel respiro lungo non te lo ricordi: Valkyra ha un foro calibrato che, portandola alle labbra, te lo ridà, senza fumo. Se ti va di conoscerla, è nel link in bio. La pausa resta tua 💛 A che ora ti chiede una pausa il corpo? Scrivimelo qui sotto 👇",
+ "hashtags": [
+  "#smetteredifumare",
+  "#senzafumo",
+  "#vogliadifumare",
+  "#pausacaffè",
+  "#valkyra"
+ ],
+ "tiktok_title": "La sigaretta delle cinque non è il caffè",
+ "cover": {
+  "title": [
+   "La sigaretta",
+   "delle *cinque*",
+   "non è il caffè"
+  ],
+  "t": 2.5
+ }
+}

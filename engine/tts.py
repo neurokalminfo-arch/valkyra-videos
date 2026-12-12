@@ -18,9 +18,9 @@ says = [s["say"].strip() for s in script["scenes"]]
 text = " ".join(says)
 
 key = os.environ["ELEVENLABS_API_KEY"]
-voice = script.get("voice_id", VOICES[acc])
+voice = script.get("voice_id") or VOICES[acc]
 body = json.dumps({"text": text, "model_id": "eleven_multilingual_v2",
-                   "voice_settings": script.get("voice_settings", SETTINGS[acc]), "language_code": script.get("lang", "es")}).encode()
+                   "voice_settings": script.get("voice_settings") or SETTINGS[acc], "language_code": script.get("lang", "es")}).encode()
 req = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{voice}/with-timestamps?output_format=mp3_44100_128",
                              data=body, headers={"xi-api-key": key, "Content-Type": "application/json"})
 d = json.load(urllib.request.urlopen(req, timeout=180))
