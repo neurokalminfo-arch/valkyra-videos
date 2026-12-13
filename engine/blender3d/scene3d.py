@@ -152,6 +152,19 @@ def mk_lamp(c):
     if c.get('on', True):
         bpy.ops.object.light_add(type='POINT', location=(0, 0, 0.42)); L = bpy.context.object; L.data.color = hexc('#FFD39A')[:3]; L.data.energy = 18; L.data.shadow_soft_size = 0.1; parts.append(L)
     return group('lamp', parts)
+def mk_bowl(c):
+    # bol con pipas (o snacks): cuenco abierto y montoncito de pipas alargadas
+    m = mat('bowl', c.get('color', '#F4EEE4'), 0.3); b = cup_shell(0.2, 0.12, (0, 0, 0), m, 0.014); b.scale = (1, 1, 1)
+    base = cyl(0.12, 0.02, (0, 0, 0.01), m)
+    fill = sph(0.18, (0, 0, 0.075), mat('bowlfill', c.get('fill', '#3A3530'), 0.8)); fill.scale = (1, 1, 0.28)
+    seed = mat('seed', c.get('seed', '#2B2724'), 0.6); stripe = mat('seed2', '#D8D2C4', 0.7); parts = [b, base, fill]
+    import random; rnd = random.Random(7)
+    for i in range(22):
+        a = rnd.uniform(0, 6.283); r = rnd.uniform(0, 0.15); x, y = r * math.cos(a), r * math.sin(a)
+        s = sph(0.022, (x, y, 0.105 + 0.02 * (1 - r / 0.15)), seed if i % 3 else stripe); s.scale = (1.0, 0.55, 0.35); s.rotation_euler = (rnd.uniform(-.3, .3), 0, rnd.uniform(0, 3.14)); parts.append(s)
+    for (x, y, rz) in [(0.27, -0.08, 0.6), (0.31, 0.02, 2.0), (0.24, 0.12, 1.1)]:
+        s = sph(0.022, (x, y, 0.008), seed); s.scale = (1.0, 0.55, 0.35); s.rotation_euler = (0, 0, rz); parts.append(s)
+    return group('bowl', parts)
 def mk_vermut(c):
     # vaso bajo de vermut: cristal, vermut rojo oscuro, hielo, rodaja de naranja y aceituna pinchada
     g = cup_shell(0.1, 0.22, (0, 0, 0), mat('glass', '#DDEEF5', 0.05, trans=1.0), 0.008)
@@ -169,7 +182,7 @@ def mk_olives(c):
         o = sph(0.028, (x, y, 0.065), om); o.scale = (1, 1, 1.25); o.rotation_euler = (0.9, 0, x * 20); parts.append(o)
     p = cyl(0.004, 0.16, (0.02, 0.0, 0.11), mat('pick', '#D9B98A', 0.6), 8); p.rotation_euler = (0.5, 0.3, 0); parts.append(p)
     return group('olives', parts)
-MK = dict(vermut=mk_vermut, olives=mk_olives, spray=mk_spray, sponge=mk_sponge, cup=mk_cup, mug=mk_mug, ashtray=mk_ashtray, cig=mk_cig, pendant=mk_pendant, toast=mk_toast, phone=mk_phone, glass=mk_glass,
+MK = dict(bowl=mk_bowl, vermut=mk_vermut, olives=mk_olives, spray=mk_spray, sponge=mk_sponge, cup=mk_cup, mug=mk_mug, ashtray=mk_ashtray, cig=mk_cig, pendant=mk_pendant, toast=mk_toast, phone=mk_phone, glass=mk_glass,
           plant=mk_plant, candle=mk_candle, sphere=mk_sphere, keys=mk_keys, notebook=mk_notebook, pack=mk_pack, lamp=mk_lamp)
 
 # ---------- decorados ----------

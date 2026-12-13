@@ -1,0 +1,443 @@
+{
+ "account": "libreta",
+ "target": "instagram-neurokalm",
+ "style": "3d",
+ "type": "video",
+ "slot": "pm",
+ "voice_id": "RgXx32WYOGrd7gFNifSf",
+ "voice_settings": {
+  "stability": 0.55,
+  "similarity_boost": 0.8,
+  "style": 0.15,
+  "use_speaker_boost": true,
+  "speed": 0.93
+ },
+ "topic": "El cigarro del descanso del partido (domingo por la tarde-noche, fútbol en el sofá): pitan el descanso y en automático sales al balcón con el paquete; variación 3 del ganador 'tu cigarro más difícil no es X: es Y'; plan de 3 pasos: 1) ten un bol de pipas a mano antes de empezar (manos ocupadas), 2) en el descanso levántate y bebe un vaso de agua fría, 3) no salgas: manda un audio comentando la primera parte; si aprietan, lo que calmaba era la calada larga, no el humo: Valkyra, con su orificio calibrado, marca ese ritmo sin humo",
+ "pillar": "truco",
+ "hook": "contraintuitivo",
+ "cta": "guardar",
+ "scenes": [
+  {
+   "say": "Tu cigarro más difícil no es el del gol: es el del descanso.",
+   "title": [
+    "Tu peor cigarro:",
+    "el del *descanso*",
+    "*del partido*"
+   ],
+   "set": {
+    "sky": "night",
+    "winX": 1.2,
+    "wall": "#9DB2C9",
+    "wall2": "#859CB6",
+    "table": "#A97B53"
+   },
+   "cam": {
+    "orbit": [
+     -10,
+     -2
+    ],
+    "dist": [
+     2.35,
+     2.15
+    ],
+    "h": 1.25,
+    "target": [
+     0,
+     0.1,
+     0.05
+    ],
+    "lens": 62
+   },
+   "props": [
+    {
+     "t": "bowl",
+     "x": -0.36,
+     "y": 0.1,
+     "color": "#6E8FA8"
+    },
+    {
+     "t": "phone",
+     "x": -0.06,
+     "y": -0.12,
+     "rot": -18,
+     "screen": "#7FD08A"
+    },
+    {
+     "t": "ashtray",
+     "x": 0.26,
+     "y": 0.05
+    },
+    {
+     "t": "cig",
+     "x": 0.26,
+     "y": 0.05,
+     "z": 0.06,
+     "rot": 25,
+     "s": 0.9
+    },
+    {
+     "t": "lamp",
+     "x": -0.55,
+     "y": 0.6,
+     "color": "#E8A33D"
+    }
+   ]
+  },
+  {
+   "say": "Pitan el descanso y sales al balcón con el paquete.",
+   "title": [
+    "Pitan… y sales",
+    "al *balcón*"
+   ],
+   "set": {
+    "sky": "night",
+    "winX": 1.2,
+    "wall": "#9DB2C9",
+    "wall2": "#859CB6",
+    "table": "#A97B53"
+   },
+   "cam": {
+    "orbit": [
+     8,
+     14
+    ],
+    "dist": [
+     2.15,
+     1.95
+    ],
+    "h": 1.2,
+    "target": [
+     0,
+     0.1,
+     0.05
+    ],
+    "lens": 62
+   },
+   "props": [
+    {
+     "t": "phone",
+     "x": -0.3,
+     "y": -0.05,
+     "rot": 10,
+     "screen": "#7FD08A"
+    },
+    {
+     "t": "pack",
+     "x": 0.22,
+     "y": 0.0,
+     "rot": -15,
+     "color": "#2E5E8C",
+     "in": "balcón"
+    },
+    {
+     "t": "keys",
+     "x": 0.0,
+     "y": -0.2,
+     "rot": 30
+    },
+    {
+     "t": "lamp",
+     "x": -0.55,
+     "y": 0.6,
+     "color": "#E8A33D"
+    }
+   ]
+  },
+  {
+   "say": "Hoy prueba esto. Uno: un bol de pipas a mano.",
+   "title": [
+    "1 · Pipas",
+    "*a mano*"
+   ],
+   "set": {
+    "sky": "night",
+    "winX": 0.7,
+    "wall": "#9DB2C9",
+    "wall2": "#859CB6",
+    "table": "#A97B53"
+   },
+   "cam": {
+    "orbit": [
+     -6,
+     4
+    ],
+    "dist": [
+     1.9,
+     1.75
+    ],
+    "h": 1.0,
+    "target": [
+     0,
+     0.1,
+     0.08
+    ],
+    "lens": 62
+   },
+   "props": [
+    {
+     "t": "bowl",
+     "x": -0.05,
+     "y": 0.05,
+     "color": "#6E8FA8",
+     "in": "pipas"
+    },
+    {
+     "t": "phone",
+     "x": 0.3,
+     "y": -0.05,
+     "rot": 20,
+     "screen": "#7FD08A"
+    },
+    {
+     "t": "plant",
+     "x": -0.42,
+     "y": 0.55,
+     "color": "#5E8C6A"
+    }
+   ]
+  },
+  {
+   "say": "Dos: en el descanso, levántate y bebe agua fría.",
+   "title": [
+    "2 · Levántate",
+    "y *agua fría*"
+   ],
+   "set": {
+    "sky": "night",
+    "winX": -0.8,
+    "wall": "#9DB2C9",
+    "wall2": "#859CB6",
+    "table": "#A97B53"
+   },
+   "cam": {
+    "orbit": [
+     6,
+     14
+    ],
+    "dist": [
+     1.9,
+     1.75
+    ],
+    "h": 0.7,
+    "target": [
+     0,
+     0.1,
+     0.15
+    ],
+    "lens": 66
+   },
+   "props": [
+    {
+     "t": "glass",
+     "x": -0.1,
+     "y": 0.0,
+     "in": "agua"
+    },
+    {
+     "t": "bowl",
+     "x": 0.12,
+     "y": 0.35,
+     "color": "#6E8FA8"
+    }
+   ]
+  },
+  {
+   "say": "Tres: no salgas. Manda un audio comentando el partido.",
+   "title": [
+    "3 · Manda",
+    "un *audio*"
+   ],
+   "set": {
+    "sky": "night",
+    "winX": 1.2,
+    "wall": "#B7C7D8",
+    "wall2": "#9DB2C9",
+    "table": "#C29A72"
+   },
+   "cam": {
+    "orbit": [
+     -14,
+     -4
+    ],
+    "dist": [
+     2.0,
+     1.85
+    ],
+    "h": 1.1,
+    "target": [
+     0,
+     0.1,
+     0.08
+    ],
+    "lens": 62
+   },
+   "props": [
+    {
+     "t": "phone",
+     "x": 0.0,
+     "y": 0.0,
+     "rot": -8,
+     "screen": "#9CC8FF",
+     "in": "audio"
+    },
+    {
+     "t": "glass",
+     "x": -0.3,
+     "y": 0.2
+    },
+    {
+     "t": "lamp",
+     "x": 0.48,
+     "y": 0.55,
+     "color": "#E8A33D"
+    }
+   ]
+  },
+  {
+   "say": "¿Y si aprietan? Calmaba la calada larga, no el humo.",
+   "title": [
+    "No era el humo:",
+    "era la *calada*"
+   ],
+   "set": {
+    "sky": "night",
+    "winX": 1.2,
+    "wall": "#9DB2C9",
+    "wall2": "#859CB6",
+    "table": "#A97B53"
+   },
+   "cam": {
+    "orbit": [
+     -8,
+     0
+    ],
+    "dist": [
+     2.6,
+     2.4
+    ],
+    "h": 0.75,
+    "target": [
+     0,
+     0,
+     0.22
+    ],
+    "lens": 72
+   },
+   "props": [
+    {
+     "t": "cig",
+     "x": -0.32,
+     "y": 0.0,
+     "rot": -10,
+     "off": "calada"
+    },
+    {
+     "t": "pendant",
+     "x": 0.05,
+     "y": 0.05,
+     "rot": 20,
+     "in": "calada",
+     "glow": "larga"
+    }
+   ]
+  },
+  {
+   "say": "Valkyra: su orificio calibrado te marca ese ritmo, sin humo.",
+   "title": [
+    "El orificio",
+    "te da el *ritmo*"
+   ],
+   "set": {
+    "sky": "night",
+    "winX": 1.2,
+    "wall": "#9DB2C9",
+    "wall2": "#859CB6",
+    "table": "#A97B53"
+   },
+   "cam": {
+    "orbit": [
+     -20,
+     20
+    ],
+    "dist": [
+     2.4,
+     2.25
+    ],
+    "h": 0.3,
+    "target": [
+     0,
+     0,
+     0.42
+    ],
+    "lens": 72
+   },
+   "props": [
+    {
+     "t": "pendant",
+     "x": 0,
+     "y": 0,
+     "rot": 0,
+     "glow": true,
+     "rise": "orificio",
+     "spin": 0.3
+    }
+   ]
+  },
+  {
+   "say": "Síguenos y guárdalo para el próximo partido.",
+   "set": {
+    "type": "end"
+   },
+   "cam": {
+    "orbit": [
+     0,
+     0
+    ],
+    "dist": [
+     2.5,
+     2.4
+    ],
+    "h": 0.05,
+    "target": [
+     0,
+     0,
+     0.05
+    ],
+    "lens": 80
+   },
+   "captions": false,
+   "pills": [
+    "SÍGUENOS",
+    "GUÁRDALO"
+   ],
+   "props": [
+    {
+     "t": "pendant",
+     "x": 0,
+     "y": 0,
+     "z": 0.15,
+     "glow": true,
+     "spin": 0.5
+    }
+   ]
+  }
+ ],
+ "caption": "Domingo, partido en el sofá… pitan el descanso y, sin pensarlo, ya estás en el balcón con el paquete en la mano ⚽🚬 Tu cigarro más difícil no es el del gol: es el del descanso. Hoy prueba esto: 1) antes de empezar, ten un bol de pipas a mano (las manos ocupadas, todo el partido); 2) en el descanso, levántate y bebe un vaso de agua fría; 3) no salgas: manda un audio a un amigo comentando la primera parte. ¿Y si las ganas aprietan igual? Lo que te calmaba del cigarro era la calada larga, no el humo. Valkyra tiene un orificio calibrado que te marca ese ritmo largo, sin humo, para encontrar la calma con tu propia respiración (lo tienes en el perfil). Guárdalo para el próximo partido. ¿Con quién ves tú los partidos? 👇",
+ "hashtags": [
+  "#dejardefumar",
+  "#sintabaco",
+  "#ganasdefumar",
+  "#domingo",
+  "#futbol",
+  "#valkyra"
+ ],
+ "tiktok_title": "El cigarro del descanso del partido",
+ "cover": {
+  "title": [
+   "Tu peor cigarro:",
+   "el del *descanso*",
+   "*del partido*"
+  ],
+  "t": 3.5
+ }
+}
