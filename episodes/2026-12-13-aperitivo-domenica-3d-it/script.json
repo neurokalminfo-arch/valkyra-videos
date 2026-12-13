@@ -1,0 +1,358 @@
+{
+ "account": "italia",
+ "target": "tiktok-italia-7796202",
+ "style": "3d",
+ "type": "carrusel",
+ "lang": "it",
+ "source": "2026-12-13-vermut-domingo-3d",
+ "topic": "[IT] La sigaretta dell'aperitivo della domenica (spritz, olive, primo giro con gli amici): non la chiede lo spritz ma la mano libera tra un sorso e l'altro e l'alcol che abbassa la guardia; piano in 3 passi: acqua a ogni giro, mani occupate, il tiro lungo senza fumo (foro calibrato di Valkyra); resti a tavola con i tuoi; Valkyra nel link in bio",
+ "pillar": "truco",
+ "hook": "contraintuitivo",
+ "cta": "guardar",
+ "slides": [
+  {
+   "title": [
+    "La sigaretta",
+    "dell'*aperitivo*"
+   ],
+   "caption": "Non me la chiedeva lo spritz. Me la chiedeva la mano libera.",
+   "set": {
+    "sky": "day",
+    "winX": 0.6,
+    "window": true
+   },
+   "cam": {
+    "orbit": [
+     -6,
+     -6
+    ],
+    "dist": [
+     2.1,
+     2.1
+    ],
+    "h": 1.2,
+    "target": [
+     0.05,
+     0.1,
+     0.06
+    ],
+    "lens": 62
+   },
+   "props": [
+    {
+     "t": "vermut",
+     "x": -0.18,
+     "y": 0.05,
+     "color": "#E8622A"
+    },
+    {
+     "t": "olives",
+     "x": 0.22,
+     "y": 0.25
+    },
+    {
+     "t": "pack",
+     "x": 0.4,
+     "y": -0.05,
+     "rot": 20
+    },
+    {
+     "t": "cig",
+     "x": 0.12,
+     "y": -0.22,
+     "rot": 28
+    }
+   ]
+  },
+  {
+   "title": [
+    "Primo giro",
+    "e la mano al *pacchetto*"
+   ],
+   "caption": "Sole, chiacchiere, olive… e prima del secondo sorso cercavo già il pacchetto.",
+   "set": {
+    "sky": "day",
+    "winX": 0.6,
+    "window": true
+   },
+   "cam": {
+    "orbit": [
+     8,
+     8
+    ],
+    "dist": [
+     1.8,
+     1.8
+    ],
+    "h": 0.75,
+    "target": [
+     0.05,
+     0.0,
+     0.12
+    ],
+    "lens": 66
+   },
+   "props": [
+    {
+     "t": "vermut",
+     "x": -0.25,
+     "y": 0.1,
+     "color": "#E8622A"
+    },
+    {
+     "t": "pack",
+     "x": 0.22,
+     "y": 0.05,
+     "rot": -15
+    },
+    {
+     "t": "cig",
+     "x": 0.0,
+     "y": -0.05,
+     "rot": 30
+    }
+   ]
+  },
+  {
+   "title": [
+    "1 · Acqua",
+    "a *ogni giro*"
+   ],
+   "caption": "Un bicchiere d'acqua con ogni spritz: l'alcol abbassa la guardia.",
+   "set": {
+    "sky": "day",
+    "winX": 0.6,
+    "window": true
+   },
+   "cam": {
+    "orbit": [
+     -3,
+     -3
+    ],
+    "dist": [
+     2.0,
+     2.0
+    ],
+    "h": 0.85,
+    "target": [
+     0,
+     0.05,
+     0.12
+    ],
+    "lens": 62
+   },
+   "props": [
+    {
+     "t": "vermut",
+     "x": -0.2,
+     "y": 0.05,
+     "color": "#E8622A"
+    },
+    {
+     "t": "glass",
+     "x": 0.2,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "title": [
+    "2 · Le mani",
+    "*occupate*"
+   ],
+   "caption": "Olive con lo stuzzicadenti, il bicchiere, il tovagliolo: dai un compito alla mano.",
+   "set": {
+    "sky": "day",
+    "winX": 0.6,
+    "window": true
+   },
+   "cam": {
+    "orbit": [
+     12,
+     12
+    ],
+    "dist": [
+     1.5,
+     1.5
+    ],
+    "h": 0.75,
+    "target": [
+     0.05,
+     0.05,
+     0.05
+    ],
+    "lens": 66
+   },
+   "props": [
+    {
+     "t": "olives",
+     "x": 0.05,
+     "y": 0.0,
+     "s": 1.3
+    },
+    {
+     "t": "vermut",
+     "x": -0.25,
+     "y": 0.25,
+     "color": "#E8622A"
+    },
+    {
+     "t": "glass",
+     "x": 0.22,
+     "y": 0.38
+    }
+   ]
+  },
+  {
+   "title": [
+    "3 · Il tiro lungo,",
+    "*senza fumo*"
+   ],
+   "caption": "Mi calmava il tiro lungo, non il fumo. Il foro calibrato di Valkyra mi ridà quel ritmo.",
+   "set": {
+    "sky": "day",
+    "winX": 0.6,
+    "window": true
+   },
+   "cam": {
+    "orbit": [
+     -10,
+     -10
+    ],
+    "dist": [
+     2.3,
+     2.3
+    ],
+    "h": 0.6,
+    "target": [
+     0,
+     0,
+     0.25
+    ],
+    "lens": 72
+   },
+   "props": [
+    {
+     "t": "cig",
+     "x": -0.32,
+     "y": 0.3,
+     "rot": -10,
+     "off": "x"
+    },
+    {
+     "t": "pendant",
+     "x": 0.15,
+     "y": 0.05,
+     "rot": 20,
+     "glow": true
+    },
+    {
+     "t": "vermut",
+     "x": 0.5,
+     "y": 0.45,
+     "color": "#E8622A"
+    }
+   ]
+  },
+  {
+   "title": [
+    "E resti a tavola",
+    "con *i tuoi*"
+   ],
+   "caption": "Non ti perdi niente: l'aperitivo resta tuo. Cambia solo cosa fa la mano.",
+   "set": {
+    "sky": "day",
+    "winX": 0.6,
+    "window": true
+   },
+   "cam": {
+    "orbit": [
+     4,
+     4
+    ],
+    "dist": [
+     2.0,
+     2.0
+    ],
+    "h": 0.9,
+    "target": [
+     0,
+     0.15,
+     0.1
+    ],
+    "lens": 62
+   },
+   "props": [
+    {
+     "t": "vermut",
+     "x": -0.15,
+     "y": 0.05,
+     "color": "#E8622A"
+    },
+    {
+     "t": "vermut",
+     "x": 0.15,
+     "y": 0.1,
+     "color": "#8A2A1E"
+    },
+    {
+     "t": "olives",
+     "x": -0.38,
+     "y": 0.35
+    }
+   ]
+  },
+  {
+   "set": {
+    "type": "end"
+   },
+   "pills": [
+    "LINK IN BIO",
+    "SEGUICI"
+   ],
+   "cam": {
+    "orbit": [
+     0,
+     0
+    ],
+    "dist": [
+     2.5,
+     2.5
+    ],
+    "h": 0.05,
+    "target": [
+     0,
+     0,
+     0.05
+    ],
+    "lens": 80
+   },
+   "props": [
+    {
+     "t": "pendant",
+     "x": 0,
+     "y": 0,
+     "z": 0.15,
+     "glow": true,
+     "spin": 0.5
+    }
+   ]
+  }
+ ],
+ "caption": "La domenica, l'aperitivo, il sole, le olive… e prima del secondo sorso la mano cercava già il pacchetto 🍹🚬 Per anni ho pensato che fosse lo spritz a chiamare la sigaretta. Invece era la mano libera tra un sorso e l'altro, e l'alcol che abbassa la guardia. Il mio piano per la domenica: 1) un bicchiere d'acqua a ogni giro; 2) mani occupate (olive con lo stuzzicadenti, il bicchiere, il tovagliolo); 3) quando la voglia stringe, ricordarmi che a calmarmi era il tiro lungo, non il fumo. Resti a tavola con i tuoi e non ti perdi niente 💛 Se ti va di avere qualcosa che ti ridà quel respiro lungo, senza fumo, Valkyra è nel link in bio. Salvalo per domenica. E tu, spritz o vermouth?",
+ "hashtags": [
+  "#smetteredifumare",
+  "#senzafumo",
+  "#vogliadifumare",
+  "#aperitivo",
+  "#domenica",
+  "#valkyra"
+ ],
+ "tiktok_title": "La sigaretta dell'aperitivo non la chiede lo spritz",
+ "cover": {
+  "title": [
+   "La sigaretta",
+   "dell'*aperitivo*"
+  ]
+ }
+}
