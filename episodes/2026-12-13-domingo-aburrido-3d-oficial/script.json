@@ -1,0 +1,362 @@
+{
+ "account": "oficial",
+ "target": "tiktok-valkyra.oficial",
+ "style": "3d",
+ "type": "video",
+ "slot": "am",
+ "topic": "El piti del domingo por la mañana sin planes (sofá, móvil, café frío a las once): no son ganas de fumar, es aburrimiento y manos sin nada que hacer; truco de hoy en dos pasos: 1) apunta un plan de 20 minutos para las once, 2) ocupa las manos con un vaso de agua grande a sorbos; si aprietan, lo que echabas de menos era la calada larga, no el humo: Valkyra, con su orificio calibrado, te marca ese ritmo sin humo",
+ "pillar": "truco",
+ "hook": "contraintuitivo",
+ "cta": "comentar",
+ "scenes": [
+  {
+   "say": "El piti del domingo no es ganas: es aburrimiento.",
+   "title": [
+    "El piti del domingo",
+    "es *aburrimiento*"
+   ],
+   "cam": {
+    "orbit": [
+     -10,
+     -2
+    ],
+    "dist": [
+     2.7,
+     2.45
+    ],
+    "h": 1.25,
+    "target": [
+     0,
+     0.1,
+     0.05
+    ],
+    "lens": 62
+   },
+   "props": [
+    {
+     "t": "mug",
+     "x": -0.4,
+     "y": 0.1,
+     "color": "#C9A15A"
+    },
+    {
+     "t": "phone",
+     "x": 0.05,
+     "y": 0.3,
+     "rot": -12,
+     "down": true
+    },
+    {
+     "t": "ashtray",
+     "x": 0.38,
+     "y": -0.12
+    },
+    {
+     "t": "cig",
+     "x": 0.38,
+     "y": -0.12,
+     "z": 0.06,
+     "rot": -30,
+     "s": 0.9
+    }
+   ],
+   "set": {
+    "sky": "morning",
+    "winX": 1.25,
+    "wall": "#1A2436",
+    "wall2": "#111927",
+    "table": "#3F2E24"
+   }
+  },
+  {
+   "say": "Sofá, móvil, café frío… y las manos sin nada que hacer.",
+   "title": [
+    "Y las manos",
+    "*sin nada que hacer*"
+   ],
+   "cam": {
+    "orbit": [
+     8,
+     14
+    ],
+    "dist": [
+     2.35,
+     2.15
+    ],
+    "h": 1.2,
+    "target": [
+     0,
+     0.08,
+     0.05
+    ],
+    "lens": 62
+   },
+   "props": [
+    {
+     "t": "mug",
+     "x": -0.4,
+     "y": 0.1,
+     "color": "#C9A15A"
+    },
+    {
+     "t": "phone",
+     "x": 0.05,
+     "y": 0.25,
+     "rot": 8
+    },
+    {
+     "t": "pack",
+     "x": 0.35,
+     "y": -0.15,
+     "rot": 20,
+     "in": "manos"
+    }
+   ],
+   "set": {
+    "sky": "morning",
+    "winX": 1.25,
+    "wall": "#1A2436",
+    "wall2": "#111927",
+    "table": "#3F2E24"
+   }
+  },
+  {
+   "say": "Uno: apunta un plan de veinte minutos para las once.",
+   "title": [
+    "1 · Un plan",
+    "para las *11*"
+   ],
+   "cam": {
+    "orbit": [
+     -6,
+     2
+    ],
+    "dist": [
+     2.5,
+     2.3
+    ],
+    "h": 1.3,
+    "target": [
+     0,
+     0.1,
+     0.05
+    ],
+    "lens": 62
+   },
+   "props": [
+    {
+     "t": "mug",
+     "x": -0.45,
+     "y": 0.15,
+     "color": "#C9A15A"
+    },
+    {
+     "t": "notebook",
+     "x": 0.1,
+     "y": 0.05,
+     "rot": -10,
+     "color": "#2F6F8F",
+     "in": "plan"
+    }
+   ],
+   "set": {
+    "sky": "morning",
+    "winX": 1.25,
+    "wall": "#1A2436",
+    "wall2": "#111927",
+    "table": "#3F2E24"
+   }
+  },
+  {
+   "say": "Dos: ocupa las manos con un vaso de agua, a sorbos.",
+   "title": [
+    "2 · Manos",
+    "*ocupadas*"
+   ],
+   "cam": {
+    "orbit": [
+     10,
+     18
+    ],
+    "dist": [
+     2.4,
+     2.2
+    ],
+    "h": 1.2,
+    "target": [
+     0.05,
+     0.1,
+     0.05
+    ],
+    "lens": 62
+   },
+   "props": [
+    {
+     "t": "notebook",
+     "x": -0.25,
+     "y": 0.1,
+     "rot": -10,
+     "color": "#2F6F8F"
+    },
+    {
+     "t": "glass",
+     "x": 0.3,
+     "y": -0.05,
+     "in": "vaso"
+    }
+   ],
+   "set": {
+    "sky": "morning",
+    "winX": 1.25,
+    "wall": "#1A2436",
+    "wall2": "#111927",
+    "table": "#3F2E24"
+   }
+  },
+  {
+   "say": "Si aun así aprietan, lo que echabas de menos era la calada larga.",
+   "title": [
+    "No era el humo:",
+    "era la *calada larga*"
+   ],
+   "cam": {
+    "orbit": [
+     -8,
+     0
+    ],
+    "dist": [
+     2.6,
+     2.4
+    ],
+    "h": 0.75,
+    "target": [
+     0,
+     0,
+     0.22
+    ],
+    "lens": 72
+   },
+   "props": [
+    {
+     "t": "cig",
+     "x": -0.25,
+     "y": 0.0,
+     "rot": 15,
+     "off": "calada"
+    },
+    {
+     "t": "pendant",
+     "x": 0.15,
+     "y": 0.05,
+     "rot": -15,
+     "in": "calada",
+     "glow": "larga"
+    }
+   ],
+   "set": {
+    "sky": "morning",
+    "winX": 1.25,
+    "wall": "#1A2436",
+    "wall2": "#111927",
+    "table": "#3F2E24"
+   }
+  },
+  {
+   "say": "Valkyra: su orificio calibrado te marca ese ritmo.",
+   "title": [
+    "Su orificio",
+    "te marca el *ritmo*"
+   ],
+   "cam": {
+    "orbit": [
+     20,
+     -20
+    ],
+    "dist": [
+     2.4,
+     2.25
+    ],
+    "h": 0.3,
+    "target": [
+     0,
+     0,
+     0.42
+    ],
+    "lens": 72
+   },
+   "props": [
+    {
+     "t": "pendant",
+     "x": 0,
+     "y": 0,
+     "rot": 0,
+     "glow": true,
+     "rise": "orificio",
+     "spin": -0.3
+    }
+   ],
+   "set": {
+    "sky": "morning",
+    "winX": 1.25,
+    "wall": "#1A2436",
+    "wall2": "#111927",
+    "table": "#3F2E24"
+   }
+  },
+  {
+   "say": "Domingo sin humo. Síguenos y comenta tu plan de hoy.",
+   "set": {
+    "type": "end"
+   },
+   "captions": false,
+   "pills": [
+    "SÍGUENOS",
+    "COMENTA TU PLAN"
+   ],
+   "cam": {
+    "orbit": [
+     0,
+     0
+    ],
+    "dist": [
+     2.5,
+     2.4
+    ],
+    "h": 0.05,
+    "target": [
+     0,
+     0,
+     0.05
+    ],
+    "lens": 80
+   },
+   "props": [
+    {
+     "t": "pendant",
+     "x": 0,
+     "y": 0,
+     "z": 0.15,
+     "glow": true,
+     "spin": 0.5
+    }
+   ]
+  }
+ ],
+ "caption": "Domingo, once de la mañana, sofá, móvil y el café ya frío… y te apetece un piti 🚬 Ojo: muchas veces no son ganas de fumar, es aburrimiento. Las manos no tienen nada que hacer y van solas al tabaco. Truco para hoy: 1) apunta un plan de 20 minutos para las once (bajar a por el pan andando, una ducha larga, llamar a alguien); 2) ocupa las manos con un vaso de agua grande y bébelo a sorbos. ¿Y si aun así aprieta? Lo que echabas de menos del cigarro era la calada larga, no el humo. Valkyra tiene un orificio calibrado que te marca ese ritmo largo, sin humo, para encontrar la calma con tu propia respiración (en el perfil). ¿Cuál es tu plan para este domingo? Te leo 👇",
+ "hashtags": [
+  "#dejardefumar",
+  "#sintabaco",
+  "#ganasdefumar",
+  "#domingo",
+  "#aburrimiento",
+  "#valkyra"
+ ],
+ "tiktok_title": "El piti del domingo es aburrimiento",
+ "cover": {
+  "title": [
+   "El piti del domingo",
+   "es *aburrimiento*"
+  ],
+  "t": 2.5
+ }
+}
