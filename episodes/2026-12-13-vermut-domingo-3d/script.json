@@ -1,0 +1,375 @@
+{
+ "account": "calma",
+ "target": "tiktok-calma.valkyra",
+ "style": "3d",
+ "type": "carrusel",
+ "slot": "pm",
+ "topic": "El piti del vermut del domingo (mediodía, terraza o barra, primera ronda con amigos o familia): no lo pide el vermut, lo pide la mano libre entre trago y trago y el alcohol que baja la guardia; plan de 3 pasos: 1) agua con cada vermut, 2) manos ocupadas (aceitunas con palillo, el vaso, la servilleta), 3) si aprieta, lo que calmaba era la calada larga, no el humo: el orificio calibrado de Valkyra marca ese ritmo sin humo; apoyo: no te pierdes nada, el vermut sigue siendo tuyo",
+ "pillar": "truco",
+ "hook": "contraintuitivo",
+ "cta": "guardar",
+ "slides": [
+  {
+   "title": [
+    "El piti del vermut",
+    "no lo pide el *vermut*"
+   ],
+   "caption": "Lo pide la mano libre entre trago y trago. Plan para este domingo.",
+   "set": {
+    "sky": "day",
+    "winX": 0.6,
+    "wall": "#F1D3B8",
+    "wall2": "#E3BC9A",
+    "table": "#C8A27A",
+    "window": true
+   },
+   "cam": {
+    "orbit": [
+     -6,
+     -6
+    ],
+    "dist": [
+     2.1,
+     2.1
+    ],
+    "h": 1.2,
+    "target": [
+     0.05,
+     0.1,
+     0.06
+    ],
+    "lens": 62
+   },
+   "props": [
+    {
+     "t": "vermut",
+     "x": -0.18,
+     "y": 0.05
+    },
+    {
+     "t": "olives",
+     "x": 0.22,
+     "y": 0.25
+    },
+    {
+     "t": "pack",
+     "x": 0.4,
+     "y": -0.05,
+     "rot": 20
+    },
+    {
+     "t": "cig",
+     "x": 0.12,
+     "y": -0.22,
+     "rot": 28
+    }
+   ]
+  },
+  {
+   "title": [
+    "Primera ronda",
+    "y la mano al *tabaco*"
+   ],
+   "caption": "Sol, risas, aceitunas… y antes del segundo trago ya buscas el paquete.",
+   "set": {
+    "sky": "day",
+    "winX": 0.6,
+    "wall": "#F1D3B8",
+    "wall2": "#E3BC9A",
+    "table": "#C8A27A",
+    "window": true
+   },
+   "cam": {
+    "orbit": [
+     8,
+     8
+    ],
+    "dist": [
+     1.8,
+     1.8
+    ],
+    "h": 0.75,
+    "target": [
+     0.05,
+     0.0,
+     0.12
+    ],
+    "lens": 66
+   },
+   "props": [
+    {
+     "t": "vermut",
+     "x": -0.25,
+     "y": 0.1
+    },
+    {
+     "t": "pack",
+     "x": 0.22,
+     "y": 0.05,
+     "rot": -15
+    },
+    {
+     "t": "cig",
+     "x": 0.0,
+     "y": -0.05,
+     "rot": 30
+    }
+   ]
+  },
+  {
+   "title": [
+    "1 · Agua entre",
+    "*ronda y ronda*"
+   ],
+   "caption": "Pide agua con cada vermut. El alcohol baja la guardia y las ganas pesan más.",
+   "set": {
+    "sky": "day",
+    "winX": 0.6,
+    "wall": "#F1D3B8",
+    "wall2": "#E3BC9A",
+    "table": "#C8A27A",
+    "window": true
+   },
+   "cam": {
+    "orbit": [
+     -3,
+     -3
+    ],
+    "dist": [
+     2.0,
+     2.0
+    ],
+    "h": 0.85,
+    "target": [
+     0,
+     0.05,
+     0.12
+    ],
+    "lens": 62
+   },
+   "props": [
+    {
+     "t": "vermut",
+     "x": -0.2,
+     "y": 0.05
+    },
+    {
+     "t": "glass",
+     "x": 0.2,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "title": [
+    "2 · Las manos,",
+    "*ocupadas*"
+   ],
+   "caption": "Aceitunas con palillo, el vaso, la servilleta: dale algo que hacer a la mano.",
+   "set": {
+    "sky": "day",
+    "winX": 0.6,
+    "wall": "#F1D3B8",
+    "wall2": "#E3BC9A",
+    "table": "#C8A27A",
+    "window": true
+   },
+   "cam": {
+    "orbit": [
+     12,
+     12
+    ],
+    "dist": [
+     1.5,
+     1.5
+    ],
+    "h": 0.75,
+    "target": [
+     0.05,
+     0.05,
+     0.05
+    ],
+    "lens": 66
+   },
+   "props": [
+    {
+     "t": "olives",
+     "x": 0.05,
+     "y": 0.0,
+     "s": 1.3
+    },
+    {
+     "t": "vermut",
+     "x": -0.3,
+     "y": 0.25
+    },
+    {
+     "t": "glass",
+     "x": 0.38,
+     "y": 0.3
+    }
+   ]
+  },
+  {
+   "title": [
+    "3 · La calada larga,",
+    "*sin humo*"
+   ],
+   "caption": "Te calmaba la calada larga, no el humo. El orificio de Valkyra te marca ese ritmo.",
+   "set": {
+    "sky": "day",
+    "winX": 0.6,
+    "wall": "#F1D3B8",
+    "wall2": "#E3BC9A",
+    "table": "#C8A27A",
+    "window": true
+   },
+   "cam": {
+    "orbit": [
+     -10,
+     -10
+    ],
+    "dist": [
+     2.3,
+     2.3
+    ],
+    "h": 0.6,
+    "target": [
+     0,
+     0,
+     0.25
+    ],
+    "lens": 72
+   },
+   "props": [
+    {
+     "t": "cig",
+     "x": -0.32,
+     "y": 0.3,
+     "rot": -10,
+     "off": "x"
+    },
+    {
+     "t": "pendant",
+     "x": 0.15,
+     "y": 0.05,
+     "rot": 20,
+     "glow": true
+    },
+    {
+     "t": "vermut",
+     "x": 0.5,
+     "y": 0.45
+    }
+   ]
+  },
+  {
+   "title": [
+    "Y sigues en la mesa,",
+    "con *los tuyos*"
+   ],
+   "caption": "No te pierdes nada: el vermut sigue siendo tuyo. Solo cambia lo que hace tu mano.",
+   "set": {
+    "sky": "day",
+    "winX": 0.6,
+    "wall": "#F1D3B8",
+    "wall2": "#E3BC9A",
+    "table": "#C8A27A",
+    "window": true
+   },
+   "cam": {
+    "orbit": [
+     4,
+     4
+    ],
+    "dist": [
+     2.0,
+     2.0
+    ],
+    "h": 0.9,
+    "target": [
+     0,
+     0.15,
+     0.1
+    ],
+    "lens": 62
+   },
+   "props": [
+    {
+     "t": "vermut",
+     "x": -0.15,
+     "y": 0.05
+    },
+    {
+     "t": "vermut",
+     "x": 0.15,
+     "y": 0.1,
+     "color": "#8A2A1E"
+    },
+    {
+     "t": "olives",
+     "x": -0.38,
+     "y": 0.35
+    },
+    {
+     "t": "plant",
+     "x": 0.42,
+     "y": 0.55,
+     "color": "#8FA58A"
+    }
+   ]
+  },
+  {
+   "set": {
+    "type": "end"
+   },
+   "pills": [
+    "SÍGUENOS",
+    "GUÁRDALO"
+   ],
+   "cam": {
+    "orbit": [
+     0,
+     0
+    ],
+    "dist": [
+     2.5,
+     2.5
+    ],
+    "h": 0.05,
+    "target": [
+     0,
+     0,
+     0.05
+    ],
+    "lens": 80
+   },
+   "props": [
+    {
+     "t": "pendant",
+     "x": 0,
+     "y": 0,
+     "z": 0.15,
+     "glow": true,
+     "spin": 0.5
+    }
+   ]
+  }
+ ],
+ "caption": "El vermut del domingo, el sol, las aceitunas… y antes del segundo trago la mano ya está buscando el tabaco 🍸🚬 No lo pide el vermut: lo pide la mano libre entre trago y trago, y el alcohol, que baja la guardia. Plan para este domingo: 1) pide agua con cada vermut; 2) mantén las manos ocupadas (aceitunas con palillo, el vaso, la servilleta); 3) si las ganas aprietan, recuerda que lo que te calmaba era la calada larga, no el humo. Valkyra tiene un orificio calibrado que te marca ese ritmo largo, sin humo, para encontrar la calma con tu propia respiración (en el perfil). Y sigues en la mesa con los tuyos: no te pierdes nada 💛 Guárdalo para el domingo. ¿Tú eres más de vermut o de caña?",
+ "hashtags": [
+  "#dejardefumar",
+  "#sintabaco",
+  "#ganasdefumar",
+  "#vermut",
+  "#domingo",
+  "#valkyra"
+ ],
+ "tiktok_title": "El piti del vermut no lo pide el vermut",
+ "cover": {
+  "title": [
+   "El piti del vermut",
+   "no lo pide el *vermut*"
+  ]
+ }
+}
