@@ -1,0 +1,472 @@
+{
+ "account": "italia",
+ "target": "tiktok-italia-7796202",
+ "style": "3d",
+ "type": "reel",
+ "lang": "it",
+ "voice_id": "fQmr8dTaOQq116mo2X7F",
+ "voice_settings": {
+  "stability": 0.4,
+  "similarity_boost": 0.8,
+  "style": 0.25,
+  "use_speaker_boost": true,
+  "speed": 0.97
+ },
+ "source": "2026-12-14-mala-noticia-3d",
+ "topic": "[IT] Dopo una brutta notizia la mano va alla sigaretta per fermare il colpo; dato American Cancer Society: in 20 minuti senza fumare scendono battito e pressione; piano: 1) siediti e bevi un bicchiere d'acqua, 2) scrivi a qualcuno di cui ti fidi, 3) calmava il tiro lungo, non il fumo; da scossa quel ritmo lo perdi e il foro calibrato del ciondolo te lo ridà; oggi non devi reggere tutto; Valkyra nel link in bio",
+ "pillar": "emocion",
+ "hook": "frase-identificacion",
+ "cta": "guardar",
+ "scenes": [
+  {
+   "say": "Brutta notizia? La mano va subito alla sigaretta.",
+   "title": [
+    "Brutta notizia?",
+    "*La sigaretta*"
+   ],
+   "set": {
+    "sky": "dusk",
+    "winX": 0.6,
+    "window": true
+   },
+   "cam": {
+    "orbit": [
+     -8,
+     -2
+    ],
+    "dist": [
+     2.3,
+     2.1
+    ],
+    "h": 1.15,
+    "target": [
+     0.05,
+     0.08,
+     0.06
+    ],
+    "lens": 62
+   },
+   "props": [
+    {
+     "t": "phone",
+     "x": -0.22,
+     "y": 0.02,
+     "rot": -12
+    },
+    {
+     "t": "pack",
+     "x": 0.42,
+     "y": 0.0,
+     "rot": 18,
+     "color": "#7A8A3A"
+    },
+    {
+     "t": "cig",
+     "x": 0.06,
+     "y": -0.2,
+     "rot": 26
+    },
+    {
+     "t": "plant",
+     "x": 0.5,
+     "y": 0.7,
+     "color": "#B9B04A"
+    }
+   ]
+  },
+  {
+   "say": "Era il mio modo di fermare il colpo. Ti capisco.",
+   "title": [
+    "Per fermare",
+    "il *colpo*"
+   ],
+   "set": {
+    "sky": "dusk",
+    "winX": 0.6,
+    "window": true
+   },
+   "cam": {
+    "orbit": [
+     6,
+     12
+    ],
+    "dist": [
+     1.9,
+     1.75
+    ],
+    "h": 0.75,
+    "target": [
+     0.05,
+     0.0,
+     0.12
+    ],
+    "lens": 66
+   },
+   "props": [
+    {
+     "t": "phone",
+     "x": -0.2,
+     "y": 0.05,
+     "rot": 10
+    },
+    {
+     "t": "pack",
+     "x": 0.22,
+     "y": 0.1,
+     "rot": -15,
+     "color": "#7A8A3A"
+    },
+    {
+     "t": "cig",
+     "x": 0.02,
+     "y": -0.08,
+     "rot": 30
+    }
+   ]
+  },
+  {
+   "say": "Ma in venti minuti senza fumare scendono battito e pressione.",
+   "title": [
+    "20 minuti",
+    "*senza fumare*"
+   ],
+   "set": {
+    "sky": "dusk",
+    "winX": 0.6,
+    "window": true
+   },
+   "cam": {
+    "orbit": [
+     -4,
+     4
+    ],
+    "dist": [
+     2.2,
+     2.05
+    ],
+    "h": 1.1,
+    "target": [
+     0.05,
+     0.1,
+     0.06
+    ],
+    "lens": 62
+   },
+   "props": [
+    {
+     "t": "phone",
+     "x": -0.22,
+     "y": 0.02,
+     "rot": -12,
+     "down": true
+    },
+    {
+     "t": "mug",
+     "x": 0.24,
+     "y": 0.22,
+     "color": "#E8C34A"
+    },
+    {
+     "t": "cig",
+     "x": 0.06,
+     "y": -0.2,
+     "rot": 26,
+     "off": "fumare"
+    }
+   ]
+  },
+  {
+   "say": "Prima cosa: siediti e bevi un bicchiere d'acqua.",
+   "title": [
+    "1 · Siediti",
+    "e bevi *acqua*"
+   ],
+   "set": {
+    "sky": "dusk",
+    "winX": 0.6,
+    "window": true
+   },
+   "cam": {
+    "orbit": [
+     -6,
+     2
+    ],
+    "dist": [
+     2.1,
+     1.95
+    ],
+    "h": 0.85,
+    "target": [
+     0,
+     0.05,
+     0.12
+    ],
+    "lens": 62
+   },
+   "props": [
+    {
+     "t": "glass",
+     "x": -0.12,
+     "y": 0.0,
+     "in": "bevi"
+    },
+    {
+     "t": "tissues",
+     "x": 0.28,
+     "y": 0.22,
+     "rot": -12,
+     "color": "#F3EEDF",
+     "color2": "#B9B04A"
+    }
+   ]
+  },
+  {
+   "say": "Poi scrivi a qualcuno di cui ti fidi. Parlare è una pausa.",
+   "title": [
+    "2 · Scrivi",
+    "a *qualcuno*"
+   ],
+   "set": {
+    "sky": "dusk",
+    "winX": 0.6,
+    "window": true
+   },
+   "cam": {
+    "orbit": [
+     8,
+     14
+    ],
+    "dist": [
+     1.7,
+     1.55
+    ],
+    "h": 0.8,
+    "target": [
+     0.02,
+     0.05,
+     0.06
+    ],
+    "lens": 66
+   },
+   "props": [
+    {
+     "t": "phone",
+     "x": 0.02,
+     "y": 0.0,
+     "rot": 8,
+     "screen": "#E9E3A0"
+    },
+    {
+     "t": "mug",
+     "x": -0.33,
+     "y": 0.3,
+     "color": "#E8C34A"
+    }
+   ]
+  },
+  {
+   "say": "Se stringe, ricorda: calmava il tiro lungo, non il fumo.",
+   "title": [
+    "3 · Calmava",
+    "il *tiro lungo*"
+   ],
+   "set": {
+    "sky": "dusk",
+    "winX": 0.6,
+    "window": true
+   },
+   "cam": {
+    "orbit": [
+     -10,
+     -2
+    ],
+    "dist": [
+     2.4,
+     2.25
+    ],
+    "h": 0.6,
+    "target": [
+     0,
+     0,
+     0.25
+    ],
+    "lens": 72
+   },
+   "props": [
+    {
+     "t": "cig",
+     "x": -0.22,
+     "y": 0.25,
+     "rot": -10,
+     "off": "tiro"
+    },
+    {
+     "t": "pendant",
+     "x": 0.15,
+     "y": 0.05,
+     "rot": 20,
+     "in": "tiro",
+     "glow": "lungo"
+    },
+    {
+     "t": "glass",
+     "x": 0.5,
+     "y": 0.45
+    }
+   ]
+  },
+  {
+   "say": "Quando sei scossa lo perdi. Il foro calibrato te lo ridà.",
+   "title": [
+    "Quel ritmo",
+    "*torna da sé*"
+   ],
+   "set": {
+    "sky": "dusk",
+    "winX": 0.6,
+    "window": true
+   },
+   "cam": {
+    "orbit": [
+     -20,
+     20
+    ],
+    "dist": [
+     2.4,
+     2.25
+    ],
+    "h": 0.3,
+    "target": [
+     0,
+     0,
+     0.42
+    ],
+    "lens": 72
+   },
+   "props": [
+    {
+     "t": "pendant",
+     "x": 0,
+     "y": 0,
+     "rot": 0,
+     "glow": true,
+     "rise": "foro",
+     "spin": 0.3
+    }
+   ]
+  },
+  {
+   "say": "Oggi non devi reggere tutto. Basta non accenderla.",
+   "title": [
+    "Non devi",
+    "*reggere tutto*"
+   ],
+   "set": {
+    "sky": "dusk",
+    "winX": 0.6,
+    "window": true
+   },
+   "cam": {
+    "orbit": [
+     2,
+     8
+    ],
+    "dist": [
+     2.15,
+     2.0
+    ],
+    "h": 0.95,
+    "target": [
+     0,
+     0.15,
+     0.1
+    ],
+    "lens": 62
+   },
+   "props": [
+    {
+     "t": "mug",
+     "x": -0.2,
+     "y": 0.05,
+     "color": "#E8C34A"
+    },
+    {
+     "t": "candle",
+     "x": 0.12,
+     "y": 0.15
+    },
+    {
+     "t": "pendant",
+     "x": 0.3,
+     "y": -0.08,
+     "rot": 25,
+     "glow": true
+    },
+    {
+     "t": "plant",
+     "x": 0.45,
+     "y": 0.65,
+     "color": "#B9B04A"
+    }
+   ]
+  },
+  {
+   "say": "Se ti va, Valkyra è nel link in bio. Seguici: non sei sola.",
+   "set": {
+    "type": "end"
+   },
+   "cam": {
+    "orbit": [
+     -8,
+     8
+    ],
+    "dist": [
+     2.5,
+     2.4
+    ],
+    "h": 0.05,
+    "target": [
+     0,
+     0,
+     0.05
+    ],
+    "lens": 80
+   },
+   "captions": false,
+   "pills": [
+    "LINK IN BIO",
+    "SEGUICI"
+   ],
+   "props": [
+    {
+     "t": "pendant",
+     "x": 0,
+     "y": 0,
+     "z": 0.15,
+     "glow": true,
+     "spin": 0
+    }
+   ]
+  }
+ ],
+ "caption": "Una telefonata, un messaggio, un risultato… e prima ancora di pensare la mano cerca già la sigaretta 🚬 È normale: era il modo per fermare il colpo. Una cosa che aiuta: secondo l'American Cancer Society, dopo 20 minuti senza fumare scendono il battito cardiaco e la pressione. Il mio piano per quei 20 minuti: 1) mi siedo e bevo un bicchiere d'acqua prima di decidere qualsiasi cosa; 2) scrivo a qualcuno di cui mi fido; 3) se la voglia stringe, mi ricordo che a calmarmi era il tiro lungo, non il fumo. Solo che quando sei scossa quel ritmo lo perdi: Valkyra ha un foro calibrato che, portandola alle labbra, te lo ridà, senza fumo. Se ti va di conoscerla, è nel link in bio. Oggi non devi reggere tutto 💛 Salvalo per quel giorno, o mandalo a chi sta passando un momento difficile.",
+ "hashtags": [
+  "#smetteredifumare",
+  "#senzafumo",
+  "#vogliadifumare",
+  "#ansia",
+  "#calma",
+  "#valkyra"
+ ],
+ "tiktok_title": "Brutta notizia e voglia di fumare",
+ "cover": {
+  "title": [
+   "Brutta notizia",
+   "e voglia",
+   "di *fumare*?"
+  ],
+  "t": 2.0
+ },
+ "published": false,
+ "note": "No programado: el 14-12-2026 el usuario pidió no publicar más reels de momentos ni carruseles en la cuenta de Valkyra."
+}
