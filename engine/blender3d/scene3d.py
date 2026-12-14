@@ -182,7 +182,16 @@ def mk_olives(c):
         o = sph(0.028, (x, y, 0.065), om); o.scale = (1, 1, 1.25); o.rotation_euler = (0.9, 0, x * 20); parts.append(o)
     p = cyl(0.004, 0.16, (0.02, 0.0, 0.11), mat('pick', '#D9B98A', 0.6), 8); p.rotation_euler = (0.5, 0.3, 0); parts.append(p)
     return group('olives', parts)
-MK = dict(bowl=mk_bowl, vermut=mk_vermut, olives=mk_olives, spray=mk_spray, sponge=mk_sponge, cup=mk_cup, mug=mk_mug, ashtray=mk_ashtray, cig=mk_cig, pendant=mk_pendant, toast=mk_toast, phone=mk_phone, glass=mk_glass,
+def mk_laptop(c):
+    # portátil abierto: base con teclado y tapa inclinada hacia atrás con pantalla (on: false = apagada)
+    al = mat('laptop', c.get('color', '#9AA1AA'), 0.3, 0.6); kb = mat('keyb', '#1C2028', 0.6)
+    base = box(0.6, 0.42, 0.025, (0, 0, 0.0125), al, 0.01); keys = box(0.52, 0.2, 0.004, (0, 0.06, 0.026), kb); pad = box(0.18, 0.1, 0.003, (0, -0.13, 0.026), mat('pad', '#7E858E', 0.35, 0.5))
+    hinge = bpy.data.objects.new('hinge', None); bpy.context.collection.objects.link(hinge); hinge.location = (0, 0.2, 0.025)
+    lid = box(0.6, 0.014, 0.4, (0, 0, 0.2), al, 0.008)
+    scr = box(0.55, 0.003, 0.35, (0, -0.009, 0.2), mat('lscreen', '#0C1016', 0.2, emit=c.get('screen', '#8EC9FF'), estr=2.2 if c.get('on', True) else 0))
+    lid.parent = hinge; scr.parent = hinge; hinge.rotation_euler = (math.radians(-c.get('tilt', 14)), 0, 0)
+    g = group('laptop', [base, keys, pad]); hinge.parent = g; return g
+MK = dict(laptop=mk_laptop, bowl=mk_bowl, vermut=mk_vermut, olives=mk_olives, spray=mk_spray, sponge=mk_sponge, cup=mk_cup, mug=mk_mug, ashtray=mk_ashtray, cig=mk_cig, pendant=mk_pendant, toast=mk_toast, phone=mk_phone, glass=mk_glass,
           plant=mk_plant, candle=mk_candle, sphere=mk_sphere, keys=mk_keys, notebook=mk_notebook, pack=mk_pack, lamp=mk_lamp)
 
 # ---------- decorados ----------

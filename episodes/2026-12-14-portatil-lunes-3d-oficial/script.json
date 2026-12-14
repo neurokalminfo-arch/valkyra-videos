@@ -1,0 +1,369 @@
+{
+ "account": "oficial",
+ "target": "tiktok-valkyra.oficial",
+ "style": "3d",
+ "type": "video",
+ "slot": "am",
+ "topic": "El piti del lunes a primera hora, en el curro o teletrabajando, mientras el portátil arranca lento y cargan los correos: no lo pide el café, lo pide la espera con las manos quietas; truco de hoy en tres pasos: 1) mientras arranca, ve a llenarte un vaso de agua, 2) apunta en un pósit las tres tareas del día, 3) si aprieta, lo que echabas de menos era la calada larga, no el humo: Valkyra, con su orificio calibrado, te marca ese ritmo sin humo",
+ "pillar": "truco",
+ "hook": "contraintuitivo",
+ "cta": "guardar",
+ "scenes": [
+  {
+   "say": "El piti del lunes no lo pide el café: lo pide la espera.",
+   "title": [
+    "El piti del lunes",
+    "es *la espera*"
+   ],
+   "cam": {
+    "orbit": [
+     12,
+     4
+    ],
+    "dist": [
+     2.5,
+     2.25
+    ],
+    "h": 1.0,
+    "target": [
+     0,
+     0.05,
+     0.3
+    ],
+    "lens": 62
+   },
+   "set": {
+    "sky": "morning",
+    "winX": 1.25,
+    "wall": "#18233A",
+    "wall2": "#101827",
+    "table": "#45322A"
+   },
+   "props": [
+    {
+     "t": "laptop",
+     "x": 0.0,
+     "y": 0.3,
+     "rot": 0,
+     "on": false
+    },
+    {
+     "t": "cup",
+     "x": -0.38,
+     "y": -0.12,
+     "color": "#E9E4DA"
+    },
+    {
+     "t": "ashtray",
+     "x": 0.32,
+     "y": -0.15
+    },
+    {
+     "t": "cig",
+     "x": 0.32,
+     "y": -0.15,
+     "z": 0.06,
+     "rot": -25,
+     "s": 0.9
+    }
+   ]
+  },
+  {
+   "say": "Abres el portátil, va lento… y la mano busca el tabaco.",
+   "title": [
+    "Portátil lento,",
+    "*mano al tabaco*"
+   ],
+   "cam": {
+    "orbit": [
+     -8,
+     -2
+    ],
+    "dist": [
+     2.15,
+     1.9500000000000002
+    ],
+    "h": 1.0,
+    "target": [
+     0,
+     0.05,
+     0.3
+    ],
+    "lens": 62
+   },
+   "set": {
+    "sky": "morning",
+    "winX": 1.25,
+    "wall": "#18233A",
+    "wall2": "#101827",
+    "table": "#45322A"
+   },
+   "props": [
+    {
+     "t": "laptop",
+     "x": 0.0,
+     "y": 0.3,
+     "rot": 0,
+     "screen": "#5C7FA8"
+    },
+    {
+     "t": "cup",
+     "x": -0.36,
+     "y": -0.12,
+     "color": "#E9E4DA"
+    },
+    {
+     "t": "pack",
+     "x": 0.42,
+     "y": -0.12,
+     "rot": -20,
+     "in": "tabaco",
+     "s": 1.3
+    }
+   ]
+  },
+  {
+   "say": "Uno: mientras arranca, llénate un vaso de agua.",
+   "title": [
+    "1 · Mientras arranca,",
+    "un *vaso de agua*"
+   ],
+   "cam": {
+    "orbit": [
+     6,
+     14
+    ],
+    "dist": [
+     2.25,
+     2.05
+    ],
+    "h": 1.0,
+    "target": [
+     0,
+     0.05,
+     0.3
+    ],
+    "lens": 62
+   },
+   "set": {
+    "sky": "morning",
+    "winX": 1.25,
+    "wall": "#18233A",
+    "wall2": "#101827",
+    "table": "#45322A"
+   },
+   "props": [
+    {
+     "t": "laptop",
+     "x": 0.0,
+     "y": 0.3,
+     "rot": 0,
+     "screen": "#5C7FA8"
+    },
+    {
+     "t": "glass",
+     "x": -0.42,
+     "y": -0.1,
+     "in": "vaso"
+    }
+   ]
+  },
+  {
+   "say": "Dos: apunta las tres tareas del día en un pósit.",
+   "title": [
+    "2 · Apunta",
+    "tus *3 tareas*"
+   ],
+   "cam": {
+    "orbit": [
+     -8,
+     0
+    ],
+    "dist": [
+     2.2,
+     2.0
+    ],
+    "h": 1.0,
+    "target": [
+     0,
+     0.05,
+     0.3
+    ],
+    "lens": 62
+   },
+   "set": {
+    "sky": "morning",
+    "winX": 1.25,
+    "wall": "#18233A",
+    "wall2": "#101827",
+    "table": "#45322A"
+   },
+   "props": [
+    {
+     "t": "laptop",
+     "x": 0.0,
+     "y": 0.3,
+     "rot": 0
+    },
+    {
+     "t": "glass",
+     "x": -0.5,
+     "y": 0.05
+    },
+    {
+     "t": "notebook",
+     "x": 0.25,
+     "y": -0.15,
+     "rot": 12,
+     "s": 0.6,
+     "color": "#E7B54A",
+     "in": "apunta"
+    }
+   ]
+  },
+  {
+   "say": "Tres: si aprieta, no era el humo, era la calada larga.",
+   "title": [
+    "3 · No era el humo:",
+    "era la *calada larga*"
+   ],
+   "cam": {
+    "orbit": [
+     10,
+     -2
+    ],
+    "dist": [
+     2.5,
+     2.3
+    ],
+    "h": 0.7,
+    "target": [
+     0,
+     0,
+     0.22
+    ],
+    "lens": 72
+   },
+   "set": {
+    "sky": "morning",
+    "winX": 1.25,
+    "wall": "#18233A",
+    "wall2": "#101827",
+    "table": "#45322A"
+   },
+   "props": [
+    {
+     "t": "cig",
+     "x": -0.28,
+     "y": 0.0,
+     "rot": -12,
+     "off": "humo"
+    },
+    {
+     "t": "pendant",
+     "x": 0.18,
+     "y": 0.05,
+     "rot": 10,
+     "in": "calada",
+     "glow": "larga"
+    }
+   ]
+  },
+  {
+   "say": "Valkyra te marca ese ritmo con su orificio calibrado.",
+   "title": [
+    "Su orificio",
+    "marca el *ritmo*"
+   ],
+   "cam": {
+    "orbit": [
+     -25,
+     15
+    ],
+    "dist": [
+     2.35,
+     2.2
+    ],
+    "h": 0.35,
+    "target": [
+     0,
+     0,
+     0.42
+    ],
+    "lens": 72
+   },
+   "set": {
+    "sky": "morning",
+    "winX": 1.25,
+    "wall": "#18233A",
+    "wall2": "#101827",
+    "table": "#45322A"
+   },
+   "props": [
+    {
+     "t": "pendant",
+     "x": 0,
+     "y": 0,
+     "glow": true,
+     "rise": "orificio",
+     "spin": 0.3
+    }
+   ]
+  },
+  {
+   "say": "Lunes sin humo. Síguenos y guárdalo para el lunes.",
+   "set": {
+    "type": "end"
+   },
+   "captions": false,
+   "pills": [
+    "SÍGUENOS",
+    "GUÁRDALO"
+   ],
+   "cam": {
+    "orbit": [
+     0,
+     0
+    ],
+    "dist": [
+     2.5,
+     2.4
+    ],
+    "h": 0.05,
+    "target": [
+     0,
+     0,
+     0.05
+    ],
+    "lens": 80
+   },
+   "props": [
+    {
+     "t": "pendant",
+     "x": 0,
+     "y": 0,
+     "z": 0.15,
+     "glow": true,
+     "spin": -0.5
+    }
+   ]
+  }
+ ],
+ "caption": "Lunes, primera hora: abres el portátil, va lento, cargan los correos… y la mano ya busca el piti 🚬 Ojo: no te lo pide el café, te lo pide la espera con las manos quietas. Truco para hoy, en tres pasos: 1) mientras arranca, levántate y llénate un vaso de agua; 2) apunta en un pósit las tres tareas del día (la cabeza arranca antes que el ordenador); 3) si aun así aprieta, piensa que lo que echabas de menos del cigarro era la calada larga, no el humo. Valkyra tiene un orificio calibrado que te marca ese ritmo largo, sin humo, para encontrar la calma con tu propia respiración (en el perfil). Guárdalo para el próximo lunes 👇",
+ "hashtags": [
+  "#dejardefumar",
+  "#sintabaco",
+  "#ganasdefumar",
+  "#lunes",
+  "#trabajo",
+  "#valkyra"
+ ],
+ "tiktok_title": "El piti del lunes es la espera",
+ "cover": {
+  "title": [
+   "El piti del lunes",
+   "es *la espera*"
+  ],
+  "t": 2.5
+ }
+}
