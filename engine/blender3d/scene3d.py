@@ -200,18 +200,32 @@ def mk_tissues(c):
     for (x, y, z, r, sx, sy, sz) in [(0, 0, 0.17, 0.06, 1.2, 0.5, 1.0), (-0.03, 0.01, 0.21, 0.045, 1.0, 0.45, 1.1), (0.03, -0.01, 0.2, 0.04, 0.9, 0.4, 1.2)]:
         t = sph(r, (x, y, z), tw); t.scale = (sx, sy, sz); t.rotation_euler = (0.15, 0.1, 0.2); parts.append(t)
     return group('tissues', parts)
-MK = dict(tissues=mk_tissues, laptop=mk_laptop, bowl=mk_bowl, vermut=mk_vermut, olives=mk_olives, spray=mk_spray, sponge=mk_sponge, cup=mk_cup, mug=mk_mug, ashtray=mk_ashtray, cig=mk_cig, pendant=mk_pendant, toast=mk_toast, phone=mk_phone, glass=mk_glass,
+def mk_teapot(c):
+    # tetera de cerámica: cuerpo redondo, tapa con pomo, pitorro y asa (color del cuerpo)
+    m = mat('teapot', c.get('color', '#F4EEE4'), 0.25); b = sph(0.17, (0, 0, 0.15), m); b.scale = (1, 1, 0.85)
+    base = cyl(0.11, 0.02, (0, 0, 0.01), m); lid = cyl(0.09, 0.03, (0, 0, 0.29), m); knob = sph(0.03, (0, 0, 0.32), mat('teaknob', c.get('knob', '#C9A46A'), 0.3, 0.6))
+    sp = cyl(0.025, 0.2, (0.2, 0, 0.2), m, 24); sp.rotation_euler = (0, math.radians(-50), 0)
+    h = tor(0.08, 0.016, (-0.19, 0, 0.17), m, (math.pi / 2, 0, 0))
+    return group('teapot', [b, base, lid, knob, sp, h])
+MK = dict(teapot=mk_teapot, tissues=mk_tissues, laptop=mk_laptop, bowl=mk_bowl, vermut=mk_vermut, olives=mk_olives, spray=mk_spray, sponge=mk_sponge, cup=mk_cup, mug=mk_mug, ashtray=mk_ashtray, cig=mk_cig, pendant=mk_pendant, toast=mk_toast, phone=mk_phone, glass=mk_glass,
           plant=mk_plant, candle=mk_candle, sphere=mk_sphere, keys=mk_keys, notebook=mk_notebook, pack=mk_pack, lamp=mk_lamp)
 
 # ---------- decorados ----------
 def window(x, z, w, h, kind):
-    sky = {'morning': ('#FFE9B8', 3.0), 'day': ('#CFE6F5', 3.0), 'dusk': ('#FF9E6A', 3.0), 'night': ('#1B2A55', 1.5)}[kind]
+    sky = {'morning': ('#FFE9B8', 3.0), 'day': ('#CFE6F5', 3.0), 'dusk': ('#FF9E6A', 3.0), 'night': ('#1B2A55', 1.5), 'rain': ('#9FB0C2', 2.2)}[kind]
     fr = box(w + 0.12, 0.06, h + 0.12, (x, 1.48, z), mat('frame', '#F4EEE4' if kind != 'night' else '#2A3346', 0.6))
     gl = box(w, 0.02, h, (x, 1.44, z), mat('sky_' + kind, sky[0], 1.0, emit=sky[0], estr=sky[1]))
     mul = box(0.04, 0.03, h, (x, 1.42, z), fr.data.materials[0]); mul2 = box(w, 0.03, 0.04, (x, 1.42, z), fr.data.materials[0])
     if kind == 'night':
         for i, (dx, dz) in enumerate([(-.3, .2), (.25, .35), (.1, -.25), (-.15, -.1), (.35, -.05)]):
             box(0.06, 0.01, 0.08, (x + dx * w, 1.425, z + dz * h), mat('win', '#FFD27A', 1, emit='#FFD27A', estr=4))
+    if kind == 'rain':
+        # lluvia: gotas y regueros en el cristal (tarde gris)
+        import random; rnd = random.Random(11); dm = mat('drop', '#E8F0F7', 0.05, emit='#E8F0F7', estr=1.2)
+        for i in range(70):
+            dx, dz = rnd.uniform(-0.47, 0.47) * w, rnd.uniform(-0.47, 0.47) * h
+            if i % 4 == 0: box(0.008, 0.008, rnd.uniform(0.08, 0.22), (x + dx, 1.428, z + dz), dm)
+            else: d = sph(rnd.uniform(0.006, 0.013), (x + dx, 1.43, z + dz), dm); d.scale = (1, 0.4, 1.3)
 def build_set(sc):
     st = sc.get('set', {}); kind = st.get('sky', 'day'); end = st.get('type') == 'end'
     W = bpy.context.scene.world or bpy.data.worlds.new('w'); bpy.context.scene.world = W; W.use_nodes = True; bg = W.node_tree.nodes['Background']

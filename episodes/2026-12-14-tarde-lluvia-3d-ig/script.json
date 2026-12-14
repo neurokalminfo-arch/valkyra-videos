@@ -1,0 +1,435 @@
+{
+ "account": "libreta",
+ "target": "instagram-neurokalm",
+ "style": "3d",
+ "type": "video",
+ "slot": "pm",
+ "voice_id": "RgXx32WYOGrd7gFNifSf",
+ "voice_settings": {
+  "stability": 0.55,
+  "similarity_boost": 0.8,
+  "style": 0.15,
+  "use_speaker_boost": true,
+  "speed": 0.93
+ },
+ "topic": "El cigarro de las tardes de lluvia (tarde gris de invierno en casa, mirando llover por la ventana): la mano busca el tabaco sola; variación 4 del ganador 'tu cigarro más difícil no es X: es Y'; plan de 3 pasos: 1) un té caliente entre las manos, 2) no te quedes en la ventana donde fumabas, cambia de sitio, 3) una vela y tu música: ese rato bonito sigue siendo tuyo; si aprietan, lo que calmaba era la calada larga, no el humo: Valkyra, con su orificio calibrado, marca ese ritmo sin humo",
+ "pillar": "truco",
+ "hook": "contraintuitivo",
+ "cta": "guardar",
+ "scenes": [
+  {
+   "say": "Tu peor cigarro no es el del café: es el de la lluvia.",
+   "title": [
+    "Tu peor cigarro:",
+    "el de *mirar*",
+    "*llover*"
+   ],
+   "set": {
+    "sky": "rain",
+    "winX": 1.15,
+    "wall": "#C9D6E2",
+    "wall2": "#AFC1D3",
+    "table": "#D6B48A"
+   },
+   "cam": {
+    "orbit": [
+     -10,
+     -2
+    ],
+    "dist": [
+     2.35,
+     2.15
+    ],
+    "h": 1.2,
+    "target": [
+     0,
+     0.1,
+     0.05
+    ],
+    "lens": 62
+   },
+   "props": [
+    {
+     "t": "teapot",
+     "color": "#E9EEF3",
+     "knob": "#C9A46A",
+     "x": -0.38,
+     "y": 0.2
+    },
+    {
+     "t": "mug",
+     "x": -0.02,
+     "y": -0.1,
+     "color": "#6E8FA8"
+    },
+    {
+     "t": "ashtray",
+     "x": 0.3,
+     "y": 0.05
+    },
+    {
+     "t": "cig",
+     "x": 0.3,
+     "y": 0.05,
+     "z": 0.06,
+     "rot": 25,
+     "s": 0.9
+    }
+   ]
+  },
+  {
+   "say": "Tarde gris, en casa, y la mano busca el tabaco.",
+   "title": [
+    "Tarde gris…",
+    "y la mano va",
+    "al *tabaco*"
+   ],
+   "set": {
+    "sky": "rain",
+    "winX": 1.15,
+    "wall": "#C9D6E2",
+    "wall2": "#AFC1D3",
+    "table": "#D6B48A"
+   },
+   "cam": {
+    "orbit": [
+     8,
+     14
+    ],
+    "dist": [
+     2.15,
+     1.95
+    ],
+    "h": 1.15,
+    "target": [
+     0,
+     0.1,
+     0.05
+    ],
+    "lens": 62
+   },
+   "props": [
+    {
+     "t": "mug",
+     "x": -0.3,
+     "y": 0.0,
+     "color": "#6E8FA8"
+    },
+    {
+     "t": "pack",
+     "x": 0.2,
+     "y": -0.02,
+     "rot": -15,
+     "color": "#3E6E9A",
+     "in": "tabaco"
+    },
+    {
+     "t": "teapot",
+     "color": "#E9EEF3",
+     "knob": "#C9A46A",
+     "x": -0.05,
+     "y": 0.45
+    }
+   ]
+  },
+  {
+   "say": "Hoy prueba esto. Uno: un té caliente entre las manos.",
+   "title": [
+    "1 · Un té",
+    "*caliente*"
+   ],
+   "set": {
+    "sky": "rain",
+    "winX": 0.7,
+    "wall": "#C9D6E2",
+    "wall2": "#AFC1D3",
+    "table": "#D6B48A"
+   },
+   "cam": {
+    "orbit": [
+     -6,
+     4
+    ],
+    "dist": [
+     1.9,
+     1.75
+    ],
+    "h": 0.95,
+    "target": [
+     0,
+     0.1,
+     0.1
+    ],
+    "lens": 62
+   },
+   "props": [
+    {
+     "t": "mug",
+     "x": 0.08,
+     "y": -0.02,
+     "color": "#6E8FA8",
+     "in": "té"
+    },
+    {
+     "t": "teapot",
+     "color": "#E9EEF3",
+     "knob": "#C9A46A",
+     "x": -0.32,
+     "y": 0.25
+    }
+   ]
+  },
+  {
+   "say": "Dos: no te quedes en la ventana donde fumabas.",
+   "title": [
+    "2 · Lejos de",
+    "la *ventana*"
+   ],
+   "set": {
+    "sky": "rain",
+    "winX": -0.9,
+    "wall": "#C9D6E2",
+    "wall2": "#AFC1D3",
+    "table": "#D6B48A"
+   },
+   "cam": {
+    "orbit": [
+     6,
+     14
+    ],
+    "dist": [
+     2.0,
+     1.85
+    ],
+    "h": 0.8,
+    "target": [
+     0,
+     0.1,
+     0.12
+    ],
+    "lens": 62
+   },
+   "props": [
+    {
+     "t": "mug",
+     "x": 0.18,
+     "y": 0.0,
+     "color": "#6E8FA8"
+    },
+    {
+     "t": "notebook",
+     "x": -0.22,
+     "y": 0.05,
+     "rot": 12,
+     "color": "#E8A33D"
+    },
+    {
+     "t": "teapot",
+     "color": "#E9EEF3",
+     "knob": "#C9A46A",
+     "x": 0.0,
+     "y": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Tres: una vela y tu música. Ese rato sigue siendo tuyo.",
+   "title": [
+    "3 · Vela",
+    "y *música*"
+   ],
+   "set": {
+    "sky": "rain",
+    "winX": 1.2,
+    "wall": "#D5DFE8",
+    "wall2": "#AFC1D3",
+    "table": "#D6B48A"
+   },
+   "cam": {
+    "orbit": [
+     -6,
+     2
+    ],
+    "dist": [
+     2.0,
+     1.85
+    ],
+    "h": 1.05,
+    "target": [
+     0,
+     0.1,
+     0.08
+    ],
+    "lens": 62
+   },
+   "props": [
+    {
+     "t": "candle",
+     "x": -0.02,
+     "y": 0.12,
+     "in": "vela"
+    },
+    {
+     "t": "phone",
+     "x": 0.25,
+     "y": -0.1,
+     "rot": -12,
+     "screen": "#9CC8FF",
+     "in": "música"
+    },
+    {
+     "t": "mug",
+     "x": -0.3,
+     "y": -0.05,
+     "color": "#6E8FA8"
+    }
+   ]
+  },
+  {
+   "say": "¿Y si aprietan? Calmaba la calada larga, no el humo.",
+   "title": [
+    "No era el humo:",
+    "era la *calada*"
+   ],
+   "set": {
+    "sky": "rain",
+    "winX": 1.15,
+    "wall": "#C9D6E2",
+    "wall2": "#AFC1D3",
+    "table": "#D6B48A"
+   },
+   "cam": {
+    "orbit": [
+     -8,
+     0
+    ],
+    "dist": [
+     2.6,
+     2.4
+    ],
+    "h": 0.75,
+    "target": [
+     0,
+     0,
+     0.22
+    ],
+    "lens": 72
+   },
+   "props": [
+    {
+     "t": "cig",
+     "x": -0.32,
+     "y": 0.0,
+     "rot": -10,
+     "off": "calada"
+    },
+    {
+     "t": "pendant",
+     "x": 0.05,
+     "y": 0.05,
+     "rot": 20,
+     "in": "calada",
+     "glow": "larga"
+    }
+   ]
+  },
+  {
+   "say": "Valkyra: su orificio calibrado te marca ese ritmo, sin humo.",
+   "title": [
+    "El orificio",
+    "te da el *ritmo*"
+   ],
+   "set": {
+    "sky": "rain",
+    "winX": 1.15,
+    "wall": "#C9D6E2",
+    "wall2": "#AFC1D3",
+    "table": "#D6B48A"
+   },
+   "cam": {
+    "orbit": [
+     -20,
+     20
+    ],
+    "dist": [
+     2.4,
+     2.25
+    ],
+    "h": 0.3,
+    "target": [
+     0,
+     0,
+     0.42
+    ],
+    "lens": 72
+   },
+   "props": [
+    {
+     "t": "pendant",
+     "x": 0,
+     "y": 0,
+     "rot": 0,
+     "glow": true,
+     "rise": "orificio",
+     "spin": 0.3
+    }
+   ]
+  },
+  {
+   "say": "Síguenos y guárdalo para la próxima tarde de lluvia.",
+   "set": {
+    "type": "end"
+   },
+   "cam": {
+    "orbit": [
+     0,
+     0
+    ],
+    "dist": [
+     2.5,
+     2.4
+    ],
+    "h": 0.05,
+    "target": [
+     0,
+     0,
+     0.05
+    ],
+    "lens": 80
+   },
+   "captions": false,
+   "pills": [
+    "SÍGUENOS",
+    "GUÁRDALO"
+   ],
+   "props": [
+    {
+     "t": "pendant",
+     "x": 0,
+     "y": 0,
+     "z": 0.15,
+     "glow": true,
+     "spin": 0.5
+    }
+   ]
+  }
+ ],
+ "caption": "Tarde gris, llueve, no apetece salir… y te quedas en la ventana mirando caer el agua, con la mano buscando el paquete 🌧️🚬 Tu cigarro más difícil no es el del café: es el de mirar llover. Hoy prueba esto: 1) prepárate un té caliente y sujétalo con las dos manos; 2) no te quedes en la ventana donde fumabas: cambia de sitio, al sofá o a la mesa; 3) enciende una vela y pon tu música: ese rato bonito de lluvia sigue siendo tuyo, sin tabaco. ¿Y si las ganas aprietan igual? Lo que te calmaba del cigarro era la calada larga, no el humo. Valkyra tiene un orificio calibrado que te marca ese ritmo largo, sin humo, para encontrar la calma con tu propia respiración (lo tienes en el perfil). Guárdalo para la próxima tarde de lluvia ☔",
+ "hashtags": [
+  "#dejardefumar",
+  "#sintabaco",
+  "#ganasdefumar",
+  "#lluvia",
+  "#tardedelluvia",
+  "#valkyra"
+ ],
+ "tiktok_title": "El cigarro de las tardes de lluvia",
+ "cover": {
+  "title": [
+   "Tu peor cigarro:",
+   "el de *mirar*",
+   "*llover*"
+  ],
+  "t": 3.0
+ }
+}
