@@ -191,7 +191,16 @@ def mk_laptop(c):
     scr = box(0.55, 0.003, 0.35, (0, -0.009, 0.2), mat('lscreen', '#0C1016', 0.2, emit=c.get('screen', '#8EC9FF'), estr=2.2 if c.get('on', True) else 0))
     lid.parent = hinge; scr.parent = hinge; hinge.rotation_euler = (math.radians(-c.get('tilt', 14)), 0, 0)
     g = group('laptop', [base, keys, pad]); hinge.parent = g; return g
-MK = dict(laptop=mk_laptop, bowl=mk_bowl, vermut=mk_vermut, olives=mk_olives, spray=mk_spray, sponge=mk_sponge, cup=mk_cup, mug=mk_mug, ashtray=mk_ashtray, cig=mk_cig, pendant=mk_pendant, toast=mk_toast, phone=mk_phone, glass=mk_glass,
+def mk_tissues(c):
+    # caja de pañuelos de papel con un pañuelo asomando (color de la caja, color2 de la franja)
+    m = mat('tbox', c.get('color', '#E9DCC8'), 0.6); st = mat('tbox2', c.get('color2', '#8FA58A'), 0.6)
+    b = box(0.34, 0.18, 0.13, (0, 0, 0.065), m, 0.01); band = box(0.345, 0.185, 0.035, (0, 0, 0.03), st, 0.008)
+    slot = box(0.2, 0.05, 0.004, (0, 0, 0.131), mat('tslot', '#5A5048', 0.9))
+    tw = mat('tissue', '#FBF9F5', 0.95); parts = [b, band, slot]
+    for (x, y, z, r, sx, sy, sz) in [(0, 0, 0.17, 0.06, 1.2, 0.5, 1.0), (-0.03, 0.01, 0.21, 0.045, 1.0, 0.45, 1.1), (0.03, -0.01, 0.2, 0.04, 0.9, 0.4, 1.2)]:
+        t = sph(r, (x, y, z), tw); t.scale = (sx, sy, sz); t.rotation_euler = (0.15, 0.1, 0.2); parts.append(t)
+    return group('tissues', parts)
+MK = dict(tissues=mk_tissues, laptop=mk_laptop, bowl=mk_bowl, vermut=mk_vermut, olives=mk_olives, spray=mk_spray, sponge=mk_sponge, cup=mk_cup, mug=mk_mug, ashtray=mk_ashtray, cig=mk_cig, pendant=mk_pendant, toast=mk_toast, phone=mk_phone, glass=mk_glass,
           plant=mk_plant, candle=mk_candle, sphere=mk_sphere, keys=mk_keys, notebook=mk_notebook, pack=mk_pack, lamp=mk_lamp)
 
 # ---------- decorados ----------

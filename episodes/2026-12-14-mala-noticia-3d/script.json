@@ -1,0 +1,377 @@
+{
+ "account": "calma",
+ "target": "tiktok-calma.valkyra",
+ "style": "3d",
+ "type": "carrusel",
+ "slot": "pm",
+ "topic": "Después de una mala noticia (llamada, mensaje, resultado): la mano busca el cigarro para parar el golpe; dato de la Sociedad Americana del Cáncer: a los 20 minutos sin fumar bajan el ritmo cardíaco y la presión; plan para esos 20 minutos: 1) siéntate y bebe un vaso de agua antes de decidir nada, 2) cuéntaselo a alguien (llamada o mensaje), 3) si aprieta, lo que calmaba era la calada larga, no el humo: el orificio calibrado de Valkyra marca ese ritmo sin humo; apoyo: hoy no tienes que poder con todo",
+ "pillar": "emocion",
+ "hook": "dato",
+ "cta": "guardar",
+ "slides": [
+  {
+   "title": [
+    "20 minutos sin fumar",
+    "y *baja tu pulso*"
+   ],
+   "caption": "Lo dice la Sociedad Americana del Cáncer. El día de una mala noticia, esos 20 minutos son los que cuentan.",
+   "set": {
+    "sky": "dusk",
+    "winX": 0.6,
+    "wall": "#CFD8C4",
+    "wall2": "#A9B89C",
+    "table": "#B88A63",
+    "window": true
+   },
+   "cam": {
+    "orbit": [
+     -6,
+     -6
+    ],
+    "dist": [
+     2.1,
+     2.1
+    ],
+    "h": 1.2,
+    "target": [
+     0.05,
+     0.1,
+     0.06
+    ],
+    "lens": 62
+   },
+   "props": [
+    {
+     "t": "phone",
+     "x": -0.22,
+     "y": 0.02,
+     "rot": -12
+    },
+    {
+     "t": "mug",
+     "x": 0.24,
+     "y": 0.22,
+     "color": "#C9693F"
+    },
+    {
+     "t": "pack",
+     "x": 0.45,
+     "y": -0.02,
+     "rot": 18
+    },
+    {
+     "t": "cig",
+     "x": 0.06,
+     "y": -0.22,
+     "rot": 26
+    }
+   ]
+  },
+  {
+   "title": [
+    "Una mala noticia",
+    "y la mano *al tabaco*"
+   ],
+   "caption": "Una llamada, un mensaje, un resultado. Y antes de pensar, ya buscas el cigarro para parar el golpe.",
+   "set": {
+    "sky": "dusk",
+    "winX": 0.6,
+    "wall": "#CFD8C4",
+    "wall2": "#A9B89C",
+    "table": "#B88A63",
+    "window": true
+   },
+   "cam": {
+    "orbit": [
+     8,
+     8
+    ],
+    "dist": [
+     1.8,
+     1.8
+    ],
+    "h": 0.75,
+    "target": [
+     0.05,
+     0.0,
+     0.12
+    ],
+    "lens": 66
+   },
+   "props": [
+    {
+     "t": "phone",
+     "x": -0.2,
+     "y": 0.05,
+     "rot": 10
+    },
+    {
+     "t": "pack",
+     "x": 0.22,
+     "y": 0.1,
+     "rot": -15
+    },
+    {
+     "t": "cig",
+     "x": 0.02,
+     "y": -0.08,
+     "rot": 30
+    }
+   ]
+  },
+  {
+   "title": [
+    "1 · Siéntate",
+    "y bebe *agua*"
+   ],
+   "caption": "Antes de decidir nada, siéntate y bébete un vaso de agua. El primer golpe es el más fuerte, y pasa.",
+   "set": {
+    "sky": "dusk",
+    "winX": 0.6,
+    "wall": "#CFD8C4",
+    "wall2": "#A9B89C",
+    "table": "#B88A63",
+    "window": true
+   },
+   "cam": {
+    "orbit": [
+     -3,
+     -3
+    ],
+    "dist": [
+     2.0,
+     2.0
+    ],
+    "h": 0.85,
+    "target": [
+     0,
+     0.05,
+     0.12
+    ],
+    "lens": 62
+   },
+   "props": [
+    {
+     "t": "glass",
+     "x": -0.12,
+     "y": 0.0
+    },
+    {
+     "t": "tissues",
+     "x": 0.28,
+     "y": 0.22,
+     "rot": -12
+    }
+   ]
+  },
+  {
+   "title": [
+    "2 · Cuéntaselo",
+    "a *alguien*"
+   ],
+   "caption": "Llama o escribe a alguien de confianza. El cigarro era tu forma de parar un momento; hablar también lo es.",
+   "set": {
+    "sky": "dusk",
+    "winX": 0.6,
+    "wall": "#CFD8C4",
+    "wall2": "#A9B89C",
+    "table": "#B88A63",
+    "window": true
+   },
+   "cam": {
+    "orbit": [
+     12,
+     12
+    ],
+    "dist": [
+     1.6,
+     1.6
+    ],
+    "h": 0.8,
+    "target": [
+     0.02,
+     0.05,
+     0.06
+    ],
+    "lens": 66
+   },
+   "props": [
+    {
+     "t": "phone",
+     "x": 0.02,
+     "y": 0.0,
+     "rot": 8,
+     "screen": "#BFE3C8"
+    },
+    {
+     "t": "mug",
+     "x": -0.33,
+     "y": 0.3,
+     "color": "#C9693F"
+    }
+   ]
+  },
+  {
+   "title": [
+    "3 · Si aprieta,",
+    "*la calada larga*"
+   ],
+   "caption": "Te calmaba la calada larga, no el humo. El orificio calibrado de Valkyra te marca ese ritmo, sin humo.",
+   "set": {
+    "sky": "dusk",
+    "winX": 0.6,
+    "wall": "#CFD8C4",
+    "wall2": "#A9B89C",
+    "table": "#B88A63",
+    "window": true
+   },
+   "cam": {
+    "orbit": [
+     -10,
+     -10
+    ],
+    "dist": [
+     2.3,
+     2.3
+    ],
+    "h": 0.6,
+    "target": [
+     0,
+     0,
+     0.25
+    ],
+    "lens": 72
+   },
+   "props": [
+    {
+     "t": "cig",
+     "x": -0.2,
+     "y": 0.3,
+     "rot": -10,
+     "off": "x"
+    },
+    {
+     "t": "pendant",
+     "x": 0.15,
+     "y": 0.05,
+     "rot": 20,
+     "glow": true
+    },
+    {
+     "t": "glass",
+     "x": 0.5,
+     "y": 0.45
+    }
+   ]
+  },
+  {
+   "title": [
+    "Hoy no tienes que",
+    "*poder con todo*"
+   ],
+   "caption": "Basta con no encender ese cigarro. Lo demás, poco a poco. Y si hoy cuesta, también vale.",
+   "set": {
+    "sky": "dusk",
+    "winX": 0.6,
+    "wall": "#CFD8C4",
+    "wall2": "#A9B89C",
+    "table": "#B88A63",
+    "window": true
+   },
+   "cam": {
+    "orbit": [
+     4,
+     4
+    ],
+    "dist": [
+     2.0,
+     2.0
+    ],
+    "h": 0.9,
+    "target": [
+     0,
+     0.15,
+     0.1
+    ],
+    "lens": 62
+   },
+   "props": [
+    {
+     "t": "mug",
+     "x": -0.18,
+     "y": 0.05,
+     "color": "#C9693F"
+    },
+    {
+     "t": "candle",
+     "x": 0.16,
+     "y": 0.1
+    },
+    {
+     "t": "tissues",
+     "x": -0.42,
+     "y": 0.42,
+     "rot": 15
+    },
+    {
+     "t": "plant",
+     "x": 0.3,
+     "y": 0.62,
+     "color": "#8FA58A"
+    }
+   ]
+  },
+  {
+   "set": {
+    "type": "end"
+   },
+   "pills": [
+    "SÍGUENOS",
+    "GUÁRDALO"
+   ],
+   "cam": {
+    "orbit": [
+     0,
+     0
+    ],
+    "dist": [
+     2.5,
+     2.5
+    ],
+    "h": 0.05,
+    "target": [
+     0,
+     0,
+     0.05
+    ],
+    "lens": 80
+   },
+   "props": [
+    {
+     "t": "pendant",
+     "x": 0,
+     "y": 0,
+     "z": 0.15,
+     "glow": true,
+     "spin": 0.5
+    }
+   ]
+  }
+ ],
+ "caption": "Una llamada, un mensaje, un resultado… y antes de pensar, la mano ya está buscando el cigarro 🚬 Es normal: era tu forma de parar el golpe. Un dato que ayuda: según la Sociedad Americana del Cáncer, a los 20 minutos sin fumar bajan el ritmo cardíaco y la presión sanguínea. Plan para esos 20 minutos: 1) siéntate y bébete un vaso de agua antes de decidir nada; 2) cuéntaselo a alguien de confianza; 3) si las ganas aprietan, recuerda que lo que te calmaba era la calada larga, no el humo. Valkyra tiene un orificio calibrado que te marca ese ritmo largo, sin humo, para encontrar la calma con tu propia respiración (en el perfil). Hoy no tienes que poder con todo 💛 Guárdalo para ese día, o mándaselo a quien lo esté pasando mal.",
+ "hashtags": [
+  "#dejardefumar",
+  "#sintabaco",
+  "#ganasdefumar",
+  "#ansiedad",
+  "#calma",
+  "#valkyra"
+ ],
+ "tiktok_title": "Una mala noticia y ganas de fumar",
+ "cover": {
+  "title": [
+   "20 minutos sin fumar",
+   "y *baja tu pulso*"
+  ]
+ }
+}
