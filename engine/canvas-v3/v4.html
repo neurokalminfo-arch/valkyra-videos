@@ -1,0 +1,60 @@
+<style>@font-face{font-family:Ar;font-weight:100 900;font-stretch:62% 125%;src:url(node_modules/@fontsource-variable/archivo/files/archivo-latin-standard-normal.woff2)}body{margin:0}</style><body><script src="lib.js"></script><script>
+window.ready=Promise.all(['900 100px Ar','condensed 900 100px Ar','expanded 900 100px Ar','600 40px Ar'].map(f=>document.fonts.load(f,'aáñ1')));
+const K='#141210',W='#f4efe6',RED='#ff3b1d',YE='#ffc400',BL='#1f4bff',GR='#00a86b',PK='#ffb3c7';
+// texto ajustado a un ancho w y alto h exactos (tipografía elástica)
+function fit(s,x,y,w,h,col,st='normal'){X.save();X.font=`900 200px Ar`;X.fontStretch=st;const m=X.measureText(s),aw=m.actualBoundingBoxRight+m.actualBoundingBoxLeft,ah=m.actualBoundingBoxAscent+m.actualBoundingBoxDescent;X.translate(x,y);X.scale(w/aw,h/ah);X.fillStyle=col;X.textAlign='left';X.fillText(s,m.actualBoundingBoxLeft,m.actualBoundingBoxAscent);X.restore()}
+function small(s,x,y,z,col,wt=700,al='left'){X.font=`${wt} ${z}px Ar`;X.fontStretch='normal';X.fillStyle=col;X.textAlign=al;X.fillText(s,x,y)}
+const bg=c=>{X.fillStyle=c;X.fillRect(0,0,1080,1920)};
+const pop=(a,t,d=.22)=>{const k=cl((t-a)/d);return k<=0?0:1+1.9*Math.pow(k-1,3)+.9*Math.pow(k-1,2)};
+// barra superior: línea de tiempo común
+function bar(p,col){X.fillStyle=col;X.globalAlpha=.25;X.fillRect(70,300,840,10);X.globalAlpha=1;X.fillRect(70,300,840*p,10)}
+function draw(t){
+ X.setTransform(1,0,0,1,0,0);
+ if(t<4.85){ // 22:00, se apaga
+  bg(K);const off=ss(1.75,2.1,t);
+  fit('22:00',70,350,840,430+30*Math.sin(t*2.2)*off*0,W);
+  // brasa: disco rojo que se apaga hasta ser un punto, y luego se vuelve reloj
+  const r=mix(270,16,eo((t-1.5)/.7)),cx=490,cy=1090;
+  if(t<2.75){X.fillStyle=mc(RED,'#8a2010',off);X.beginPath();X.arc(cx,cy,r+6*Math.sin(t*9)*(1-off),0,TAU);X.fill()}
+  if(t<1.5){fit('ÚLTIMO',300,1010,380,74,W);fit('CIGARRO',300,1104,380,74,W)}
+  const k=ss(2.45,3.1,t);if(k>0){X.strokeStyle=W;X.lineWidth=22;X.beginPath();X.arc(cx,cy,270*eo(k),0,TAU);X.stroke();for(let i=0;i<12;i++){X.save();X.translate(cx,cy);X.rotate(i*TAU/12);X.fillStyle=W;X.fillRect(-6,-240*k,12,i%3?26:48);X.restore()}
+   X.save();X.translate(cx,cy);X.rotate(-TAU/6);X.fillStyle=W;X.fillRect(-11,-135*k,22,135*k);X.restore();
+   const tick=Math.floor(Math.max(0,t-3)*4)/4+ss(0,.08,(Math.max(0,t-3)*4%1)/4)*.25;X.save();X.translate(cx,cy);X.rotate(tick*TAU/12);X.fillStyle=RED;X.fillRect(-7,-225*k,14,265*k);X.restore();X.fillStyle=RED;X.beginPath();X.arc(cx,cy,22,0,TAU);X.fill()}
+ }else if(t<8.4){ // 22:20 pulso
+  bg(RED);const u=Math.max(0,t-4.9),rate=mix(2.6,1.2,ss(.6,3,u));let ph=0;for(let s=0;s<u;s+=.02)ph+=.02*mix(2.6,1.2,ss(.6,3,s));const be=Math.pow(Math.max(0,1-(ph%1)*2.6),2),amp=mix(1,.35,ss(.8,3,u));
+  fit('22:20',70,350,840*Math.min(1,pop(4.87,t)||.01),300,K);
+  const h1=330+190*be*amp,h2=330-190*be*amp*.6;fit('PULSO',70,700,840,h1,W);if(t>6.2)fit('TENSIÓN',70,700+h1+36,840,Math.min(h2,1318-736-h1)*pop(6.2,t),K);
+  // flecha hacia abajo
+  small('a los 20 minutos · Sociedad Americana del Cáncer',70,1376,32,K);
+ }else if(t<12.72){ // 10:00 CO
+  bg(BL);const u=Math.max(0,t-8.5);fit('10:00',70,350,840,300,W);
+  // rejilla de puntos: los negros (CO) desaparecen
+  const r=rng(5),k=ss(1.0,3.3,u);for(let j=0;j<8;j++)for(let i=0;i<12;i++){const q=r(),q2=r(),x=105+i*70,y=735+j*70,dark=q<.42,go=dark?cl((k-q2*.75)/.25):0;X.fillStyle=W;X.globalAlpha=dark?go:1;X.beginPath();X.arc(x,y,24,0,TAU);X.fill();X.globalAlpha=1;if(dark&&go<1){X.fillStyle=K;X.beginPath();X.arc(x+go*260*(q2-.5),y-go*320,26*(1-go),0,TAU);X.fill()}}
+  small('monóxido de carbono: nivel normal',70,1336,46,W,800);small('a las 12 horas · Sociedad Americana del Cáncer',70,1384,32,W);
+ }else if(t<14.5){ // y tú, durmiendo
+  bg(K);const u=Math.max(0,t-12.8);fit('Y TÚ,',70,350,500,230,W);const b=Math.sin(u*2.4);fit('DURMIENDO',70,640+14*b,840,360-28*b,BL);
+  for(let i=0;i<3;i++){const k=pop(12.95+i*.28,t);if(k>0)fit('Z',560+i*120-60,1390-i*105-100*k,90+i*26,(90+i*26)*k,W)}
+ }else if(t<17.7){ // café
+  bg(YE);const u=Math.max(0,t-14.6);fit('2 DÍAS',70,350,840,290,K);const cx=490,cy=1030,S=cl(u/.35);
+  X.fillStyle=W;X.beginPath();X.arc(cx,cy,320*eo(S),0,TAU);X.fill();X.lineWidth=52;X.strokeStyle=K;X.beginPath();X.arc(cx+228,cy-128,74*eo(S),-Math.PI*.9,Math.PI*.42);X.stroke();X.fillStyle=K;X.beginPath();X.arc(cx,cy,235*eo(S),0,TAU);X.fill();
+  X.fillStyle='#6b3516';X.beginPath();X.arc(cx,cy,205*eo(S),0,TAU);X.fill();X.save();X.beginPath();X.arc(cx,cy,205*eo(S),0,TAU);X.clip();for(let i=0;i<5;i++){const q=((u*.55+i/5)%1);X.strokeStyle=`rgba(255,196,0,${1-q})`;X.lineWidth=14;X.beginPath();X.arc(cx,cy,q*230,0,TAU);X.stroke()}X.restore();
+  if(u>1.6){const k=pop(16.15,t);X.save();X.translate(cx,cy);X.rotate(-.1);X.scale(k,k);fit('¡CAFÉ!',-165,-62,330,124,W);X.restore()}
+  small('mejoran el gusto y el olfato · NHS',70,1384,36,K);
+ }else if(t<20.8){ // respirar
+  bg(GR);const u=Math.max(0,t-17.8),b=.5-.5*Math.cos(u*2.1);fit('3 DÍAS',70,350,840,250,W);
+  const w=mix(430,840,b),h=mix(130,190,b);['RES','PI','RAR'].forEach((s,i)=>fit(s,490-w/2*[1,.72,1][i],650+i*(h+26),w*[1,.72,1][i],h,i==1?W:K));
+  small('puede costarte menos · NHS',70,1384,40,W,800);
+ }else if(t<25.2){ // un año
+  bg(PK);const u=Math.max(0,t-20.9);fit('1 AÑO',70,350,840,270,K);const k=eo((t-23.35)/.5),H=640;
+  X.fillStyle=K;X.globalAlpha=.14;X.fillRect(70,680,840,H);X.globalAlpha=1;X.fillStyle=RED;const hh=H*(1-.5*k)*eo(u/.5);X.fillRect(70,680+H-hh,840,hh);
+  if(t<23.3){fit('RIESGO',110,790,620,120,W);fit('AÑADIDO',110,935,760,120,W);if(t>21.9)small('de enfermedad coronaria',110,1130,52,W,800)}else{fit('LA',110,720,230,120*k,K);fit('MITAD',110,1060,760,210*k,W)}
+  small('Sociedad Americana del Cáncer',70,1376,32,K);
+ }else{ // hoy
+  const u=Math.max(0,t-25.4);bg(W);if(t<27.35){fit('HOY',70,350,840,420,K);fit('NO TIENES QUE',70,820,840,120,K);fit('LLEGAR A 1 AÑO',70,970,840,120,K);const k=eo((t-26.1)/.45);X.fillStyle=RED;X.fillRect(60,1016,860*cl(k),30)}
+  else{fit('SOLO A LAS',70,350,840,130,K);const k=eo((t-27.4)/1.1),cx=490,cy=790;fit('22:20',70,1090,840,240,RED);
+   X.strokeStyle=K;X.lineWidth=20;X.beginPath();X.arc(cx,cy,235,0,TAU);X.stroke();X.fillStyle=RED;X.beginPath();X.moveTo(cx,cy);X.arc(cx,cy,212,-Math.PI/2,-Math.PI/2+TAU/3*k);X.closePath();X.fill();for(let i=0;i<12;i++){X.save();X.translate(cx,cy);X.rotate(i*TAU/12);X.fillStyle=K;X.fillRect(-5,-212,10,i%3?22:40);X.restore()}X.save();X.translate(cx,cy);X.rotate(TAU/3*k);X.fillStyle=K;X.fillRect(-9,-190,18,215);X.restore();X.fillStyle=K;X.beginPath();X.arc(cx,cy,20,0,TAU);X.fill();
+   if(t>29.1){X.globalAlpha=ss(29.1,29.4,t);small('Mándaselo a quien lo deja hoy',490,1384,50,K,800,'center');X.globalAlpha=1}}
+ }
+ const p=[0,4.85,8.4,14.5,17.7,20.8,25.2,31.5];
+}
+</script>
