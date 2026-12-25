@@ -1,31 +1,32 @@
 # Aprendizajes (lo actualiza el chequeo de cada 4 días; léelo antes de escribir cada guion)
 
-Última actualización: 21-12-2026, 20:33 · base: 07-12 a 21-12 (Metricool). Tabla: `analytics/2026-12-21.csv`. Solo se juzga lo que lleva 48 h. Referencias fijas: calma 690 · IG 1.897 · oficial 712 · italiano 743. "Equipo" = subido a mano; se supone grabado con personas, sin verificar. En IG no consta gasto; en TikTok no se sabe si algo se promocionó, y Metricool no da guardados ni retención de TikTok.
+Última actualización: 25-12-2026, 20:33 · base: 11-12 a 25-12 (Metricool). Tabla: `analytics/2026-12-25.csv` (horas en UTC). Solo se juzga lo que lleva 48 h. Referencias fijas: calma 690 · IG 1.897 · oficial 712 · TikTok 7796202 743. "Equipo" = subido a mano; se supone grabado con personas, sin verificar. En IG no consta gasto; en TikTok no se sabe si algo se promocionó, y Metricool no da guardados ni retención de TikTok.
 
 ## Estado
-- **@valkyra.oficial se ha recuperado.** Sin alerta: tras 5 vídeos de 4–13 (10 al 14-12), los 4 del equipo desde el 17-12 hacen 72.402 · 780 · 1.134 · 388 (este, provisional). Hay que confirmar si el de 72.402 se promocionó.
-- **Calendario 17-12 a 15-01:** solo ha salido la medusa (17-12). El 18, 19, 20 y 21 no salió nada del calendario, y del 22 al 29 no hay nada programado (lo siguiente es la carta, el 30-12).
-- Ninguna cuenta de TikTok tiene 2 seguidas por debajo de 100.
+- **Plan del 23-12 en marcha** (brief del proyecto): desde el 24-12 sale 1 vídeo con código al día en calma, oficial e IG. Los 3 primeros llevan menos de 48 h: todo es provisional. El 22 y el 23 no salió nada en calma ni en IG.
+- **El TikTok de 7796202 (antes italiano) publica en español** el mismo vídeo que IG (24 y 25-12, y 9 más programados hasta el 02-01). El brief decía "neurokalm solo en Instagram hasta confirmar qué TikTok es". Hay que confirmarlo.
+- **30-12 doble:** calma tiene la carta (18:00) y el café (20:35); IG, acompañar (18:25) y la carta (20:00). Pregunta 3 del brief, sin resolver.
+- Ninguna cuenta de TikTok tiene 2 seguidas por debajo de 100. @valkyra.oficial sigue recuperada.
 
 ## Lo que sabemos
-1. **IG, respira conmigo (medusa): 24,8 guardados por 1.000**, 8 veces más que cualquier otro reel del periodo (el siguiente, 6,3). Visualizaciones, 1.575 (0,83 de la referencia); se ve 17 s de 53. 1 caso: indicio, muy prometedor.
-2. **Mismo vídeo en las dos redes:** la medusa rinde igual frente a su referencia (TikTok 582 = 0,84; IG 1.575 = 0,83) y comparte igual (5,2 y 5,7 por 1.000). Aún no hay un formato que funcione solo en una red.
-3. **IG: romper una creencia sobre un momento + plan de pasos sigue siendo lo que más visualizaciones da** (5.924 y 3.276, más de 1,5 veces la referencia). REPETIR la idea con otra imagen y otras frases.
-4. **IG: los clips del equipo centrados en el collar no funcionan:** 1.060, 130, 199 y 120 (16 al 19-12), salto a 3 s del 47 al 76 %. La excepción sigue siendo la curiosidad: "todo el mundo me pregunta qué es", 4.887.
-5. **TikTok calma: el equipo con el collar también se queda bajo la referencia** (284, 267, 427 seguidas). La fábrica (momento + 3 pasos) quedó en 637–716 y está parada.
-6. **TikTok @valkyra.oficial: lo grabado en primera persona sobre el miedo, la familia o "mi aliado de 2026" funciona** (2 de 3 maduros superan 1.068). Ahí está la vía para su plan propio.
-7. **Italiano:** fábrica entre 711 y 854 (carrusel y reel iguales); nada llega a 1.115. El equipo publicó uno el 20-12 (200, provisional).
-8. **Parecido:** 10 de los 16 clips del equipo dicen "algo físico para esos momentos / para sustituir ese gesto" (y 2 más casi igual) y unos 9 "encontrar la calma (con tu propia respiración)"; casi todos nombran el collar en la primera o segunda frase. "Algo físico" sale en más de 1 de cada 5 publicaciones del periodo (10 de 47). Lo hecho con código desde el 14-12 (solo la medusa) no se parece a nada.
+1. **Respira conmigo es lo único con código que guarda de verdad:** medusa en IG 23,1 guardados y 5,6 compartidos por 1.000 (1.773 visualizaciones, 0,93 de la referencia). En TikTok calma, 601 (0,87). Mismo vídeo, mismo rendimiento en las dos redes: aún no hay formato que funcione solo en una.
+2. **IG: los clips del equipo con el collar, PARAR** (5 seguidas por debajo: 115, 130, 199, 121, 122; salto a 3 s del 52 al 75 %). La excepción sigue siendo la curiosidad ("me pregunta qué es", 5.163).
+3. **IG: romper una creencia + plan de pasos** (fábrica parada) dio 3.326 (1,75) y 2.008; con los dos de antes, 2 por encima de 2.846. REPETIR la idea con otro mundo y otras frases.
+4. **IG, primer vídeo del plan nuevo ("primer día", 3 pasos): 232 a las 25 h, salto a 3 s 63 %.** Provisional, pero es la peor salida de un vídeo con código en IG. Vigilar el 25-12 (respira 30 s).
+5. **TikTok calma:** el equipo queda en 270–712 (nada llega a 1.035; ya no son 3 seguidas por debajo). "Rato sola" (plan nuevo): 356 a las 27 h.
+6. **TikTok @valkyra.oficial:** persona real en primera persona, REPETIR (72.478 y 4.165; no se sabe si se promocionaron). Primer vídeo del plan nuevo ("a las once bajan todos"): 788 a las 37 h, ya por encima de 712.
+7. **TikTok 7796202:** los clips del equipo en español, PARAR (435, 279, 482 seguidas por debajo de 743). La curiosidad hizo 3.184.
+8. **Parecido:** en los clips del equipo, "algo físico para esos momentos / sustituir ese gesto" (o casi igual) sale en 16 de 19 y "calma con mi respiración" en 9. En lo programado del plan nuevo, casi todos los textos cierran con "síguenos" y la mitad con "guárdalo/guárdatelo"; IG abre 3 veces con "¿Ganas de fumar ahora mismo?" (17-12, 25-12, 01-01).
 
-## Próximos 4 días (22 al 25-12)
-- **@calma.valkyra.** Repetir: nada cumple la regla. Parar: clip del equipo que abre con el collar (3 seguidas bajo 690) y la fábrica de momento + 3 pasos. Prueba: «la ola» (acompañar unas ganas con cuenta atrás); hipótesis: el formato de acompañar en tiempo real gana en compartidos (más de 5 por 1.000) aunque no pase de 1.035.
-- **@neurokalm (IG).** Repetir: romper una creencia + plan (24-12, sobremesa de Nochebuena, encaja). Parar: clips del equipo con el collar al principio. Prueba: otro respira conmigo de menos de 35 s; hipótesis: mantiene más de 15 guardados por 1.000 y sube a más de 1.897 al verse entero.
-- **@valkyra.oficial.** Repetir: persona real que cuenta su historia (miedo, familia, balance del año), cambiando persona, sitio y frases. Parar: nada (la fábrica ya no publica). Prueba: el mismo formato sin nombrar el collar hasta la mitad; hipótesis: pasa de 1.068 igual. Sigue sin plan aprobado.
-- **Italiano.** Parada. Seguir probando. Al volver: persona real frente a vídeo con código; hipótesis: supera 1.115.
-- **Calendario, 2 cambios propuestos (sin aprobar):** 1) 23-12: «La ola» (ya hecha) en lugar del cuñado, que pasa a un hueco libre; 2) 22-12, lotería: sin cifra fija en euros (no hay precio en `datos.md`); cada uno hace su cuenta con su precio, y en menos de 35 s.
+## Próximos 4 días (26 al 29-12)
+- **@calma.valkyra.** Repetir: nada cumple la regla. Parar: clip del equipo que abre con el collar. Prueba: la carta del 26-12 ("echarlo de menos"); hipótesis: una carta íntima gana en comentarios (más de 3) aunque no pase de 1.035.
+- **@neurokalm (IG).** Repetir: creencia + plan (el 27-12, recaída, encaja). Parar: clips del equipo con el collar. Prueba: el test del 26-12; hipótesis: un test de 3 preguntas baja el salto a 3 s por debajo del 45 %.
+- **@valkyra.oficial.** Repetir: persona real (si el equipo graba), con otra persona, sitio y frases. Parar: nada del plan nuevo todavía. Prueba: la reseña de una estrella (26-12); hipótesis: el humor seco pasa de 1.068 sin enseñar el collar.
+- **TikTok 7796202.** Parar los clips del equipo. Hasta que el usuario confirme la cuenta, no sacar conclusiones del plan nuevo aquí.
+- **Calendario, cambios propuestos (sin aprobar):** 1) IG 27-12: pasar de las 21:10 a las 20:00–20:15 (los datos de IG apuntan a las 20:00); 2) 30-12: dejar un solo vídeo por cuenta (la carta solo en IG, como proponía el brief).
 
 ## Prohibiciones del usuario (siempre)
-- Frases retiradas: "la calada larga, no el humo", "orificio calibrado", "la mano ya busca", "si aprietan las ganas", "no es X: es Y". No abrir con el producto.
-- Sin testimonios inventados (la primera persona, solo gente real), sin promesas de salud, sin alcohol ni cigarros encendidos en escena, sin collar en la boca. Cifras, solo las de `datos.md` con fuente.
-- En @valkyra.oficial, nada de POV ni personaje dibujado. Collar en 1 de cada 5 como máximo (o lo que marque el calendario aprobado).
-- Una cuenta no repite formato en 4 días ni mundo visual en 30. Nada se publica sin el OK del usuario; las tareas diarias siguen apagadas.
+- Frases retiradas: "la calada larga, no el humo", "orificio calibrado", "la mano ya busca", "si aprietan las ganas", "no es X: es Y", "algo físico para esos momentos", "sustituir ese gesto", "encontrar la calma con mi respiración". No abrir con el producto.
+- Sin testimonios inventados (primera persona, solo gente real), sin promesas de salud, sin precios ni descuentos, sin alcohol ni cigarros encendidos, sin collar en la boca. Cifras, solo las de `datos.md` con fuente.
+- En @valkyra.oficial, nada de POV ni personaje dibujado. Ningún vídeo se parece al de ayer ni al de otra cuenta.
+- Nada se publica sin el OK del usuario; las 4 tareas diarias antiguas siguen apagadas y no se reactivan.
