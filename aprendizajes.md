@@ -1,29 +1,29 @@
 # Aprendizajes (lo actualiza el chequeo de cada 4 días; léelo antes de escribir cada guion)
 
-Última actualización: 25-12-2026, 20:33 · base: 11-12 a 25-12 (Metricool). Tabla: `analytics/2026-12-25.csv` (horas en UTC). Solo se juzga lo que lleva 48 h. Referencias fijas: calma 690 · IG 1.897 · oficial 712 · TikTok 7796202 743. "Equipo" = subido a mano; se supone grabado con personas, sin verificar. En IG no consta gasto; en TikTok no se sabe si algo se promocionó, y Metricool no da guardados ni retención de TikTok.
+Última actualización: 29-12-2026, 20:33 · base: 15-12 a 29-12 (Metricool). Tabla: `analytics/2026-12-29.csv` (horas en UTC). Solo se juzga lo que lleva 48 h (lo del 27-12 por la noche y el 28-12 es provisional; lo del 29-12 aún no tiene datos). Referencias fijas: calma 690 · IG 1.897 · oficial 712 · TikTok 7796202 743. "Equipo" = subido a mano; se supone grabado con personas, sin verificar. En IG no consta gasto; en TikTok no se sabe si algo se promocionó, y Metricool no da guardados ni retención de TikTok.
 
 ## Estado
-- **Plan del 23-12 en marcha** (brief del proyecto): desde el 24-12 sale 1 vídeo con código al día en calma, oficial e IG. Los 3 primeros llevan menos de 48 h: todo es provisional. El 22 y el 23 no salió nada en calma ni en IG.
-- **El TikTok de 7796202 (antes italiano) publica en español** el mismo vídeo que IG (24 y 25-12, y 9 más programados hasta el 02-01). El brief decía "neurokalm solo en Instagram hasta confirmar qué TikTok es". Hay que confirmarlo.
-- **30-12 doble:** calma tiene la carta (18:00) y el café (20:35); IG, acompañar (18:25) y la carta (20:00). Pregunta 3 del brief, sin resolver.
-- Ninguna cuenta de TikTok tiene 2 seguidas por debajo de 100. @valkyra.oficial sigue recuperada.
+- Plan del 23-12: del 24 al 29-12 salió 1 vídeo con código al día en calma, oficial e IG (sin huecos). El 25-12 salió además un clip del equipo en calma, oficial, IG y 7796202.
+- Ninguna cuenta de TikTok tiene 2 seguidas por debajo de 100. **@valkyra.oficial sigue recuperada**: sus 5 vídeos del plan, 744–856 (todos por encima de 712).
+- **TikTok 7796202 (@neurokalm.oficial) sigue publicando en español** el mismo vídeo que IG, y tiene programados 5 más (30-12 al 03-01). CLAUDE.md dice IG "SOLO [instagram]". Sin confirmar por el usuario.
+- Los clips del equipo del 25-12 usan frases retiradas ("algo físico", "remplazar el gesto", "calma con mi propia respiración").
 
 ## Lo que sabemos
-1. **Respira conmigo es lo único con código que guarda de verdad:** medusa en IG 23,1 guardados y 5,6 compartidos por 1.000 (1.773 visualizaciones, 0,93 de la referencia). En TikTok calma, 601 (0,87). Mismo vídeo, mismo rendimiento en las dos redes: aún no hay formato que funcione solo en una.
-2. **IG: los clips del equipo con el collar, PARAR** (5 seguidas por debajo: 115, 130, 199, 121, 122; salto a 3 s del 52 al 75 %). La excepción sigue siendo la curiosidad ("me pregunta qué es", 5.163).
-3. **IG: romper una creencia + plan de pasos** (fábrica parada) dio 3.326 (1,75) y 2.008; con los dos de antes, 2 por encima de 2.846. REPETIR la idea con otro mundo y otras frases.
-4. **IG, primer vídeo del plan nuevo ("primer día", 3 pasos): 232 a las 25 h, salto a 3 s 63 %.** Provisional, pero es la peor salida de un vídeo con código en IG. Vigilar el 25-12 (respira 30 s).
-5. **TikTok calma:** el equipo queda en 270–712 (nada llega a 1.035; ya no son 3 seguidas por debajo). "Rato sola" (plan nuevo): 356 a las 27 h.
-6. **TikTok @valkyra.oficial:** persona real en primera persona, REPETIR (72.478 y 4.165; no se sabe si se promocionaron). Primer vídeo del plan nuevo ("a las once bajan todos"): 788 a las 37 h, ya por encima de 712.
-7. **TikTok 7796202:** los clips del equipo en español, PARAR (435, 279, 482 seguidas por debajo de 743). La curiosidad hizo 3.184.
-8. **Parecido:** en los clips del equipo, "algo físico para esos momentos / sustituir ese gesto" (o casi igual) sale en 16 de 19 y "calma con mi respiración" en 9. En lo programado del plan nuevo, casi todos los textos cierran con "síguenos" y la mitad con "guárdalo/guárdatelo"; IG abre 3 veces con "¿Ganas de fumar ahora mismo?" (17-12, 25-12, 01-01).
+1. **IG va mejor que TikTok con el mismo vídeo:** recaída 2.823 en IG (1,49) frente a 739 en 7796202 (0,99); test 1.901 frente a 756; cuerpo 2.044 frente a 341 (provisionales). "Creencia + decisión" (recaída) solo funciona en IG por ahora (indicio, 1 vídeo).
+2. **Respira conmigo guarda más que nada:** IG 20,9 guardados y 7,7 compartidos por 1.000 (respira 30 s, 1.958) y 23,0 (medusa, 1.867). En TikTok, 939 en 7796202 (1,26, su mejor vídeo) y 609 en calma. Visualizaciones en la referencia, no por encima: SEGUIR.
+3. **IG: romper una creencia + plan**, REPETIR (se mantiene: 3.326 de la fábrica; recaída 2.823 roza 1,5×). Salto a 3 s del 35 % en recaída, el más bajo del periodo.
+4. **IG: clips del equipo, PARAR** (6 seguidas por debajo: 115, 130, 199, 121, 124, 1.344).
+5. **Calma: la carta íntima es lo mejor del plan** (1.285, 1,86×; 31 likes) pero solo es 1: SEGUIR; el 30-12 sale la segunda. Comentarios: 2 (la hipótesis de más de 3 no se cumplió). Mediana del plan en calma 806 (1,17).
+6. **Oficial: humor con código estable pero plano** (juicio 785, reseña 755, radar 774, mechero 744): SEGUIR, ninguno pasa de 1.068. La reseña no cumplió su hipótesis. **Persona real en primera persona, REPETIR** (72.534 y 12.605; la abuela pasó de 4.165 a 12.605 desde el 25-12; no se sabe si se promocionó).
+7. **TikTok 7796202:** clips del equipo, PARAR (4 seguidas por debajo; el del 25-12, 789, no cambia la regla). Los del plan, en la referencia (mediana 766).
+8. **Parecido:** "síguenos" cierra los 15 vídeos del plan del 24 al 28-12; "guárdalo/guárdatelo" sale en 7 y "mándaselo a" en 5 (más de 1 de cada 5). IG abre con "¿Ganas de fumar...?" el 17-12, 25-12, 01-01 y 03-01. "Fuentes: Sociedad Americana del Cáncer y NHS" + reloj tras el último cigarro: IG 28-12 y oficial 31-12. El 03-01, calma y oficial hablan del domingo y las ganas el mismo día (lo prohíbe el brief). Producto: calma 29-12 y 02-01, oficial 29-12 y 02-01 (2 de 7 en cada una; el máximo era 1 de 5, pendiente de que el usuario confirme si quiere más).
 
-## Próximos 4 días (26 al 29-12)
-- **@calma.valkyra.** Repetir: nada cumple la regla. Parar: clip del equipo que abre con el collar. Prueba: la carta del 26-12 ("echarlo de menos"); hipótesis: una carta íntima gana en comentarios (más de 3) aunque no pase de 1.035.
-- **@neurokalm (IG).** Repetir: creencia + plan (el 27-12, recaída, encaja). Parar: clips del equipo con el collar. Prueba: el test del 26-12; hipótesis: un test de 3 preguntas baja el salto a 3 s por debajo del 45 %.
-- **@valkyra.oficial.** Repetir: persona real (si el equipo graba), con otra persona, sitio y frases. Parar: nada del plan nuevo todavía. Prueba: la reseña de una estrella (26-12); hipótesis: el humor seco pasa de 1.068 sin enseñar el collar.
-- **TikTok 7796202.** Parar los clips del equipo. Hasta que el usuario confirme la cuenta, no sacar conclusiones del plan nuevo aquí.
-- **Calendario, cambios propuestos (sin aprobar):** 1) IG 27-12: pasar de las 21:10 a las 20:00–20:15 (los datos de IG apuntan a las 20:00); 2) 30-12: dejar un solo vídeo por cuenta (la carta solo en IG, como proponía el brief).
+## Próximos 4 días (30-12 al 02-01)
+- **@calma.valkyra.** Repetir: nada cumple aún la regla. Parar: clips del equipo que abren con el collar (no programar más sin revisar frases). Prueba: carta del 30-12; hipótesis: si pasa de 1.035, la carta íntima pasa a REPETIR.
+- **@neurokalm (IG).** Repetir: creencia + plan (31-12, fuerza de voluntad). Parar: clips del equipo. Prueba: 31-12; hipótesis: pasa de 2.846 y salto a 3 s por debajo del 40 %.
+- **@valkyra.oficial.** Repetir: persona real (si el equipo graba), con otra persona, sitio y frases. Parar: nada. Prueba: la apuesta del 01-01 ("escribe VOY"); hipótesis: una petición de una palabra saca más de 5 comentarios (el humor del plan saca 0–2).
+- **TikTok 7796202.** Parar clips del equipo. Sin conclusiones del plan hasta que el usuario confirme la cuenta.
+- **Calendario, cambios propuestos (sin aprobar):** calma y IG, 30-12: solo la carta (mover el café de calma y "¿has fumado?" de IG a un día sin fecha señalada). Oficial, 31-12: dejar solo "excusas" (08:00) y no publicar el reloj de las 18:00 (borrador; repite el reloj de IG del 28-12). IG 01-01: cambiar la primera frase ("¿Ganas de fumar ahora mismo?" va por la cuarta vez).
 
 ## Prohibiciones del usuario (siempre)
 - Frases retiradas: "la calada larga, no el humo", "orificio calibrado", "la mano ya busca", "si aprietan las ganas", "no es X: es Y", "algo físico para esos momentos", "sustituir ese gesto", "encontrar la calma con mi respiración". No abrir con el producto.
